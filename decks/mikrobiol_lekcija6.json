@@ -117,7 +117,8 @@
       "answer": "Kristālvioletais un žultsskābes",
       "explanation": "**Selektīvā darbība:** **Kristālvioletais** un **žultsskābes** (*bile salts*) darbojas kā detergenti un bojā Gr(+) baktēriju citoplazmatisko membrānu (tām nav aizsargājošās ārējās membrānas). Tāpēc uz Makkonkija agara aug praktiski tikai Gramnegatīvās zarnu baktērijas (*Enterobacterales*).",
       "image": "assets/halobacterium.png",
-      "difficulty": 1
+      "difficulty": 1,
+      "question_image": "assets/mikrobiol_lekcija6/mb6_007_q.webp"
     },
     {
       "id": "mb6_008",

@@ -74,6 +74,13 @@ const DICT = {
     toastCreated: 'Izveidots jauns komplekts "{deck}" ({count} jautājumi).',
     toastFolderError: 'Neizdevās atvērt mapi: {err}',
     questionsUnit: 'jaut.',
+    pasteHintQuestion: 'Ctrl+V vai ievelc bildi → pievienot jautājumam',
+    pasteHintExplanation: 'Ctrl+V vai ievelc bildi → pievienot skaidrojumam',
+    dropHintQuestion: 'Atlaid attēlu, lai pievienotu JAUTĀJUMAM',
+    dropHintExplanation: 'Atlaid attēlu, lai pievienotu SKAIDROJUMAM',
+    toastImageAttachedQ: 'Jautājuma attēls saglabāts ({size} KB).',
+    toastImageAttachedExp: 'Skaidrojuma attēls saglabāts ({size} KB).',
+    toastImageRemoved: 'Attēls noņemts.',
   },
   en: {
     refreshDecks: 'Refresh',
@@ -144,6 +151,13 @@ const DICT = {
     toastCreated: 'Created new deck "{deck}" ({count} questions).',
     toastFolderError: 'Could not open folder: {err}',
     questionsUnit: 'qs',
+    pasteHintQuestion: 'Ctrl+V or drop image → attach to question',
+    pasteHintExplanation: 'Ctrl+V or drop image → attach to explanation',
+    dropHintQuestion: 'Drop image to attach to QUESTION',
+    dropHintExplanation: 'Drop image to attach to EXPLANATION',
+    toastImageAttachedQ: 'Question image saved ({size} KB).',
+    toastImageAttachedExp: 'Explanation image saved ({size} KB).',
+    toastImageRemoved: 'Image removed.',
   },
 };
 

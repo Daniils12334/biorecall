@@ -139,14 +139,28 @@
           <div id="quizTags" class="tag-row"></div>
         </div>
 
-        <article class="quiz-card">
+        <article id="quizCard" class="quiz-card">
+          <div id="quizDropOverlay" class="drop-overlay hidden" aria-hidden="true">
+            <span id="quizDropOverlayText"></span>
+          </div>
+
           <div id="quizQuestionBody" class="markdown-body question-text"></div>
 
-          <div id="quizImageWrap" class="quiz-image-wrap hidden">
-            <button id="quizImageBtn" class="image-thumb-btn" type="button" title="Zoom (I)">
-              <img id="quizImageThumb" alt="Question illustration" />
-              <span class="image-zoom-hint"><kbd>I</kbd> <span data-i18n="zoomImage">Palielināt</span></span>
-            </button>
+          <!-- Question Image (shown BEFORE revealing answer) -->
+          <div id="quizQuestionImageWrap" class="quiz-image-wrap hidden">
+            <div class="image-thumb-shell">
+              <button id="quizQuestionImageBtn" class="image-thumb-btn" type="button" title="Zoom (I)">
+                <img id="quizQuestionImageThumb" alt="Question visual" />
+                <span class="image-zoom-hint"><kbd>I</kbd> <span data-i18n="zoomImage">Palielināt</span></span>
+              </button>
+              <button
+                id="quizQuestionImageRemoveBtn"
+                class="image-remove-btn"
+                type="button"
+                title="Remove image"
+                aria-label="Remove question image"
+              >&times;</button>
+            </div>
           </div>
 
           <div id="quizMcqOptions" class="mcq-grid hidden"></div>
@@ -191,6 +205,23 @@
               <div id="quizExplanationBody" class="markdown-body"></div>
             </div>
 
+            <!-- Explanation Image (shown AFTER revealing answer) -->
+            <div id="quizImageWrap" class="quiz-image-wrap hidden">
+              <div class="image-thumb-shell">
+                <button id="quizImageBtn" class="image-thumb-btn" type="button" title="Zoom (I)">
+                  <img id="quizImageThumb" alt="Explanation illustration" />
+                  <span class="image-zoom-hint"><kbd>I</kbd> <span data-i18n="zoomImage">Palielināt</span></span>
+                </button>
+                <button
+                  id="quizImageRemoveBtn"
+                  class="image-remove-btn"
+                  type="button"
+                  title="Remove image"
+                  aria-label="Remove explanation image"
+                >&times;</button>
+              </div>
+            </div>
+
             <div class="grading-bar">
               <button id="quizGradeAgainBtn" class="btn btn-danger btn-grade" type="button">
                 <span class="grade-keys"><kbd>A</kbd> / <kbd>1</kbd></span>
@@ -208,6 +239,8 @@
               </button>
             </div>
           </div>
+
+          <div id="quizPasteHint" class="paste-hint"></div>
         </article>
       </div>
     </section>

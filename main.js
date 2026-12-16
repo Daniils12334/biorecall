@@ -109,6 +109,20 @@ async function atomicWriteFile(targetPath, content) {
   }
 }
 
+async function atomicWriteBuffer(targetPath, buffer) {
+  const dir = path.dirname(targetPath);
+  const base = path.basename(targetPath);
+  const tmpPath = path.join(dir, `.${base}.${process.pid}.${Date.now()}.tmp`);
+
+  try {
+    await fsp.writeFile(tmpPath, buffer);
+    await fsp.rename(tmpPath, targetPath);
+  } catch (err) {
+    await fsp.unlink(tmpPath).catch(() => {});
+    throw err;
+  }
+}
+
 function sanitizeDeckId(rawId) {
   return String(rawId || '')
     .trim()
@@ -188,6 +202,10 @@ function normalizeQuestion(raw, assignedId) {
     options: effectiveType === 'open' ? [] : options,
     answer,
     explanation: String(raw.explanation ?? '').trim(),
+    question_image:
+      typeof raw.question_image === 'string' && raw.question_image.trim()
+        ? raw.question_image.trim()
+        : null,
     image: typeof raw.image === 'string' && raw.image.trim() ? raw.image.trim() : null,
     difficulty,
   };
@@ -541,7 +559,132 @@ function registerIpcHandlers() {
       deck: { ...deckObj, _file: `${safeDeckId}.json` },
     };
   });
+  ipcMain.handle('decks:attachImage', async (_event, payload) => {
+    const { deckId, questionId, target = 'image', bytes, ext = 'webp' } = payload || {};
 
+    if (!deckId || !questionId) {
+      throw new Error('deckId and questionId are required.');
+    }
+    if (target !== 'image' && target !== 'question_image') {
+      throw new Error('target must be "image" or "question_image".');
+    }
+
+    const safeExt = String(ext).toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (!['webp', 'png', 'jpg', 'jpeg', 'gif', 'svg'].includes(safeExt)) {
+      throw new Error(`Unsupported image extension: ${ext}`);
+    }
+
+    const buffer = Buffer.from(bytes);
+    if (!buffer || buffer.length === 0) {
+      throw new Error('Image buffer is empty.');
+    }
+
+    const { decks } = await scanDecks();
+    const targetDeck = decks.find((d) => d.deck_id === deckId);
+    if (!targetDeck) {
+      throw new Error(`Deck "${deckId}" not found.`);
+    }
+
+    const deckPath = path.join(DECKS_DIR, targetDeck._file);
+    if (!isPathInside(DECKS_DIR, deckPath)) {
+      throw new Error('Resolved deck path is invalid.');
+    }
+
+    const rawOnDisk = JSON.parse(await fsp.readFile(deckPath, 'utf8'));
+    if (!Array.isArray(rawOnDisk.questions)) {
+      throw new Error('Deck contains no questions array.');
+    }
+
+    const safeDeckId = sanitizeDeckId(targetDeck.deck_id) || 'deck';
+    const qIndex = rawOnDisk.questions.findIndex((q, idx) => {
+      const fallbackId = `${safeDeckId}_${String(idx + 1).padStart(3, '0')}`;
+      const effectiveId = typeof q?.id === 'string' && q.id.trim() ? q.id.trim() : fallbackId;
+      return effectiveId === questionId;
+    });
+
+    if (qIndex === -1) {
+      throw new Error(`Question "${questionId}" not found in deck "${deckId}".`);
+    }
+
+    const safeQId = sanitizeDeckId(questionId) || `q_${qIndex + 1}`;
+    const suffix = target === 'question_image' ? '_q' : '';
+    const filename = `${safeQId}${suffix}.${safeExt}`;
+
+    const deckAssetDir = path.join(ASSETS_DIR, safeDeckId);
+    await fsp.mkdir(deckAssetDir, { recursive: true });
+
+    const assetPath = path.join(deckAssetDir, filename);
+    if (!isPathInside(ASSETS_DIR, assetPath)) {
+      throw new Error('Resolved asset path is invalid.');
+    }
+
+    await atomicWriteBuffer(assetPath, buffer);
+
+    const relativePath = `assets/${safeDeckId}/${filename}`;
+    if (!rawOnDisk.questions[qIndex].id) {
+      rawOnDisk.questions[qIndex].id = questionId;
+    }
+    rawOnDisk.questions[qIndex][target] = relativePath;
+
+    await atomicWriteFile(deckPath, `${JSON.stringify(rawOnDisk, null, 2)}\n`);
+
+    return {
+      success: true,
+      relativePath,
+      target,
+    };
+  });
+
+  ipcMain.handle('decks:removeImage', async (_event, payload) => {
+    const { deckId, questionId, target = 'image' } = payload || {};
+
+    if (!deckId || !questionId) {
+      throw new Error('deckId and questionId are required.');
+    }
+    if (target !== 'image' && target !== 'question_image') {
+      throw new Error('target must be "image" or "question_image".');
+    }
+
+    const { decks } = await scanDecks();
+    const targetDeck = decks.find((d) => d.deck_id === deckId);
+    if (!targetDeck) {
+      throw new Error(`Deck "${deckId}" not found.`);
+    }
+
+    const deckPath = path.join(DECKS_DIR, targetDeck._file);
+    const rawOnDisk = JSON.parse(await fsp.readFile(deckPath, 'utf8'));
+    const safeDeckId = sanitizeDeckId(targetDeck.deck_id) || 'deck';
+
+    const qIndex = (rawOnDisk.questions || []).findIndex((q, idx) => {
+      const fallbackId = `${safeDeckId}_${String(idx + 1).padStart(3, '0')}`;
+      const effectiveId = typeof q?.id === 'string' && q.id.trim() ? q.id.trim() : fallbackId;
+      return effectiveId === questionId;
+    });
+
+    if (qIndex === -1) {
+      throw new Error(`Question "${questionId}" not found.`);
+    }
+
+    const oldPath = rawOnDisk.questions[qIndex][target];
+    rawOnDisk.questions[qIndex][target] = null;
+
+    await atomicWriteFile(deckPath, `${JSON.stringify(rawOnDisk, null, 2)}\n`);
+
+    // Delete orphaned image file only if no other question in this deck references it
+    if (typeof oldPath === 'string' && oldPath.trim()) {
+      const stillReferenced = rawOnDisk.questions.some(
+        (q) => q.image === oldPath || q.question_image === oldPath
+      );
+      if (!stillReferenced) {
+        const resolvedOld = path.resolve(DECKS_DIR, oldPath);
+        if (isPathInside(ASSETS_DIR, resolvedOld)) {
+          await fsp.unlink(resolvedOld).catch(() => {});
+        }
+      }
+    }
+
+    return { success: true, target };
+  });
   ipcMain.handle('decks:openFolder', async () => {
     await ensureDirectories();
     const errorMessage = await shell.openPath(DECKS_DIR);

@@ -1,0 +1,1253 @@
+{
+  "deck_id": "sunu_biol_lekcija14",
+  "subject": "Ievads šūnu bioloģijā",
+  "title": "14. lekcija: Muskuļaudi un muskuļu šūnas",
+  "questions": [
+    {
+      "id": "sb14_001",
+      "type": "mcq",
+      "tags": [
+        "audu klasifikācija",
+        "vispārīgās īpašības",
+        "terminoloģija"
+      ],
+      "question": "Ko muskuļu šūnu (miocītu) terminoloģijā apzīmē termini **sarkolemma**, **sarkoplazma** un **sarkoplazmatiskais tīkls**?",
+      "options": [
+        "Sarkolemma — gludais ET; sarkoplazma — kodols; sarkoplazmatiskais tīkls — plazmas membrāna",
+        "Sarkolemma — plazmas membrāna; sarkoplazma — citoplazma; sarkoplazmatiskais tīkls — gludais endoplazmatiskais tīkls",
+        "Sarkolemma — bazālā membrāna; sarkoplazma — ekstracelulārais matrikss; sarkoplazmatiskais tīkls — Goldži aparāts",
+        "Sarkolemma — aktīna kūlītis; sarkoplazma — mitohondriju slānis; sarkoplazmatiskais tīkls — graudainais ET"
+      ],
+      "answer": "Sarkolemma — plazmas membrāna; sarkoplazma — citoplazma; sarkoplazmatiskais tīkls — gludais endoplazmatiskais tīkls",
+      "explanation": "Muskuļaudu aprakstā lieto grieķu cilmes priekšvārdu **sarko-** (gr. *sarcos* — miesa):\n* **Sarkolemma** (*sarcolemma*) — miocīta plazmas membrāna;\n* **Sarkoplazma** (*sarcoplasm*) — miocīta citoplazma (bagāta ar glikogēnu, mioglobīnu un miofibrillām);\n* **Sarkoplazmatiskais tīkls (SR)** (*sarcoplasmic reticulum*) — specializēts miocīta gludais endoplazmatiskais tīkls, kas kalpo kā $\\text{Ca}^{2+}$ jonu uzglabāšanas rezervuārs.\n\n* **Mērogs:** Cilvēka ķermenī ir **vairāk nekā 600 muskuļu**, kas veido **~50% no ķermeņa masas** un pārvērš ķīmisko enerģiju (ATP) mehāniskajā darbā.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_002",
+      "type": "mcq",
+      "tags": [
+        "embrioloģija",
+        "mezoderma",
+        "izcelsme"
+      ],
+      "question": "No kura embrionālā dīgļslāņa attīstās visi trīs muskuļaudu veidi (skeleta, sirds un gludā muskulatūra)?",
+      "options": [
+        "No ektodermas (ārējā slāņa)",
+        "No endodermas (iekšējā slāņa)",
+        "No mezodermas (vidējā slāņa)",
+        "Skeleta muskuļi — no mezodermas, bet gludie un sirds muskuļi — no endodermas"
+      ],
+      "answer": "No mezodermas (vidējā slāņa)",
+      "explanation": "Visi trīs muskuļaudu tipi attīstās no **mezodermas** (*mesoderm* — vidējā dīgļslāņa), diferencējoties priekšteču šūnām — **mioblastiem**:\n* **Mezoderma** dod arī nieru kanāliņu šūnas un asins šūnas (piem., eritrocītus).\n* **Endoderma** veido plaušu alveolārās, vairogdziedzera un gremošanas (piem., aizkuņģa dziedzera) šūnas.\n* **Ektoderma** veido ādas epidermas šūnas, smadzeņu neironus un pigmentšūnas.\n\n* **Būtisks izņēmums dabā:** Daži gludie muskuļi (piem., acs varavīksnenes muskuļi un sviedru/piena dziedzeru mioepiteliālās šūnas) embrionāli veidojas no ektodermas.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_003",
+      "type": "open",
+      "tags": [
+        "audu klasifikācija",
+        "skeleta muskuļi",
+        "miokards",
+        "gludā muskulatūra"
+      ],
+      "question": "Salīdzini **trīs muskuļaudu veidus** (skeleta, sirds un gludo muskulatūru) pēc šķērssvītrojuma, gribas kontroles, šūnu formas un lokalizācijas.",
+      "options": [],
+      "answer": "**Skeleta:** šķērssvītrotie, **pakļaujas gribai**, garas cilindriskas daudzkodolu šķiedras (sincītijs), pie kauliem (kustības, poza, acu kustības). **Sirds (miokards):** šķērssvītrotie, **nepakļaujas gribai**, zarotas 1–2 kodolu šūnas, sirds sienā un lielo vēnu pamatnē pie sirds. **Gludā:** **nav šķērssvītrojuma**, **nepakļaujas gribai**, vārpstveida šūnas ar 1 centrālu kodolu, dobo orgānu un asinsvadu sienās.",
+      "explanation": "Klasifikācija balstās divos galvenajos kritērijos — **morfoloģiskajā** (vai aktīns un miozīns sakārtoti regulārās sarkomērās $\\rightarrow$ šķērssvītrojums) un **fizioloģiskajā** (somatiskā jeb gribai pakļautā vs. autonomā jeb gribai nepakļautā nervu kontrole):\n* Gan skeleta, gan sirds muskuļi ir **šķērssvītrotie** (*striated*), bet tikai skeleta muskuļi ir pakļauti apzinātai gribai.\n* Gan sirds, gan gludā muskulatūra **nepakļaujas gribai** (*involuntary*), nodrošinot nepārtrauktu dzīvībai svarīgo orgānu darbību.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_004",
+      "type": "open",
+      "tags": [
+        "skeleta muskuļi",
+        "sincītijs",
+        "mioblasti"
+      ],
+      "question": "Kāpēc skeleta muskuļu šūnu sauc par **daudzkodolu sincītiju**, kāds ir tās garuma diapazons cilvēka ķermenī, un kāpēc **muskuļu šķiedru** nedrīkst sajaukt ar **saistaudu šķiedru**?",
+      "options": [],
+      "answer": "Attīstības laikā tā veidojas, saplūstot daudzām atsevišķām priekšteču šūnām (**mioblastiem**), tāpēc vienā šūnā ir simtiem perifēri novietotu kodolu. Garums svārstās no dažiem mm (vidusauss ***m. stapedius***) līdz **~30–40 cm** (apakšējās ekstremitātes ***m. sartorius***). **Muskuļu šķiedra** ir pati dzīva muskuļu šūna (miocīts), savukārt **saistaudu šķiedra** (kolagēna, elastīgā, retikulārā) ir bezšūnu **ekstracelulārā matriksa** komponente.",
+      "explanation": "* **Terminoloģiskā vienādība skeleta muskulatūrā:** $\\text{Muskuļu šūna} = \\text{miocīts} = \\text{muskuļu šķiedra}$ (*muscle fiber*).\n* **Kodolu novietojums:** Tā kā šūnas iekšieni gandrīz pilnībā aizpilda blīvi sakārtotas miofibrillas, daudzie ovālie, saplacinātie kodoli tiek izspiesti pašā perifērijā tieši zem sarkolemmas — tā ir droša histoloģiska pazīme, lai atšķirtu skeleta muskuli no sirds muskuļa.\n* **Reģenerācijas rezerve:** Pie skeleta muskuļu šķiedrām zem bazālās laminas saglabājas nesaplūduši **satelītšūnu** (mioblastu cilmes šūnu) krājumi, kas aktivējas muskuļa traumas gadījumā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_005",
+      "type": "mcq",
+      "tags": [
+        "skeleta muskuļi",
+        "saistaudi",
+        "endomīzijs",
+        "perimīzijs",
+        "epimīzijs"
+      ],
+      "question": "Kurš saistaudu apvalks skeleta muskulī apņem atsevišķu muskuļu šķiedru, sastāv no irdeniem saistaudiem ar retikulārajām šķiedrām un satur **tikai maza diametra asinsvadus**?",
+      "options": [
+        "Epimīzijs",
+        "Perimīzijs",
+        "Endomīzijs",
+        "Sarkolemma"
+      ],
+      "answer": "Endomīzijs",
+      "explanation": "Skeleta muskuļa trīs hierarhiskie saistaudu slāņi nodrošina mehānisko spēka pārnesi uz cīpslām un apasiņošanu:\n1. **Endomīzijs** (*endomysium*) — apņem katru **atsevišķu muskuļu šķiedru**; plāns irdeno saistaudu slānis ar **retikulārajām šķiedrām** un tikai maza diametra asinsvadiem (kapilāriem).\n2. **Perimīzijs** (*perimysium*) — apņem **muskuļu šķiedru kūlīti** (*fascicle*); blīvie neregulārie saistaudi ar kolagēna un elastīgajām šķiedrām.\n3. **Epimīzijs** (*epimysium*) — apņem **visu muskuli** kopā; blīvie neregulārie saistaudi ar kolagēna šķiedrām, satur lielākos asinsvadus un nervus.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_006",
+      "type": "open",
+      "tags": [
+        "skeleta muskuļi",
+        "saistaudi",
+        "struktūra"
+      ],
+      "question": "Sarindo skeleta muskuļa strukturālās vienības no lielākās līdz mazākajai (no visa muskuļa līdz miofilamentiem) un norādi attiecīgos saistaudu apvalkus.",
+      "options": [],
+      "answer": "**Muskulis** (apņem *epimīzijs*) $\\rightarrow$ **muskuļu kūlītis** (*fascicle*, apņem *perimīzijs*) $\\rightarrow$ **muskuļu šķiedra / miocīts** (apņem *endomīzijs* un *sarkolemma*) $\\rightarrow$ **miofibrillas** $\\rightarrow$ **sarkomēras** $\\rightarrow$ **miofilamenti** (resnie miozīna II un tievie aktīna pavedieni).",
+      "explanation": "Šī hierarhiskā \"kabeļa\" organizācija ļauj atsevišķu molekulāro motoru (miozīna galvu) radīto mikroskopisko spēku summēt un caur endomīziju, perimīziju un epimīziju efektīvi novadīt līdz cīpslām un kauliem.\n* **Svarīgi:** Miofilamenti būtībā ir ārkārtīgi augsti organizēts šūnas **citoskelets** — tie ir tiešie kontraktilie elementi.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_007",
+      "type": "mcq",
+      "tags": [
+        "sarkomēra",
+        "tievie filamenti",
+        "polarizācija"
+      ],
+      "question": "Kā sarkomērā ir polarizēti **tievie (aktīna) filamenti**, un kurš proteīns noslēdz to mīnus (−) galu pie M līnijas?",
+      "options": [
+        "Mīnus gals pie Z līnijas; plus gals pie M līnijas, noslēgts ar titīnu",
+        "Plus gals pie Z līnijas; mīnus gals stiepjas uz M līniju un ir noslēgts ar tropomodulīnu (Tmod)",
+        "Plus gals pie M līnijas; mīnus gals pie Z līnijas, noslēgts ar α-aktinīnu",
+        "Aktīna filamenti sarkomērā nav polarizēti"
+      ],
+      "answer": "Plus gals pie Z līnijas; mīnus gals stiepjas uz M līniju un ir noslēgts ar tropomodulīnu (Tmod)",
+      "explanation": "Aktīna filamentu striktā polaritāte ir absolūti nepieciešama, lai miozīna galvas vilktu abas Z līnijas uz sarkomēras centru:\n* **Plus (+) gals (*barbed end*):** noenkurots **Z līnijā** ar **$\\alpha$-aktinīna** (un CapZ) palīdzību.\n* **Mīnus (−) gals (*pointed end*):** vērsts pret **M līniju** un aizsargāts pret depolimerizāciju ar galu noslēdzošo proteīnu **tropomodulīnu (Tmod)**.\n* **Nebulīns** stiepjas visā tievā filamenta garumā līdz Z līnijai, darbojoties kā molekulārs \"lineāls\", kas nosaka aktīna filamenta garumu un stabilizē tā piesaisti.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_008",
+      "type": "open",
+      "tags": [
+        "sarkomēra",
+        "tievie filamenti",
+        "troponīns",
+        "tropomiozīns"
+      ],
+      "question": "Nosauc **tievā filamenta** pamatkomponentes un detalizēti izskaidro visu trīs **troponīna kompleksa** subvienību (TnC, TnT, TnI) molekulārās funkcijas.",
+      "options": [],
+      "answer": "Sastāvs: **F-aktīns** (no G-aktīna monomēriem), **tropomiozīns** un **troponīna komplekss** (piesaisti Z līnijai nodrošina $\\alpha$-aktinīns un nebulīns). Troponīns: **TnC** saistās ar $\\text{Ca}^{2+}$ (iniciē kontrakciju); **TnT** saistās ar tropomiozīnu (nostiprina kompleksu); **TnI** saistās ar aktīnu (inhibē aktīna–miozīna mijiedarbību).",
+      "explanation": "**Molekulārais slēdzis šķērssvītrotajos muskuļos:**\n1. **Miera stāvoklī** (zema citosola $\\text{Ca}^{2+}$ koncentrācija): **TnI** tur tropomiozīna spirāli pozīcijā, kurā tā fiziski **maskē miozīna saistīšanās vietas** uz F-aktīna.\n2. **Aktivācijas brīdī:** $\\text{Ca}^{2+}$ joni saistās pie **TnC** $\\rightarrow$ konformācijas izmaiņa caur **TnT** tiek pārnesta uz **tropomiozīnu** $\\rightarrow$ tropomiozīns ierullējas dziļāk aktīna spirāles rievā $\\rightarrow$ atsedzas saistīšanās vietas miozīna galvām.\n\n* **Klīniska piezīme:** Sirds muskuļa specifiskais troponīns I (**cTnI**) un T (**cTnT**) asinīs ir galvenie bioķīmiskie biomarķieri **miokarda infarkta** diagnostikā, jo bojātie kardiomiocīti tos izdala asinsritē.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_009",
+      "type": "mcq",
+      "tags": [
+        "sarkomēra",
+        "resnie filamenti",
+        "miozīns II"
+      ],
+      "question": "No cik polipeptīdu ķēdēm sastāv viena **miozīna II** molekula, un kādas divas specifiskas saistīšanās vietas atrodas tās globulārajā galvā?",
+      "options": [
+        "1 smagā un 2 vieglās ķēdes; saistīšanās vietas Ca2+ un troponīnam",
+        "2 smagās un 4 vieglās ķēdes; saistīšanās vietas ATF (ATP) un aktīnam",
+        "4 smagās un 2 vieglās ķēdes; saistīšanās vietas tropomiozīnam un kreatīnfosfātam",
+        "2 smagās un 2 vieglās ķēdes; saistīšanās vietas titīnam un nebulīnam"
+      ],
+      "answer": "2 smagās un 4 vieglās ķēdes; saistīšanās vietas ATF (ATP) un aktīnam",
+      "explanation": "Viena **miozīna II** molekula ir heksamērs: **2 smagās polipeptīdu ķēdes** (veido savītu asti un divas globulārās galvas) + **4 vieglās ķēdes** (pa divām — 18 kDa un 22 kDa — pie katras galvas kakliņa).\n* **Globulārā galva** ir molekulārs motors ar ATFāzes aktivitāti — tai ir viena saistīšanās vieta **ATF** un otra **aktīnam**.\n* Šķērssvītrotajos muskuļos miozīna II molekulas veido **bipolārus resnos filamentus** (astes vērstas pret M līniju, galvas — spoguļattēlā abās H joslas pusēs).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_010",
+      "type": "mcq",
+      "tags": [
+        "sarkomēra",
+        "titīns",
+        "strukturālie proteīni"
+      ],
+      "question": "Kurš proteīns ir **lielākais zināmais cilvēka proteīns** ($\\sim 1\\,\\mu\\text{m}$ garš) un kalpo kā elastīga atspere, kas sarkomērā nostiprina resnos (miozīna) filamentus pie Z līnijām?",
+      "options": [
+        "Nebulīns",
+        "Titīns",
+        "Miomezīns",
+        "α-aktinīns"
+      ],
+      "answer": "Titīns",
+      "explanation": "**Titīns** (*titin*, saukts arī par konektīnu) stiepjas no Z līnijas līdz pat M līnijai (aptuveni **$1\\,\\mu\\text{m}$** garumā, >34 000 aminoskābju). Tas:\n1. Centrē un nostiprina resnos miozīna filamentus sarkomērā;\n2. Novērš sarkomēras pārmērīgu pārstaipīšanu un nodrošina pasīvo elastību (atgriež izstieptu sarkomēru sākuma stāvoklī).\n\n* **Pārējie sarkomēras balsta proteīni:** **Miomezīns** un **C proteīns** stabilizē resnos filamentus **M līnijā**, **$\\alpha$-aktinīns** šķērssaista aktīnu **Z līnijā**, bet **nebulīns** nostiprina un regulē tievo filamentu garumu.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_011",
+      "type": "open",
+      "tags": [
+        "sarkomēra",
+        "saraušanās",
+        "joslas"
+      ],
+      "question": "Kāds ir sarkomēras izmērs relaksētā, maksimāli izstieptā un ekstremāli sarautā stāvoklī, un **kā saraušanās laikā mainās A, I un H joslu garums**?",
+      "options": [],
+      "answer": "Relaksētā muskulī: **$2\\text{–}3\\,\\mu\\text{m}$**; izstieptā: **$>4\\,\\mu\\text{m}$**; ekstremālā kontrakcijā: līdz **$1\\,\\mu\\text{m}$**. Saraušanās laikā **A joslas garums vienmēr paliek nemainīgs** (atbilst resno pavedienu garumam), bet **I joslas un H zona sašaurinās** (pie maksimālas kontrakcijas H zona var gandrīz izzust).",
+      "explanation": "**Slīdošo filamentu teorijas (*sliding filament theory*) būtība:** Paši aktīna un miozīna filamenti **nesaīsinās** — tie tikai slīd viens gar otru dziļākā pārklājumā (interdigitācijā):\n* **A josla** (*anisotropic* — tumšā) = pilns resno filamentu garums $\\rightarrow$ **nemainīga**.\n* **I josla** (*isotropic* — gaišā) = tikai tievie filamenti (bez pārklāšanās) $\\rightarrow$ **saīsinās**.\n* **H zona** (*Heller* — gaišākā josla A joslas vidū) = tikai resnie filamenti (bez aktīna pārklājuma) $\\rightarrow$ **saīsinās**.\n* **Robežgadījums:** Iestieptā stāvoklī H un I joslas ir ļoti platas, un pilnīga filamentu pārklāšanās izzušana notiek tikai pie nefizioloģiska pārstaipījuma ($>3,6\\text{–}4\\,\\mu\\text{m}$), kad muskulis vairs nespēj radīt aktīvu spēku.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_012",
+      "type": "mcq",
+      "tags": [
+        "mioglobīns",
+        "metabolisms",
+        "skābeklis"
+      ],
+      "question": "Kāda ir **mioglobīna** funkcija muskuļu šķiedrās, un kāda ķīmiskā struktūra to nodrošina?",
+      "options": [
+        "Tas uzglabā Ca2+ jonus sarkoplazmatiskajā tīklā",
+        "Tas ir hemoglobīnam līdzīgs skābekli saistošs proteīns ar dzelzi (Fe) saturošu hēma grupu, kas nodrošina gatavu O2 rezervi muskuļu vielmaiņai",
+        "Tas fosforilē ADF par ATF kreatīnfosfāta sistēmā",
+        "Tas šķeļ glikogēnu par piruvātu glikolīzes sākumā"
+      ],
+      "answer": "Tas ir hemoglobīnam līdzīgs skābekli saistošs proteīns ar dzelzi (Fe) saturošu hēma grupu, kas nodrošina gatavu O2 rezervi muskuļu vielmaiņai",
+      "explanation": "**Mioglobīns** ir monomērs globulārs proteīns ar **hēma grupu** (porfirīna gredzens ar $\\text{Fe}^{2+}$ jonu centrā). Tam ir augstāka afinitāte pret $\\text{O}_2$ nekā eritrocītu hemoglobīnam, tāpēc tas efektīvi \"pārņem\" skābekli no asinīm un uzkrāj to sarkoplazmā mitohondriju oksidatīvajai fosforilācijai.\n* **Krāsas avots:** Tieši augsta mioglobīna koncentrācija piešķir I tipa oksidatīvajām muskuļu šķiedrām (un jūrā nirstošo zīdītāju, piem., vaļu un roņu muskuļiem) tumši sarkano krāsu.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_013",
+      "type": "open",
+      "tags": [
+        "kontrakcijas cikls",
+        "rigor mortis",
+        "ATF"
+      ],
+      "question": "Kas ir **rigor konfigurācija** šķērstiltiņu ciklā, un kāds ir molekulārais cēlonis pēcnāves stīvumam (**rigor mortis**), kas sākas 2–4 stundas pēc nāves?",
+      "options": [],
+      "answer": "**Rigor konfigurācija** ir kontrakcijas cikla 1. posms (piesaistīšanās), kurā miozīna galva ir cieši saistīta ar aktīnu **bez pievienota ATF**. Pēc nāves šūnās izbeidzas **ATF** sintēze — tā kā tieši jaunas ATF molekulas piesaistīšanās ir nepieciešama miozīna galvas **atdalīšanai** no aktīna (2. posms), visi šķērstiltiņi paliek neatgriezeniski \"ieslēgti\" rigor stāvoklī.",
+      "explanation": "* **Bieža eksāmenu kļūda:** Daudzi maldīgi domā, ka ATF ir vajadzīgs tikai spēka triecienam, taču **ATF saistīšanās (bez hidrolīzes!) ir tas solis, kas atbrīvo miozīnu no aktīna** un ļauj muskulim atslābt.\n* **Kāpēc *rigor mortis* pēc 24–48 h pāriet?** Sākoties šūnu autolīzei, lizosomālās proteāzes degradē pašus kontraktilos un balsta proteīnus (aktīnu, miozīnu, titīnu), un stīvums izzūd.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_014",
+      "type": "open",
+      "tags": [
+        "kontrakcijas cikls",
+        "šķērstiltiņu cikls",
+        "ATF"
+      ],
+      "question": "Izklāsti visus **5 sarkomēras šķērstiltiņu (kontrakcijas) cikla posmus** pareizā hronoloģiskā secībā, precīzi norādot, kurā solī saistās ATF, kurā notiek ATF hidrolīze un kurā atbrīvojas $\\text{P}_i$ un ADF.",
+      "options": [],
+      "answer": "1) **Piesaistīšanās (*Attachment*):** miozīna galva cieši pie aktīna (*rigor*, bez ATF). 2) **Atbrīvošanās (*Release*):** **ATF saistās** pie miozīna galvas $\\rightarrow$ mazinās afinitāte $\\rightarrow$ galva atdalās no aktīna. 3) **Atliekšanās (*Bending*):** **ATF hidrolizējas** par ADF + $\\text{P}_i$ (abi paliek saistīti) $\\rightarrow$ galva atliecas par ~5 nm. 4) **Spēka ģenerēšana (*Power stroke*):** galva vāji pieķeras jaunam aktīnam $\\rightarrow$ **atbrīvojas $\\text{P}_i$** (aug afinitāte + spēka trieciens) un **atvienojas ADF**. 5) **Atkārtota piesaistīšanās (*Reattachment*):** atkal *rigor* jaunā vietā, cikls atkārtojas.",
+      "explanation": "**Enerģētikas būtība:** ATF hidrolīze (3. posmā) darbojas kā \"atsperes uzvilkšana\", uzkrājot mehānisko enerģiju atliektajā miozīna galvā. Savukārt pats spēka trieciens (4. posms) notiek brīdī, kad **neorganiskā fosfāta ($\\text{P}_i$) atbrīvošanās** atbloķē šo \"uzvilkto atsperi\" un pagriež galvu atpakaļ, pavelkot aktīna pavedienu par ~5 nm uz sarkomēras centru.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_015",
+      "type": "mcq",
+      "tags": [
+        "kontrakcijas cikls",
+        "spēka trieciens"
+      ],
+      "question": "Kurš molekulārais notikums tieši izraisa miozīna galvas afinitātes pieaugumu pret jauno aktīna saistīšanās vietu un **spēka triecienu (*power stroke*)** 4. posmā?",
+      "options": [
+        "Jaunas ATF molekulas piesaistīšanās miozīna galvai",
+        "ATF hidrolīze par ADF un Pi",
+        "Neorganiskā fosfāta (Pi) atbrīvošanās no miozīna galvas",
+        "Ca2+ tieša piesaistīšanās miozīna smagajai ķēdei"
+      ],
+      "answer": "Neorganiskā fosfāta (Pi) atbrīvošanās no miozīna galvas",
+      "explanation": "4. posmā (*Force generation*) atliektā miozīna galva vāji pieskaras jaunai aktīna saistīšanās vietai, kas izsauc **$\\text{P}_i$ (neorganiskā fosfāta) atbrīvošanos**. Tam ir divi tūlītēji efekti:\n1. Strauji pieaug saistīšanās afinitāte starp miozīna galvu un aktīnu;\n2. Miozīna galva atgriežas sākotnējā leņķī, veicot **spēka triecienu** (pavelkot tievo filamentu uz M līnijas pusi), kam tūlīt seko **ADF** atvienošanās.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_016",
+      "type": "mcq",
+      "tags": [
+        "enerģētika",
+        "kreatīnfosfāts",
+        "ATF"
+      ],
+      "question": "Kurš ir **pirmais un visātrākais** enerģijas (ATF) atjaunošanas avots skeleta muskuļu šūnās intensīva darba sākumā?",
+      "options": [
+        "Oksidatīvā fosforilācija mitohondrijos",
+        "Anaerobā glikolīze citoplazmā",
+        "Kreatīnfosfāta (fosfokreatīna) sistēma, ko katalizē kreatīnkināze",
+        "Taukskābju β-oksidācija"
+      ],
+      "answer": "Kreatīnfosfāta (fosfokreatīna) sistēma, ko katalizē kreatīnkināze",
+      "explanation": "Muskuļos brīvā ATF pietiek tikai dažām sekundēm maksimālas piepūles. Uzreiz pieslēdzas **kreatīnfosfāta (fosfokreatīna) sistēma**, kas vienā fermentatīvā solī pārnes augstenerģijas fosfāta grupu uz ADF:\n\n$$\\text{Kreatīnfosfāts} + \\text{ADF} \\xrightarrow{\\text{kreatīnkināze}} \\text{Kreatīns} + \\text{ATF}$$\n\n* **Praktisks konteksts:** Šī viena soļa reakcija skaidro, kāpēc sportisti īslaicīgu, eksplozīvu slodžu (sprints, svarcelšana) veiktspējas uzlabošanai lieto kreatīna uztura bagātinātājus.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_017",
+      "type": "open",
+      "tags": [
+        "enerģētika",
+        "glikolīze",
+        "oksidatīvā fosforilācija"
+      ],
+      "question": "Salīdzini **glikolīzi** un **oksidatīvo fosforilāciju** muskuļu šūnās pēc lokalizācijas, ātruma, skābekļa nepieciešamības, ATF iznākuma un anaerobās fermentācijas galaprodukta cilvēka muskuļos.",
+      "options": [],
+      "answer": "**Glikolīze:** notiek **citoplazmā**, ļoti **ātra**, neprasa $\\text{O}_2$, dod tikai **2 ATF** no 1 glikozes; anaerobos apstākļos cilvēka muskuļos veido **pienskābi (laktātu)** (NE etanolu!). **Oksidatīvā fosforilācija:** notiek **mitohondrijos**, **lēnāka**, prasa $\\text{O}_2$, augsti produktīva — **30–32 ATF** no 1 glikozes.",
+      "explanation": "* **Kāpēc muskuļiem vajag abus ceļus?** Miera stāvoklī un ilgstošā mērenā slodzē dominē efektīvā aerobā elpošana mitohondrijos (30–32 ATF). Taču maksimāla sprinta laikā skābekļa piegāde un mitohondriju jauda nespēj segt milzīgo ATF patēriņa ātrumu, tāpēc muskuļi pārslēdzas uz ātro, bet mazekonomisko anaerobo glikolīzi.\n* **Skeleta muskuļu šķiedru 3 pamatparametri (25. slaids):** kontrakcijas ātrums, enzimātiskais (miozīna ATFāzes) ātrums un metaboliskā aktivitāte (spēja ražot ATF).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_018",
+      "type": "open",
+      "tags": [
+        "neiromuskulārā sinapse",
+        "acetilholīns",
+        "kontrakcija"
+      ],
+      "question": "Apraksti pilnu **signāla pārraides ķēdi neiromuskulārajā sinapsē** — no acetilholīna (ACh) izdalīšanās līdz muskuļu šķiedras saraušanai un relaksācijai (7 soļi).",
+      "options": [],
+      "answer": "1) **ACh** izdalās no motorā neirona aksona termināļa, saistās ar receptoriem motorajā gala plātnītē $\\rightarrow$ gala plātnītes un darbības potenciāls. 2) **Darbības potenciāls** izplatās pa sarkolemmu un **T kanāliņiem**. 3) Izraisa **$\\text{Ca}^{2+}$ izdalīšanos** no SR. 4) $\\text{Ca}^{2+}$ saistās ar **troponīnu**, atsedzot aktīna saistīšanās vietas. 5) Sākas **šķērstiltiņu cikls** (saraušanās). 6) $\\text{Ca}^{2+}$ **aktīvi sūknē atpakaļ SR**. 7) **Tropomiozīns** atkal bloķē aktīnu $\\rightarrow$ relaksācija.",
+      "explanation": "* **Darbības potenciāls (*action potential*):** straujš sprieguma jeb membrānas potenciāla pieaugums (depolarizācija) un tam sekojošs kritums (repolarizācija) šūnu membrānā ar raksturīgu gaitu.\n* **Sarkolemmas krokas (*junctional folds*):** dziļi ielocījumi motorajā gala plātnītē (labi redzami EM attēlā), kas krasi palielina virsmas laukumu nikotīniskajiem ACh receptoriem un nodrošina drošu impulsa pārvadi.\n* **Relaksācija arī prasa enerģiju!** $\\text{Ca}^{2+}$ atpakaļsūknēšanu SR lūmenā veic $\\text{Ca}^{2+}$-ATFāzes sūknis (SERCA), patērējot ATF.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_019",
+      "type": "mcq",
+      "tags": [
+        "motorā vienība",
+        "inervācija",
+        "skeleta muskuļi"
+      ],
+      "question": "Kas ir **motorā vienība**, un kāda aptuveni ir motorā neirona un muskuļu šķiedru attiecība delikātās kustības nodrošinošajos **acu muskuļos**?",
+      "options": [
+        "Viena sarkomēra un tās Z līnijas; acu muskuļos 1 : 100",
+        "Motorais neirons kopā ar visām tā inervētajām muskuļu šķiedrām; acu muskuļos aptuveni 1 neirons uz 3 muskuļu šķiedrām",
+        "Visi viena muskuļa kūlīši; acu muskuļos 1 neirons uz 500 šķiedrām",
+        "T kanāliņš un divas SR cisternas; acu muskuļos 1 : 2"
+      ],
+      "answer": "Motorais neirons kopā ar visām tā inervētajām muskuļu šķiedrām; acu muskuļos aptuveni 1 neirons uz 3 muskuļu šķiedrām",
+      "explanation": "**Motorā vienība** (*motor unit*) = 1 motorais neirons + visas tā inervētās muskuļu šķiedras (kas saraujas sinhroni katrā neirona impulsā).\n* **Precizitāte vs. spēks:** Jo **mazāk** šķiedru inervē viens neirons, jo smalkāk smadzenes spēj dozēt kustību — acu muskuļos tā ir **~1 : 3** (dažās šķiedrās). Savukārt lielajos pozas un kāju muskuļos (piem., ikru vai augšstilba muskuļos), kur vajadzīgs rupjš spēks, viens motorais neirons inervē **simts un vairāk** šķiedru.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_020",
+      "type": "mcq",
+      "tags": [
+        "T sistēma",
+        "triāde",
+        "sarkoplazmatiskais tīkls"
+      ],
+      "question": "No kā sastāv **triāde** skeleta muskuļu šķiedrā, un kurā sarkomēras līmenī atrodas T kanāliņi?",
+      "options": [
+        "No 2 T kanāliņiem un 1 terminālās cisternas; pie M līnijas",
+        "No 1 T kanāliņa un 2 blakus esošajām SR terminālajām cisternām; A–I savienojumos",
+        "No 1 T kanāliņa un 1 terminālās cisternas; pie Z līnijas",
+        "No 3 mitohondrijiem ap miofibrillu; H zonā"
+      ],
+      "answer": "No 1 T kanāliņa un 2 blakus esošajām SR terminālajām cisternām; A–I savienojumos",
+      "explanation": "**Šķērsvirziena kanālu sistēma (T sistēma)** sastāv no sarkolemmas cauruļveida invaginācijām (**T kanāliņiem** jeb *T-tubules*), kas ievada darbības potenciālu dziļi šķiedras iekšienē, lai visas miofibrillas sarautos vienlaikus.\n* **Skeleta muskulī:** 1 T kanāliņš + 2 SR terminālās cisternas = **triāde** (*triad*), lokalizēta pie **A–I joslu robežas** (tātad 2 triādes uz vienu sarkomēru).\n* **Salīdzinājumam sirds muskulī:** veidojas **diāde** (1 lielāks T kanāliņš + 1 SR cisterna, pie Z līnijas).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_021",
+      "type": "open",
+      "tags": [
+        "T sistēma",
+        "triāde",
+        "kalcijs"
+      ],
+      "question": "Kāds ir molekulārais mehānisms, caur kuru darbības potenciāls skeleta muskuļa **T kanāliņā** izraisa $\\text{Ca}^{2+}$ izdalīšanos no **sarkoplazmatiskā tīkla**?",
+      "options": [],
+      "answer": "T kanāliņa membrānā esošie **sprieguma jutīgie transmembrānas proteīni/kanāli** depolarizācijas brīdī maina konformāciju un tieši (fiziski/mehāniski) ietekmē blakus esošās SR terminālās cisternas membrānā esošos **$\\text{Ca}^{2+}$ jonu kanālus**, tos atverot un ļaujot $\\text{Ca}^{2+}$ strauji izplūst sarkoplazmā.",
+      "explanation": "**Elektromehāniskais savienojums (*excitation–contraction coupling*) skeleta muskulī:**\n1. Depolarizācija pa sarkolemmu nonāk T kanāliņā.\n2. T kanāliņa sprieguma sensors (dihidropiridīna receptors, **DHPR**) izmaina telpisko struktūru.\n3. Tā kā DHPR ir tiešā fiziskā kontaktā ar SR $\\text{Ca}^{2+}$ izdalīšanās kanālu (rianodīna receptoru, **RyR1**), tas to atver kā \"korķi\", un $\\text{Ca}^{2+}$ pa koncentrācijas gradientu plūst uz troponīnu.\n\n* **Būtiska atšķirība no sirds muskuļa:** Skeleta muskuļa DHPR darbojas galvenokārt kā mehānisks sensors (neprasa ārpusšūnas $\\text{Ca}^{2+}$ ieplūdi), turpretī sirds muskulī $\\text{Ca}^{2+}$ ieplūde no ārpuses caur T kanāliņa $\\text{Ca}^{2+}$ kanāliem ir nepieciešama, lai izsauktu tālāku $\\text{Ca}^{2+}$ atbrīvošanu no SR (*Ca-induced Ca release*).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_022",
+      "type": "mcq",
+      "tags": [
+        "sirds muskuļaudi",
+        "miokards",
+        "kardiomiocīti"
+      ],
+      "question": "Kura histoloģiskā pazīme visdrošāk palīdz gaismas mikroskopā atšķirt **sirds muskuļa šūnas (kardiomiocītus)** no **skeleta muskuļu šķiedrām**?",
+      "options": [
+        "Kardiomiocītiem nav šķērssvītrojuma",
+        "Kardiomiocīti ir zaroti, ar 1–2 kodoliem šūnas centrā un interkalārajiem diskiem, turpretī skeleta šķiedras ir nezarotas ar daudziem saplacinātiem perifēriem kodoliem",
+        "Kardiomiocītiem ir simtiem perifēru kodolu, bet skeleta šķiedrām — viens centrāls kodols",
+        "Kardiomiocītiem trūkst mitohondriju"
+      ],
+      "answer": "Kardiomiocīti ir zaroti, ar 1–2 kodoliem šūnas centrā un interkalārajiem diskiem, turpretī skeleta šķiedras ir nezarotas ar daudziem saplacinātiem perifēriem kodoliem",
+      "explanation": "**Sirds šķērssvītrotās muskulatūras (miokarda) atšķirīgās pazīmes:**\n* **Kodoli:** 1–2 kodoli novietoti **šūnas centrā** (divkodolaini kardiomiocīti rodas, kodolam daloties bez citokinēzes).\n* **Forma:** izteikts **zarojuma raksts**, kas veido telpisku tīklu.\n* **Savienojumi:** šūnas galos saistītas ar **interkalārajiem diskiem**, kas nodrošina funkcionālo sincītiju.\n* **Enerģētika:** ļoti **lieli, blīvi sakārtoti mitohondriji** starp miofibrillām (sirds muskulim jāstrādā bez apstājas visu mūžu, un tas ir gandrīz pilnībā atkarīgs no aerobā metabolisma).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_023",
+      "type": "open",
+      "tags": [
+        "sirds muskuļaudi",
+        "funkcionālais sincītijs",
+        "sincītijs"
+      ],
+      "question": "Ar ko **skeleta muskuļa sincītijs** principiāli atšķiras no **sirds muskuļa funkcionālā sincītija**?",
+      "options": [],
+      "answer": "**Skeleta muskulis** ir **īsts (anatomisks) daudzkodolu sincītijs**, kas izveidojies embrionāli saplūstot daudziem mioblastiem vienā kopīgā citoplazmā. **Sirds muskulis** sastāv no **atsevišķām** 1–2 kodolu šūnām (kardiomiocītiem), taču **spraugveida savienojumu** (*gap junctions*) dēļ elektriskais impulss brīvi plūst no šūnas uz šūnu, tāpēc viss miokards saraujas vienoti kā **funkcionālais sincītijs**.",
+      "explanation": "Ja kardiomiocītiem nebūtu spraugveida savienojumu, katrai sirds šūnai būtu vajadzīga atsevišķa nerva šķiedra (kā skeleta muskulī) un sirds nespētu saskaņoti sūknēt asinis. Elektriskā savienotība ļauj vienam impulsam no vadītājsistēmas aptvert visu priekškambaru vai kambaru miokardu.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_024",
+      "type": "open",
+      "tags": [
+        "sirds muskuļaudi",
+        "interkalārie diski",
+        "šūnu savienojumi"
+      ],
+      "question": "Nosauc **trīs šūnu savienojumu veidus**, kas veido sirds muskuļa **interkalāros diskus**, un izskaidro katra funkciju!",
+      "options": [],
+      "answer": "1) **Spraugveida savienojumi (*gap junctions*):** nodrošina brīvu jonu plūsmu un ātru **elektriskā impulsa pārvadi** starp kardiomiocītiem. 2) **Adhēzijas savienojumi (*fascia adherens*):** piesaista sarkomēru **aktīna filamentus** šūnas galā, pārnesot saraušanās spēku uz nākamo šūnu. 3) **Desmosomas:** saistās ar starpfilamentiem, nodrošinot ārkārtīgu **mehānisko izturību**, lai kardiomiocīti spēcīgu kontrakciju laikā nesarautos.",
+      "explanation": "Interkalārie diski (*intercalated discs*) histoloģiskajos preparātos redzami kā tumšākas, pakāpienveida šķērslīnijas starp blakus esošajiem kardiomiocītiem:\n* **Šķērsvirziena (transversālajā) posmā** dominē mehāniskie savienojumi (**adhēzijas savienojumi** un **desmosomas**), jo tieši šajā virzienā darbojas stiepes spēks.\n* **Garenvirziena (laterālajā) posmā**, pasargāti no mehāniskā sprieguma, koncentrējas **spraugveida savienojumi** (koneksonu kanāli jonu apmaiņai).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_025",
+      "type": "mcq",
+      "tags": [
+        "sirds muskuļaudi",
+        "diāde",
+        "T kanāliņi"
+      ],
+      "question": "Kā sirds muskuļa T sistēmas un sarkoplazmatiskā tīkla organizācija atšķiras no skeleta muskuļa?",
+      "options": [
+        "Sirds muskulim vispār nav T kanāliņu",
+        "Sirds muskulī T kanāliņi ir daudz lielāki, bet SR blakus tiem veido diādi (nevis triādi)",
+        "Sirds muskulī veidojas tetrāde no trim T kanāliņiem un vienas cisternas",
+        "Sirds muskulim ir citādi aktīna un miozīna filamenti bez sarkomērām"
+      ],
+      "answer": "Sirds muskulī T kanāliņi ir daudz lielāki, bet SR blakus tiem veido diādi (nevis triādi)",
+      "explanation": "Lai gan sirds muskulim ir **tādi paši kontraktilo filamentu tipi un sarkomēru izkārtojums** kā skeleta muskulim, tā membrānu sistēma atšķiras:\n* **T kanāliņi** ir ievērojami platāki (vairāk ekstracelulārā šķidruma un $\\text{Ca}^{2+}$ rezerves);\n* **Sarkoplazmatiskais tīkls** ir vienkāršāks un kopā ar T kanāliņu veido **diādi** (*diad* — 1 T kanāliņš + 1 SR terminālā cisterna);\n* Starp miofibrillām blīvi sakārtoti **lieli mitohondriji** (aizņem līdz ~30–40% no kardiomiocīta tilpuma).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_026",
+      "type": "open",
+      "tags": [
+        "sirds muskuļaudi",
+        "darbības potenciāls",
+        "kalcijs"
+      ],
+      "question": "Salīdzini **darbības potenciāla ilgumu** motorajā neironā, skeleta muskulī un sirds kambarī, un izskaidro, kāpēc sirds muskulim tas ir tik garš un kāda ir tā **fizioloģiskā nozīme**!",
+      "options": [],
+      "answer": "Motorajā neironā: **~2 ms**; skeleta muskulī: **~5 ms**; sirds kambarī: **~200 ms**. Sirds muskulī **sprieguma atkarīgie $\\text{Ca}^{2+}$ kanāli** ilgstoši uztur augstu iekššūnas $\\text{Ca}^{2+}$ koncentrāciju un izveido raksturīgo **plato fāzi**. Fizioloģiskā nozīme: garais refraktārais periods **neļauj sirds muskulim ieslīgt ilgstošā krampī (tetāniskā kontrakcijā)** — kambariem vienmēr jāpaspēj atslābt un piepildīties ar asinīm pirms nākamā sitiena.",
+      "explanation": "* **Salīdzinājums ar skeleta muskuli:** Skeleta muskulim īsais darbības potenciāls (~5 ms) ļauj biežiem nervu impulsiem summēties, radot gludu, ilgstošu maksimālu sasprindzinājumu (**tetānusu**) — tas ir vajadzīgs, piemēram, turot smagu priekšmetu.\n* **Sirdī tas būtu nāvējoši:** Ja sirds sarautos tetāniski, asinsrite acumirklī apstātos. Tieši 200 ms garais darbības potenciāls nodrošina ritmisku sistoles (saraušanās) un diastoles (atslābšanas/piepildīšanās) miju.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_027",
+      "type": "mcq",
+      "tags": [
+        "sirds muskuļaudi",
+        "vadītājsistēma",
+        "Purkinje šķiedras"
+      ],
+      "question": "Kas ir **Purkinje šķiedras**, un kā tās morfoloģiski atšķiras no parastajiem darba kardiomiocītiem?",
+      "options": [
+        "Tās ir nervu šķiedras no muguras smadzenēm, kas savienotas ar sirdi",
+        "Tās ir modificētas sirds muskuļu šūnas (lielākas par kardiomiocītiem, ar mazāk miofibrillām un daudziem mitohondrijiem), kas visātrāk vada darbības potenciālus sirdī",
+        "Tās ir kolagēna šķiedras sirds vārstuļos",
+        "Tās ir gludās muskulatūras šūnas koronārajās artērijās"
+      ],
+      "answer": "Tās ir modificētas sirds muskuļu šūnas (lielākas par kardiomiocītiem, ar mazāk miofibrillām un daudziem mitohondrijiem), kas visātrāk vada darbības potenciālus sirdī",
+      "explanation": "**Sirds vadītājsistēmu** veido specializētas, **modificētas sirds muskuļu šūnas** (nevis neironi!), kas organizētas mezglos (SA, AV) un **Purkinje šķiedrās**.\n* **Kāpēc Purkinje šķiedras vada impulsu visātrāk?** To lielākais šūnas diametrs mazina iekšējo elektrisko pretestību, bagātīgie spraugveida savienojumi paātrina pārvadi, bet mazais miofibrillu daudzums parāda, ka to galvenā funkcija ir **ātra, precīzi secīga signāla izplatīšana** uz kambaru miokardu, nevis spēka ģenerēšana.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_028",
+      "type": "mcq",
+      "tags": [
+        "gludā muskulatūra",
+        "lokalizācija",
+        "vispārīgās pazīmes"
+      ],
+      "question": "Kur cilvēka organismā sastopamas **vismazākās (~20 $\\mu$m)** un kur **vislielākās (~500 $\\mu$m)** gludās muskulatūras šūnas?",
+      "options": [
+        "Vismazākās — dzemdē; vislielākās — ādas matu cēlājmuskulīšos",
+        "Vismazākās — mazo asinsvadu (arteriolu) sienās; vislielākās — dzemdes sienā grūtniecības laikā",
+        "Vismazākās — gremošanas traktā; vislielākās — bronhiolās",
+        "Visas gludās muskulatūras šūnas ir vienāda garuma (~100 µm)"
+      ],
+      "answer": "Vismazākās — mazo asinsvadu (arteriolu) sienās; vislielākās — dzemdes sienā grūtniecības laikā",
+      "explanation": "Gludās muskuļu šūnas garums ir **20–500 $\\mu$m**.\n* **Plastiskums grūtniecībā:** Atšķirībā no kardiomiocītiem, gludās muskulatūras šūnas saglabā spēju gan **dalīties (hiperplāzija)**, gan ievērojami **palielināties izmērā (hipertrofija)** — dzemdes miometrijā grūtniecības laikā to garums pieaug līdz pat $500\\,\\mu\\text{m}$.\n* **Citas lokalizācijas vietas:** gremošanas trakts, elpošanas sistēma, uroģenitālā sistēma, asinsvadu un limfvadu sienas, āda (matu cēlājmuskulīši).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_029",
+      "type": "open",
+      "tags": [
+        "gludā muskulatūra",
+        "blīvie ķermenīši",
+        "citoskelets"
+      ],
+      "question": "Kā ir organizēts **gludās muskulatūras kontraktilais aparāts** (ja tajā nav sarkomēru un Z līniju), kāda ir **blīvo ķermenīšu** uzbūve un kādi starpfilamentu proteīni ar tiem saistās?",
+      "options": [],
+      "answer": "Tievie filamenti ir piestiprināti pie **blīvajiem ķermenīšiem (*dense bodies*)** — Z līniju funkcionālajiem analogiem, kas satur **$\\alpha$-aktinīnu** un atrodas gan citoplazmā, gan pie membrānas. Blīvie ķermenīši ir ieausti **starpfilamentu** tīklā, ko veido proteīni **desmīns** un **vimentīns**, savukārt resnie miozīna filamenti ir izkliedēti visā sarkoplazmā.",
+      "explanation": "* **3D saraušanās efekts:** Tā kā aktīna–miozīna kūlīši un blīvie ķermenīši veido slīpu, telpisku tīklu ap visu šūnu (līdzīgi zvejnieka tīklam), gludajai šūnai saraujoties, tā saīsinās un **savērpjas/saburzās** visos virzienos (arī kodols kontrakcijas laikā bieži iegūst korķviļķa formu).\n* **T sistēmas aizstājējs:** Gludajām šūnām nav T kanāliņu — to vietā plazmas membrānā ir liels skaits mazu ielocījumu jeb **invagināciju (kaveolu)**, kas piedalās $\\text{Ca}^{2+}$ transportā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_030",
+      "type": "mcq",
+      "tags": [
+        "gludā muskulatūra",
+        "tievie filamenti",
+        "kaldesmons",
+        "kalponīns"
+      ],
+      "question": "Kuri divi gludajai muskulatūrai specifiskie $\\text{Ca}^{2+}$-atkarīgie regulējošie proteīni atrodas tās **tievajos filamentos** (troponīna vietā)?",
+      "options": [
+        "Titīns un nebulīns",
+        "Kaldesmons un kalponīns",
+        "Miomezīns un tropomodulīns",
+        "Desmīns un vimentīns"
+      ],
+      "answer": "Kaldesmons un kalponīns",
+      "explanation": "Gludās muskulatūras **tievie filamenti** satur **aktīnu**, **tropomiozīnu** un divus gludajiem muskuļiem specifiskus, no $\\text{Ca}^{2+}$ atkarīgus proteīnus — **kaldesmonu** (*caldesmon*) un **kalponīnu** (*calponin*).\n* **Svarīga atšķirība:** Gludajā muskulatūrā **NAV troponīna kompleksa**! Troponīns sastopams tikai šķērssvītrotajos (skeleta un sirds) muskuļos, kamēr gludajā muskulatūrā galveno $\\text{Ca}^{2+}$ sensora lomu pilda **kalmodulīns** (un papildu regulācijā piedalās kaldesmons/kalponīns, kas bloķē aktīna–miozīna mijiedarbību miera stāvoklī).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_031",
+      "type": "open",
+      "tags": [
+        "gludā muskulatūra",
+        "resnie filamenti",
+        "sānpolārs"
+      ],
+      "question": "Ar ko **gludās muskulatūras resnie miozīna II filamenti** strukturāli atšķiras no šķērssvītroto muskuļu resnajiem filamentiem, un kādu **funkcionālu priekšrocību** tas dod?",
+      "options": [],
+      "answer": "Šķērssvītrotajos muskuļos miozīna II molekulas veido **bipolārus** kūļus (ar tukšu centrālo zonu pie M līnijas), bet gludajā muskulatūrā — **sānpolārus (*side-polar*)** kūļus, kur vienā pusē visas galvas vērstas vienā virzienā, bet pretējā pusē — pretējā. Priekšrocība: maksimizē aktīna–miozīna mijiedarbību, ļaujot tievajiem filamentiem slīdēt pāri **visam resnā filamenta garumam** bez apstāšanās centrā.",
+      "explanation": "* **Fizioloģiskais ieguvums:** Skeleta muskulis var saīsināties tikai par ~30% no sava miera garuma (jo tievie filamenti atduras M līnijā un resnie — Z līnijās). Turpretī sānpolārie filamenti ļauj gludās muskulatūras šūnām saīsināties līdz pat **~70–80%** no sākotnējā garuma! Tas ir kritiski svarīgi dobiem orgāniem ar mainīgu tilpumu — piemēram, urīnpūslim, kuņģim, dzemdei un asinsvadiem.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_032",
+      "type": "open",
+      "tags": [
+        "gludā muskulatūra",
+        "kontrakcijas ierosinātāji",
+        "hormoni"
+      ],
+      "question": "Nosauc un paskaidro **trīs dažādus signālu veidus**, kas spēj ierosināt gludās muskulatūras kontrakciju (ar konkrētiem piemēriem no lekcijas).",
+      "options": [],
+      "answer": "1) **Mehāniski impulsi:** asinsvadu sieniņas iestiepšanās aktivē mehanosensitīvos jonu kanālus $\\rightarrow$ spontāna kontrakcija (**miogēnais reflekss**). 2) **Elektriskā depolarizācija (neirālā stimulācija):** autonomās nervu sistēmas neirotransmiteri **acetilholīns** un **norepinefrīns (noradrenalīns)** maina membrānas potenciālu. 3) **Hormonālie stimuli:** **angiotenzīns II**, **vazopresīns** vai **tromboksāns $\\text{A}_2$** darbojas caur membrānas receptoriem un sekundārajiem vēstnešiem.",
+      "explanation": "Atšķirībā no skeleta muskuļa, kuru vienmēr ierosina tikai motorā neirona izdalītais acetilholīns, gludā muskulatūra ir ārkārtīgi daudzpusīga:\n* **Miogēnais reflekss** (Beilisa efekts) automātiski aizsargā orgānu kapilārus (piem., nierēs un smadzenēs) no pēkšņa asinsspiediena lēciena — pieaugot spiedienam, arteriola iestiepjas un uzreiz pati sašaurinās.\n* **Hormoni** (piem., vazopresīns jeb ADH, angiotenzīns II) var izraisīt kontrakciju pat **bez** darbības potenciāla (farmakomehāniskais savienojums, aktivējot $\\text{Ca}^{2+}$ izdalīšanos no SR caur sekundārajiem vēstnešiem, piem., $\\text{IP}_3$).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_033",
+      "type": "open",
+      "tags": [
+        "gludā muskulatūra",
+        "kalmodulīns",
+        "MLCK",
+        "kontrakcijas mehānisms"
+      ],
+      "question": "Izklāsti **gludās muskulatūras kontrakcijas un relaksācijas molekulāro mehānismu** soli pa solim (no $\\text{Ca}^{2+}$ ieplūdes līdz miozīna defosforilācijai), un paskaidro, kāpēc gludā muskulatūra saraujas tik lēni!",
+      "options": [],
+      "answer": "1) $\\text{Ca}^{2+}$ ieplūst citoplazmā (no ECF un/vai SR). 2) $\\text{Ca}^{2+}$ saistās ar **kalmodulīnu**. 3) $\\text{Ca}^{2+}$–kalmodulīna komplekss aktivē **miozīna vieglo ķēžu kināzi (MLCK)**. 4) **MLCK fosforilē** miozīna regulējošās vieglās ķēdes $\\rightarrow$ miozīns II aktivējas, piesaistās aktīnam un ar ATF veic kontrakciju. 5) $\\text{Ca}^{2+}$ krītoties, **fosfatāze** defosforilē vieglo ķēdi $\\rightarrow$ relaksācija. Lēnums (līdz ~1 s) rodas, jo nepieciešama fermentatīvā **fosforilācijas kaskāde**.",
+      "explanation": "**Kardināla atšķirība starp šķērssvītroto un gludo muskulatūru:**\n* **Šķērssvītrotajā muskulī** regulācija notiek uz **tievā filamenta** ($\\text{Ca}^{2+} \\rightarrow$ troponīns $\\rightarrow$ tropomiozīns) — tas ir ātrs, tiešs konformācijas slēdzis (milisekundes).\n* **Gludajā muskulatūrā** regulācija notiek uz **resnā filamenta** (kovalenta miozīna vieglo ķēžu fosforilācija ar **MLCK** un defosforilācija ar **fosfatāzi**) — tā ir lēnāka (līdz pat 1 sekundei), toties ļauj ilgstoši uzturēt tonusu ar ļoti mazu ATF patēriņu (*latch state* jeb \"aizslēga stāvoklis\").",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_034",
+      "type": "mcq",
+      "tags": [
+        "gludā muskulatūra",
+        "MLCK",
+        "fosfatāze"
+      ],
+      "question": "Kurš ferments gludās muskulatūras šūnā tieši izraisa **relaksāciju**, atgriežot miozīnu II neaktīvajā konformācijā pēc $\\text{Ca}^{2+}$ koncentrācijas samazināšanās?",
+      "options": [
+        "Kreatīnkināze",
+        "Miozīna vieglo ķēžu kināze (MLCK)",
+        "Miozīna (vieglo ķēžu) fosfatāze",
+        "Acetilholīnesterāze"
+      ],
+      "answer": "Miozīna (vieglo ķēžu) fosfatāze",
+      "explanation": "Kad signāls beidzas un $\\text{Ca}^{2+}$ koncentrācija citoplazmā pazeminās, MLCK kļūst neaktīva, bet pastāvīgi aktīvā **fosfatāze** nošķeļ fosfāta grupu no miozīna regulējošajām vieglajām ķēdēm (**defosforilācija**). Rezultātā miozīna galva atdalās no aktīna, molekula salokās atpakaļ neaktīvajā konformācijā un šūna atslābst.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_035",
+      "type": "open",
+      "tags": [
+        "gludā muskulatūra",
+        "sekretorā funkcija",
+        "ekstracelulārais matrikss"
+      ],
+      "question": "Kādu ne-kontraktilu (**sekretoro**) funkciju veic gludās muskulatūras šūnas, kādas organellas par to liecina, un kādas konkrētas ekstracelulārā matriksa molekulas tās sintezē?",
+      "options": [],
+      "answer": "Tās pašas sintezē un izdala **saistaudu matriksa molekulas** (tāpēc perinukleārajā zonā ir labi attīstīts **rET** un **Goldži aparāts**): **IV tipa** (bazālās laminas) un **III tipa** (retikulāro) kolagēnu, **elastīnu**, proteoglikānus un multiadhezīvos glikoproteīnus, bet asinsvadu sienās un dzemdē — arī lielu daudzumu **I tipa kolagēna** un elastīna.",
+      "explanation": "* **Ārējā lamina (*external lamina*):** Izņemot vietas, kur šūnas tieši saskaras caur spraugveida savienojumiem, katru gludo miocītu apņem tā paša izdalītā ārējā (bazālā) lamina.\n* **Klīniski nozīmīgs fakts:** Lielo artēriju (piem., aortas) vidējā slānī (*tunica media*) fibroblastu praktiski nav — **gludās muskulatūras šūnas** tur vienlaikus nodrošina gan asinsvada tonusu, gan visu elastīgo plātnīšu un kolagēna sintēzi. Aterosklerozes gadījumā šīs šūnas migrē un veido fibrozo cepurīti ap pangām.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_036",
+      "type": "mcq",
+      "tags": [
+        "skeleta muskuļu šķiedru tipi",
+        "I tips",
+        "IIa tips",
+        "IIb tips"
+      ],
+      "question": "Kura skeleta muskuļu šķiedru tipa raksturojums ir: **mazas, sarkanas šķiedras ar ļoti augstu mitohondriju, mioglobīna un citohromu saturu**, pielāgotas garām, lēnām kontrakcijām (garo distanču skriešana)?",
+      "options": [
+        "I tipa šķiedras (lēnās oksidatīvās)",
+        "IIa tipa šķiedras (ātrās oksidatīvās glikolītiskās)",
+        "IIb tipa šķiedras (ātrās glikolītiskās)",
+        "Purkinje šķiedras"
+      ],
+      "answer": "I tipa šķiedras (lēnās oksidatīvās)",
+      "explanation": "**Trīs skeleta muskuļu šķiedru tipi (49. slaids):**\n* **I tipa (lēnās oksidatīvās / sarkanās):** mazs diametrs, augsts mitohondriju, mioglobīna un citohromu saturs, augsta izturība pret nogurumu (maratons, ķermeņa pozas uzturēšana).\n* **IIa tipa (ātrās oksidatīvās glikolītiskās / jauktās):** vidējs diametrs, daudz mitohondriju un mioglobīna + daudz glikogēna; apvieno aerobo un anaerobo glikolīzi (vidējās distances).\n* **IIb tipa (ātrās glikolītiskās / baltās):** liels diametrs, gaiši rozā, mazāk mitohondriju/mioglobīna, daudz glikogēna un augsta anaerobo enzīmu aktivitāte (sprints, ātras, precīzas, smalkas kustības).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_037",
+      "type": "open",
+      "tags": [
+        "skeleta muskuļu šķiedru tipi",
+        "NADH-TR",
+        "histoķīmija"
+      ],
+      "question": "Kāds ir **NADH-TR histoķīmiskās reakcijas** darbības princips muskuļu šķiedru šķērsgriezumā (50. slaids), un kā tā ļauj atšķirt I, IIa un IIb tipa šķiedras?",
+      "options": [],
+      "answer": "**NADH-TR** (NADH-tetrazolija reduktāzes) reakcija notiek **mitohondrijos** un kalpo par **oksidatīvās fosforilācijas indikatoru** — jo vairāk šķiedrā mitohondriju, jo tumšāk zili/violeti tā iekrāsojas. **Tumšākās** (un mazākās) ir **I tipa**, **vidēji krāsotās** — **IIa tipa**, bet **visgaišākās** (un lielākās) — **IIb tipa** šķiedras.",
+      "explanation": "* **Mozaīkas aina:** Cilvēka skeleta muskuļos visi šķiedru tipi parasti ir sajaukti \"šaha galdiņa\" jeb mozaīkas veidā (pārsvarā dominējot tam tipam, kam muskulis funkcionāli pielāgots — piem., muguras pozas muskuļos vairāk I tipa, bet acu un pirkstu ātros muskuļos — II tipa).\n* **Interesants fakts par mājputniem:** Vistas kāju muskuļi (staigāšanai) ir tumši jeb bagāti ar I tipa šķiedrām, bet lidošanai neizmantotie krūts muskuļi (\"baltā gaļa\") sastāv gandrīz tikai no IIb tipa glikolītiskajām šķiedrām; savukārt gājputniem (piem., pīlēm) arī krūts muskuļi ir tumši sarkani!",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_038",
+      "type": "mcq",
+      "tags": [
+        "skeleta muskuļu šķiedru tipi",
+        "IIb tips",
+        "glikolīze"
+      ],
+      "question": "Kuras skeleta muskuļu šķiedras ir **vislielākās diametrā**, gaiši rozā krāsā, uzkrāj ievērojamu glikogēna daudzumu, izceļas ar augstu anaerobo enzīmu aktivitāti un ir pielāgotas **sprintam un ātrām kustībām**?",
+      "options": [
+        "I tipa šķiedras",
+        "IIa tipa šķiedras",
+        "IIb tipa šķiedras",
+        "Gludās muskuļu šķiedras"
+      ],
+      "answer": "IIb tipa šķiedras",
+      "explanation": "**IIb tipa** (ātrās glikolītiskās / *white muscle*) šķiedras satur maz mitohondriju un maz mioglobīna (tāpēc gaišas), bet tajās ir ātrākā miozīna ATFāze, liels šķiedras diametrs (vairāk miofibrillu $\\rightarrow$ liels spēks) un bagātīgas glikogēna rezerves ātrai anaerobajai glikolīzei. Trūkums — tās ātri nogurst.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_039",
+      "type": "mcq",
+      "tags": [
+        "audu klasifikācija",
+        "vispārīgās īpašības"
+      ],
+      "question": "Kura ir muskuļaudu definējošā funkcija starp četriem cilvēka ķermeņa pamataudu veidiem?",
+      "options": [
+        "Virsmu izklāšana un pārklāšana",
+        "Organisma aizsardzība, atbalstīšana un audu saistīšana kopā",
+        "Ķermeņa un tā daļu kustību, kā arī iekšējo orgānu izmēra un formas izmaiņu nodrošināšana caur paralēli izkārtotu iegarenu šūnu saraušanos",
+        "Stimulu uztveršana un elektrisko impulsu vadīšana"
+      ],
+      "answer": "Ķermeņa un tā daļu kustību, kā arī iekšējo orgānu izmēra un formas izmaiņu nodrošināšana caur paralēli izkārtotu iegarenu šūnu saraušanos",
+      "explanation": "Četri cilvēka pamataudi (3. slaids):\n* **Epitēlijs** — izklāj un pārklāj virsmas;\n* **Saistaudi** — aizsargā, atbalsta un saista kopā;\n* **Muskuļaudi** — kustības un iekšējo orgānu izmēra/formas izmaiņas;\n* **Nervaudi** — uztver stimulus un vada impulsus.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_040",
+      "type": "mcq",
+      "tags": [
+        "sarkomēra",
+        "tievie filamenti",
+        "troponīns"
+      ],
+      "question": "Kura **troponīna kompleksa** subvienība miera stāvoklī piesaistās tieši **aktīnam**, inhibējot aktīna un miozīna mijiedarbību?",
+      "options": [
+        "TnC",
+        "TnT",
+        "TnI",
+        "Tropomodulīns (Tmod)"
+      ],
+      "answer": "TnI",
+      "explanation": "Viegli iegaumēt pēc angļu vārdu pirmajiem burtiem:\n* **TnI** (*Inhibitory*) — saistās ar aktīnu un **inhibē** aktīna–miozīna mijiedarbību;\n* **TnC** (*Calcium*) — saistās ar **$\\text{Ca}^{2+}$** joniem;\n* **TnT** (*Tropomyosin*) — saistās ar **tropomiozīnu**, nostiprinot visu troponīna kompleksu.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_041",
+      "type": "mcq",
+      "tags": [
+        "sarkomēra",
+        "saraušanās",
+        "joslas"
+      ],
+      "question": "Kura sarkomēras josla muskuļa kontrakcijas laikā **nekad nemaina savu garumu**?",
+      "options": [
+        "I josla",
+        "H zona",
+        "A josla",
+        "Attālums starp divām Z līnijām"
+      ],
+      "answer": "A josla",
+      "explanation": "**A josla** precīzi atbilst **resno miozīna filamentu garumam**. Tā kā kontrakcijas laikā paši filamenti nesaīsinās (tievie filamenti tikai ieslīd dziļāk A joslā), A joslas platums paliek absolūti nemainīgs, savukārt I josla, H zona un pati sarkomēra (Z–Z attālums) saīsinās.",
+      "image": null,
+      "difficulty": 1,
+      "question_image": "assets/sunu_biol_lekcija14/sb14_041_q.webp"
+    },
+    {
+      "id": "sb14_042",
+      "type": "mcq",
+      "tags": [
+        "gludā muskulatūra",
+        "kalcijs",
+        "kontrakcijas mehānisms"
+      ],
+      "question": "No kurienes **gludās muskulatūras šūnas** kontrakcijas sākumā iegūst citosola $\\text{Ca}^{2+}$ jonus?",
+      "options": [
+        "Tikai no mitohondrijiem",
+        "No ekstracelulārā šķidruma (ECF) caur sprieguma atkarīgiem vai neatkarīgiem Ca2+ kanāliem un/vai no niecīgā sarkoplazmatiskā tīkla (SR)",
+        "Tikai no šūnas kodola",
+        "Gludās muskulatūras kontrakcijai Ca2+ joni nav nepieciešami"
+      ],
+      "answer": "No ekstracelulārā šķidruma (ECF) caur sprieguma atkarīgiem vai neatkarīgiem Ca2+ kanāliem un/vai no niecīgā sarkoplazmatiskā tīkla (SR)",
+      "explanation": "Atšķirībā no skeleta muskuļa, kura milzīgais SR uzglabā gandrīz visu nepieciešamo $\\text{Ca}^{2+}$, gludajām muskuļu šūnām SR ir niecīgs (*scant SR*). Tāpēc liela daļa $\\text{Ca}^{2+}$ kontrakcijas iniciācijai ieplūst pa tiešo no **ekstracelulārā šķidruma (ECF)** caur plazmas membrānas kanāliem (un membrānas invaginācijām — kaveolām), kā arī atbrīvojas no SR (SER) hormonālo sekundāro vēstnešu ietekmē.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_043",
+      "type": "open",
+      "tags": [
+        "salīdzinājums",
+        "skeleta muskuļi",
+        "sirds muskuļaudi",
+        "gludā muskulatūra"
+      ],
+      "question": "Kā visos **trijos muskuļaudu veidos** (skeleta, sirds, gludajā) atšķiras **T sistēmas un SR organizācija** un **$\\text{Ca}^{2+}$ saistošais sensors**?",
+      "options": [],
+      "answer": "**Skeleta:** T kanāliņi pie A–I robežas veido **triādes** ar labi attīstītu SR; $\\text{Ca}^{2+}$ sensors — **troponīns C (TnC)**. **Sirds:** lielāki T kanāliņi veido **diādes** ar SR; $\\text{Ca}^{2+}$ sensors — **troponīns C (TnC)**. **Gludā:** **nav T sistēmas** (aizstāj plazmas membrānas invaginācijas), SR niecīgs; $\\text{Ca}^{2+}$ sensors — **kalmodulīns** (aktivē MLCK; papildus kaldesmons/kalponīns).",
+      "explanation": "Šis trīskāršais salīdzinājums parāda evolūcijas specializāciju:\n* **Skeleta muskulim** nepieciešams milisekunžu ātrums un sinhronitāte visā milzīgajā šķiedrā $\\rightarrow$ blīvas triādes + tiešs troponīna slēdzis.\n* **Sirds muskulim** vajadzīga ritmiska, spēcīga, bet nenogurstoša kontrakcija bez tetānusa $\\rightarrow$ lielāki T kanāliņi ar ECF $\\text{Ca}^{2+}$ ieplūdi + diādes + troponīns.\n* **Gludajai muskulatūrai** vajadzīga ekonomiska, ilgstoša un dziļa saraušanās $\\rightarrow$ kaveolas + lēna, bet enerģētiski ļoti taupīga kalmodulīna–MLCK fosforilācija.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_044",
+      "type": "mcq",
+      "tags": [
+        "gludā muskulatūra",
+        "histoloģija",
+        "arteriola"
+      ],
+      "question": "Kāds audu slānis **arteriolas sienā** (39. slaida EM attēls) atrodas tieši starp asinsvada lūmenu (**L**) un gludās muskulatūras šūnu (**M**)?",
+      "options": [
+        "Epimīzijs",
+        "Endotēlijs (e)",
+        "Perimīzijs",
+        "Interkalārais disks"
+      ],
+      "answer": "Endotēlijs (e)",
+      "explanation": "Asinsvadu (piem., arteriolu) sienā iekšējo virsmu pret asins plūsmu (**L** — lūmenu) izklāj viens slānis plakanu epitēlija šūnu — **endotēlijs (e)**, bet uzreiz zem tā atrodas cirkulāri sakārtotas **gludās muskulatūras šūnas (M)**, kuru saraušanās vai atslābšana regulē asinsvada diametru un asinsspiedienu.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_045",
+      "type": "mcq",
+      "tags": [
+        "kontrakcijas cikls",
+        "ATF",
+        "atliekšanās"
+      ],
+      "question": "Par aptuveni cik lielu attālumu (soli) vienā cikla **atliekšanās (3. posms, *Bending*)** stadijā pārvietojas miozīna galva pēc ATF hidrolīzes?",
+      "options": [
+        "~0,5 nm",
+        "~5 nm",
+        "~50 nm",
+        "~1 µm"
+      ],
+      "answer": "~5 nm",
+      "explanation": "ATF hidrolīze ($\\text{ATF} \\rightarrow \\text{ADF} + \\text{P}_i$, produktiem paliekot saistītiem galvā) izraisa konformācijas izmaiņu, kas atliec miozīna galvu par **~5 nm** soli. Lai saīsinātu visu $2\\text{–}3\\,\\mu\\text{m}$ garo sarkomēru, simtiem miozīna galvu šo 5 nm ciklu veic asinhroni un ātri daudzas reizes pēc kārtas.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_046",
+      "type": "open",
+      "tags": [
+        "sarkomēra",
+        "miozīns II",
+        "bipolārs"
+      ],
+      "question": "Kāpēc šķērssvītrotajā muskulī tieši miozīna galvu **bipolārais (spoguļattēla) izvietojums** abās H joslas pusēs ir obligāts sarkomēras saīsināšanai?",
+      "options": [],
+      "answer": "Tā kā abi sarkomēras pretējie aktīna filamenti ir pretēji polarizēti (plus gali pie pretējām Z līnijām), spoguļattēlā izvietotās miozīna galvas abās H joslas pusēs spēka trieciena laikā velk abas aktīna filamentu puses **pretējos virzienos — uz sarkomēras centru (M līniju)**, tuvinot Z līnijas un saīsinot sarkomēru.",
+      "explanation": "Ja visas miozīna galvas resnajā filamentā būtu vērstas vienā virzienā (un aktīns nebūtu simetrisks), filaments vienkārši pārvietotos pa labi vai pa kreisi bez sarkomēras saīsināšanās. Spoguļsimetrija ap M līniju nodrošina, ka katra resnā filamenta puse darbojas kā virves vilcējs, kas velk savu Z līniju uz vidu.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_047",
+      "type": "checkbox",
+      "tags": [
+        "vispārīgās īpašības",
+        "embrioloģija",
+        "terminoloģija"
+      ],
+      "question": "Kuri apgalvojumi par **muskuļaudu vispārīgajām īpašībām un izcelsmi** ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Cilvēka ķermenī ir vairāk nekā 600 muskuļu, kas veido ~50% no ķermeņa masas",
+        "Muskuļaudi pārvērš ķīmisko enerģiju mehāniskajā enerģijā",
+        "Sarkolemma ir miocīta plazmas membrāna, bet sarkoplazmatiskais tīkls ir gludais endoplazmatiskais tīkls",
+        "Visi trīs muskuļaudu tipi attīstās no mezodermas (vidējā dīgļslāņa)",
+        "Muskuļu šķiedra un saistaudu šķiedra ir viens un tas pats jēdziens"
+      ],
+      "answer": [
+        "Cilvēka ķermenī ir vairāk nekā 600 muskuļu, kas veido ~50% no ķermeņa masas",
+        "Muskuļaudi pārvērš ķīmisko enerģiju mehāniskajā enerģijā",
+        "Sarkolemma ir miocīta plazmas membrāna, bet sarkoplazmatiskais tīkls ir gludais endoplazmatiskais tīkls",
+        "Visi trīs muskuļaudu tipi attīstās no mezodermas (vidējā dīgļslāņa)"
+      ],
+      "explanation": "**Muskuļu šķiedru** nekad nedrīkst sajaukt ar **saistaudu šķiedru**: muskuļu šķiedra ir dzīva muskuļu šūna (miocīts), savukārt saistaudu šķiedra (kolagēns, elastīns, retikulīnšķiedras) ir saistaudu ekstracelulārā matriksa bezšūnu komponente.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_048",
+      "type": "checkbox",
+      "tags": [
+        "skeleta muskuļi",
+        "saistaudi",
+        "morfoloģija"
+      ],
+      "question": "Kuri apgalvojumi par **skeleta muskuļu uzbūvi un saistaudu apvalkiem** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Skeleta muskuļu šūna ir daudzkodolu sincītijs, kas veidojas saplūstot mioblastiem",
+        "Šķiedru garums svārstās no dažiem mm (m. stapedius) līdz 30–40 cm (m. sartorius)",
+        "Endomīzijs ir plāns irdeno saistaudu slānis ar retikulārajām šķiedrām un tikai maza diametra asinsvadiem",
+        "Perimīzijs apņem muskuļu kūlīti (fascicle), bet epimīzijs — visu muskuli un satur lielākus asinsvadus un nervus",
+        "Skeleta muskuļu šūnu kodoli ir apaļi un vienmēr atrodas tieši šūnas centrā"
+      ],
+      "answer": [
+        "Skeleta muskuļu šūna ir daudzkodolu sincītijs, kas veidojas saplūstot mioblastiem",
+        "Šķiedru garums svārstās no dažiem mm (m. stapedius) līdz 30–40 cm (m. sartorius)",
+        "Endomīzijs ir plāns irdeno saistaudu slānis ar retikulārajām šķiedrām un tikai maza diametra asinsvadiem",
+        "Perimīzijs apņem muskuļu kūlīti (fascicle), bet epimīzijs — visu muskuli un satur lielākus asinsvadus un nervus"
+      ],
+      "explanation": "Skeleta muskuļu šķiedru daudzie kodoli ir **saplacināti un novietoti tieši zem sarkolemmas (perifērijā)**. Centrāls kodola novietojums ir raksturīgs sirds muskuļu (1–2 kodoli) un gludās muskulatūras (1 garens kodols) šūnām.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_049",
+      "type": "checkbox",
+      "tags": [
+        "sarkomēra",
+        "tievie filamenti",
+        "troponīns"
+      ],
+      "question": "Kuri apgalvojumi par **tievajiem filamentiem** šķērssvītrotajā muskulatūrā ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Tievie filamenti sastāv no F-aktīna, tropomiozīna un troponīna kompleksa",
+        "Aktīna filamenta plus (+) gals ir saistīts ar Z līniju, bet mīnus (−) gals pie M līnijas ir noslēgts ar tropomodulīnu",
+        "α-aktinīns un nebulīns nodrošina tievo filamentu saistīšanos ar Z līniju",
+        "TnC saistās ar Ca2+, TnT — ar tropomiozīnu, bet TnI — ar aktīnu (inhibējot mijiedarbību ar miozīnu)",
+        "Relaksētā muskulī troponīns un tropomiozīns paātrina miozīna pieķeršanos aktīnam"
+      ],
+      "answer": [
+        "Tievie filamenti sastāv no F-aktīna, tropomiozīna un troponīna kompleksa",
+        "Aktīna filamenta plus (+) gals ir saistīts ar Z līniju, bet mīnus (−) gals pie M līnijas ir noslēgts ar tropomodulīnu",
+        "α-aktinīns un nebulīns nodrošina tievo filamentu saistīšanos ar Z līniju",
+        "TnC saistās ar Ca2+, TnT — ar tropomiozīnu, bet TnI — ar aktīnu (inhibējot mijiedarbību ar miozīnu)"
+      ],
+      "explanation": "Relaksētā muskulī (kad $\\text{Ca}^{2+}$ līmenis ir zems) tropomiozīns un troponīna komplekss **maskē (bloķē)** miozīna saistīšanās vietas uz aktīna. Tikai pēc $\\text{Ca}^{2+}$ piesaistīšanās pie TnC tropomiozīns nobīdās un atļauj kontrakciju.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_050",
+      "type": "checkbox",
+      "tags": [
+        "sarkomēra",
+        "resnie filamenti",
+        "titīns"
+      ],
+      "question": "Kuri apgalvojumi par **resnajiem filamentiem un sarkomēras struktūru** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Miozīns II sastāv no divām smagajām un četrām vieglajām polipeptīdu ķēdēm",
+        "Miozīna globulārajā galvā ir saistīšanās vietas gan ATF, gan aktīnam",
+        "Šķērssvītrotajos muskuļos resnie filamenti veido bipolārus kūļus attiecībā pret M līniju",
+        "Titīns (~1 µm garš, lielākais cilvēka proteīns) nostiprina resnos filamentus pie Z līnijām",
+        "Sarkomēras M līnijā atrodas miomezīns un C proteīns"
+      ],
+      "answer": [
+        "Miozīns II sastāv no divām smagajām un četrām vieglajām polipeptīdu ķēdēm",
+        "Miozīna globulārajā galvā ir saistīšanās vietas gan ATF, gan aktīnam",
+        "Šķērssvītrotajos muskuļos resnie filamenti veido bipolārus kūļus attiecībā pret M līniju",
+        "Titīns (~1 µm garš, lielākais cilvēka proteīns) nostiprina resnos filamentus pie Z līnijām",
+        "Sarkomēras M līnijā atrodas miomezīns un C proteīns"
+      ],
+      "explanation": "Visi pieci apgalvojumi ir patiesi! Šī precīzā bipolārā un elastīgā (titīns + miomezīns) arhitektūra padara sarkomēru par šķērssvītroto muskuļu kontraktilo pamatvienību.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_051",
+      "type": "checkbox",
+      "tags": [
+        "sarkomēra",
+        "saraušanās",
+        "joslas"
+      ],
+      "question": "Kuri apgalvojumi par **sarkomēras izmēriem un joslu izmaiņām** saraušanās un iestiepšanas laikā ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Relaksētā zīdītāju muskulī sarkomēras garums ir 2–3 µm",
+        "Ekstremālas kontrakcijas laikā sarkomēra var saīsināties līdz 1 µm, bet iestiepta sasniegt >4 µm",
+        "A joslas garums kontrakcijas laikā vienmēr paliek nemainīgs",
+        "Kontrakcijas laikā H un I joslas sašaurinās, palielinoties tievo un resno filamentu pārklājumam",
+        "Kontrakcijas laikā paši aktīna un miozīna filamenti kļūst par 50% īsāki"
+      ],
+      "answer": [
+        "Relaksētā zīdītāju muskulī sarkomēras garums ir 2–3 µm",
+        "Ekstremālas kontrakcijas laikā sarkomēra var saīsināties līdz 1 µm, bet iestiepta sasniegt >4 µm",
+        "A joslas garums kontrakcijas laikā vienmēr paliek nemainīgs",
+        "Kontrakcijas laikā H un I joslas sašaurinās, palielinoties tievo un resno filamentu pārklājumam"
+      ],
+      "explanation": "Paši proteīnu filamenti (aktīns un miozīns) **nekad nesaīsinās** — muskuļa saīsināšanos nodrošina vienīgi to savstarpējā ieslīdēšana (interdigitācija). Pie ekstremāla, nefizioloģiska pārstaipījuma ($>3,6\\text{–}4\\,\\mu\\text{m}$) pārklāšanās izzūd pilnībā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_052",
+      "type": "checkbox",
+      "tags": [
+        "kontrakcijas cikls",
+        "rigor mortis",
+        "ATF"
+      ],
+      "question": "Kuri apgalvojumi par **sarkomēras šķērstiltiņu (kontrakcijas) ciklu** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "1. posmā (Attachment) miozīna galva bez ATF ir cieši piesaistīta aktīnam — tā ir rigor konfigurācija",
+        "Rigor mortis sākas 2–4 h pēc nāves, jo ATF trūkuma dēļ miozīna galvas nespēj atdalīties no aktīna",
+        "2. posmā (Release) ATF saistīšanās miozīna galvai samazina tās afinitāti pret aktīnu un izraisa atdalīšanos",
+        "3. posmā (Bending) ATF hidrolīze par ADF + Pi izraisa miozīna galvas atliekšanos par ~5 nm",
+        "4. posmā (Power stroke) Pi atbrīvošanās palielina afinitāti pret aktīnu un rada spēka triecienu, atvienojot arī ADF"
+      ],
+      "answer": [
+        "1. posmā (Attachment) miozīna galva bez ATF ir cieši piesaistīta aktīnam — tā ir rigor konfigurācija",
+        "Rigor mortis sākas 2–4 h pēc nāves, jo ATF trūkuma dēļ miozīna galvas nespēj atdalīties no aktīna",
+        "2. posmā (Release) ATF saistīšanās miozīna galvai samazina tās afinitāti pret aktīnu un izraisa atdalīšanos",
+        "3. posmā (Bending) ATF hidrolīze par ADF + Pi izraisa miozīna galvas atliekšanos par ~5 nm",
+        "4. posmā (Power stroke) Pi atbrīvošanās palielina afinitāti pret aktīnu un rada spēka triecienu, atvienojot arī ADF"
+      ],
+      "explanation": "Visi pieci apgalvojumi precīzi apraksta kontrakcijas cikla molekulāro gaitu — no *rigor* konfigurācijas un ATF izraisītās atdalīšanās līdz hidrolīzei, spēka triecienam un atkārtotai piesaistīšanai jaunā aktīna punktā.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_053",
+      "type": "checkbox",
+      "tags": [
+        "enerģētika",
+        "kreatīnfosfāts",
+        "glikolīze",
+        "mioglobīns"
+      ],
+      "question": "Kuri fakti par **muskuļu enerģētiku un ATF ražošanu** ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Pirmais un ātrākais enerģijas avots ir kreatīnfosfāta sistēma (katalizē kreatīnkināze)",
+        "Glikolīze citoplazmā ir ātra, bet mazproduktīva (dod 2 ATF)",
+        "Oksidatīvā fosforilācija mitohondrijos ir lēnāka, bet ļoti produktīva (dod 30–32 ATF)",
+        "Mioglobīns ar hēma grupu (Fe) kalpo kā skābekļa rezervuārs muskuļu vielmaiņai",
+        "Anaerobos apstākļos cilvēka muskuļu šūnās glikolīzes rezultātā notiek etanola (spirta) fermentācija"
+      ],
+      "answer": [
+        "Pirmais un ātrākais enerģijas avots ir kreatīnfosfāta sistēma (katalizē kreatīnkināze)",
+        "Glikolīze citoplazmā ir ātra, bet mazproduktīva (dod 2 ATF)",
+        "Oksidatīvā fosforilācija mitohondrijos ir lēnāka, bet ļoti produktīva (dod 30–32 ATF)",
+        "Mioglobīns ar hēma grupu (Fe) kalpo kā skābekļa rezervuārs muskuļu vielmaiņai"
+      ],
+      "explanation": "Etanola fermentācija **nenotiek cilvēka šūnās** (to veic raugi un daži mikroorganismi; 25. slaidā īpaši izcelta piezīme *\"Ne cilvēka šūnās!\"*). Cilvēka muskuļos skābekļa deficītā piruvāts tiek reducēts par **pienskābi (laktātu)**.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_054",
+      "type": "checkbox",
+      "tags": [
+        "neiromuskulārā sinapse",
+        "motorā vienība",
+        "T sistēma",
+        "triāde"
+      ],
+      "question": "Kuri apgalvojumi par **skeleta muskuļu inervāciju, motoro vienību un T sistēmu** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Neiromuskulārā sinapse ir ķīmiska sinapse, kurā motorais neirons izdala acetilholīnu (ACh)",
+        "Motorā vienība ir motorais neirons + visas tā inervētās muskuļu šķiedras",
+        "Acu muskuļos precīzu kustību nodrošināšanai inervācijas attiecība ir aptuveni 1 neirons uz 3 šķiedrām",
+        "T kanāliņi ir sarkolemmas invaginācijas, kas kopā ar 2 SR terminālajām cisternām veido triādi pie A–I savienojumiem",
+        "Muskuļa relaksācijas laikā Ca2+ pasīvi izplūst no šūnas caur acetilholīna receptoriem"
+      ],
+      "answer": [
+        "Neiromuskulārā sinapse ir ķīmiska sinapse, kurā motorais neirons izdala acetilholīnu (ACh)",
+        "Motorā vienība ir motorais neirons + visas tā inervētās muskuļu šķiedras",
+        "Acu muskuļos precīzu kustību nodrošināšanai inervācijas attiecība ir aptuveni 1 neirons uz 3 šķiedrām",
+        "T kanāliņi ir sarkolemmas invaginācijas, kas kopā ar 2 SR terminālajām cisternām veido triādi pie A–I savienojumiem"
+      ],
+      "explanation": "Pēc darbības potenciāla beigām $\\text{Ca}^{2+}$ tiek **aktīvi transportēts atpakaļ sarkoplazmatiskā tīkla lūmenā** (patērējot ATF), kā rezultātā tropomiozīns atkal bloķē aktīna saistīšanās vietas un šķiedra atslābst.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_055",
+      "type": "checkbox",
+      "tags": [
+        "sirds muskuļaudi",
+        "miokards",
+        "interkalārie diski"
+      ],
+      "question": "Kuras pazīmes precīzi raksturo **sirds šķērssvītroto muskulatūru (miokardu)**? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Kardiomiocīti ir zaroti, ar 1–2 centrāli novietotiem kodoliem",
+        "Sastopama sirds sienā un lielo vēnu pamatnē, kas savienojas ar sirdi",
+        "Interkalārie diski satur spraugveida savienojumus, adhēzijas savienojumus un desmosomas",
+        "Spraugveida savienojumu radītās elektriskās savienotības dēļ miokardu dēvē par funkcionālo sincītiju",
+        "Sirds muskuļa kontrakcijas ir pakļautas cilvēka apzinātai gribai"
+      ],
+      "answer": [
+        "Kardiomiocīti ir zaroti, ar 1–2 centrāli novietotiem kodoliem",
+        "Sastopama sirds sienā un lielo vēnu pamatnē, kas savienojas ar sirdi",
+        "Interkalārie diski satur spraugveida savienojumus, adhēzijas savienojumus un desmosomas",
+        "Spraugveida savienojumu radītās elektriskās savienotības dēļ miokardu dēvē par funkcionālo sincītiju"
+      ],
+      "explanation": "Sirds muskulatūra **nepakļaujas gribai** — tās ritmu patstāvīgi iniciē un koordinē sirds vadītājsistēma (autonomā nervu sistēma un hormoni tikai modulē ritma biežumu un spēku).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_056",
+      "type": "checkbox",
+      "tags": [
+        "sirds muskuļaudi",
+        "darbības potenciāls",
+        "Purkinje šķiedras",
+        "diāde"
+      ],
+      "question": "Kuri fakti par **sirds muskuļa ultrastruktūru, darbības potenciālu un vadītājsistēmu** ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Sirds muskuļa T kanāliņi ir lielāki nekā skeleta muskulī un kopā ar SR veido diādes",
+        "Starp kardiomiocītu miofibrillām blīvi sakārtoti lieli mitohondriji",
+        "Sprieguma atkarīgie Ca2+ kanāli nodrošina ilgu (~200 ms) sirds kambara darbības potenciālu",
+        "Purkinje šķiedras ir modificētas sirds muskuļu šūnas — lielākas par kardiomiocītiem, ar mazāk miofibrillām un daudziem mitohondrijiem",
+        "Sirds kambara darbības potenciāls (~2 ms) ir 100 reizes īsāks nekā skeleta muskulim"
+      ],
+      "answer": [
+        "Sirds muskuļa T kanāliņi ir lielāki nekā skeleta muskulī un kopā ar SR veido diādes",
+        "Starp kardiomiocītu miofibrillām blīvi sakārtoti lieli mitohondriji",
+        "Sprieguma atkarīgie Ca2+ kanāli nodrošina ilgu (~200 ms) sirds kambara darbības potenciālu",
+        "Purkinje šķiedras ir modificētas sirds muskuļu šūnas — lielākas par kardiomiocītiem, ar mazāk miofibrillām un daudziem mitohondrijiem"
+      ],
+      "explanation": "Ir tieši otrādi: sirds kambara darbības potenciāls ir **~200 ms** — aptuveni **40 reizes garāks** par skeleta muskuļa (~5 ms) un **100 reizes garāks** par motorā neirona (~2 ms) darbības potenciālu!",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_057",
+      "type": "checkbox",
+      "tags": [
+        "gludā muskulatūra",
+        "lokalizācija",
+        "morfoloģija"
+      ],
+      "question": "Kuras pazīmes un lokalizācijas vietas raksturo **gludo muskulatūru**? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Atrodas gremošanas traktā, elpošanas un uroģenitālajā sistēmā, asinsvadu/limfvadu sienās un ādā (matu cēlājmuskulīši)",
+        "Šūnas ir vārpstveida ar smailiem galiem, garumā no 20 µm (mazie asinsvadi) līdz 500 µm (dzemde grūtniecībā)",
+        "Šūnām ir viens garens, centrāli novietots kodols, un tās savstarpēji savienotas ar spraugveida savienojumiem",
+        "T sistēmas vietā plazmas membrānā ir liels skaits invagināciju",
+        "Gludajām muskuļu šūnām gaismas mikroskopā redzams izteikts šķērssvītrojums un interkalārie diski"
+      ],
+      "answer": [
+        "Atrodas gremošanas traktā, elpošanas un uroģenitālajā sistēmā, asinsvadu/limfvadu sienās un ādā (matu cēlājmuskulīši)",
+        "Šūnas ir vārpstveida ar smailiem galiem, garumā no 20 µm (mazie asinsvadi) līdz 500 µm (dzemde grūtniecībā)",
+        "Šūnām ir viens garens, centrāli novietots kodols, un tās savstarpēji savienotas ar spraugveida savienojumiem",
+        "T sistēmas vietā plazmas membrānā ir liels skaits invagināciju"
+      ],
+      "explanation": "Gludajai muskulatūrai **nav šķērssvītrojuma** (no tā arī nosaukums *gludā*) un **nav interkalāro disku** (tie pieder tikai sirds muskulim), jo tās aktīna un miozīna filamenti nav organizēti regulārās sarkomērās.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "sb14_058",
+      "type": "checkbox",
+      "tags": [
+        "gludā muskulatūra",
+        "blīvie ķermenīši",
+        "miofilamenti"
+      ],
+      "question": "Kuri apgalvojumi par **gludās muskulatūras kontraktilo aparātu** ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Tievie filamenti piestiprināti pie α-aktinīnu saturošiem blīvajiem ķermenīšiem (Z līniju analogiem)",
+        "Blīvie ķermenīši ir saistīti ar starpfilamentiem, kas satur desmīnu un vimentīnu",
+        "Tievie filamenti satur aktīnu, tropomiozīnu un Ca2+-atkarīgos proteīnus kaldesmonu un kalponīnu",
+        "Resnie miozīna II filamenti ir sānpolāri (side-polar), ļaujot tievajiem filamentiem slīdēt pāri visam to garumam",
+        "Gludo muskuļu tievajos filamentos kontrakciju tieši ierosina Ca2+ saistīšanās ar troponīnu C"
+      ],
+      "answer": [
+        "Tievie filamenti piestiprināti pie α-aktinīnu saturošiem blīvajiem ķermenīšiem (Z līniju analogiem)",
+        "Blīvie ķermenīši ir saistīti ar starpfilamentiem, kas satur desmīnu un vimentīnu",
+        "Tievie filamenti satur aktīnu, tropomiozīnu un Ca2+-atkarīgos proteīnus kaldesmonu un kalponīnu",
+        "Resnie miozīna II filamenti ir sānpolāri (side-polar), ļaujot tievajiem filamentiem slīdēt pāri visam to garumam"
+      ],
+      "explanation": "Gludajai muskulatūrai **nav troponīna**! $\\text{Ca}^{2+}$ joni tajā saistās ar **kalmodulīnu**, kas aktivē MLCK un fosforilē miozīna vieglās ķēdes.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_059",
+      "type": "checkbox",
+      "tags": [
+        "gludā muskulatūra",
+        "kontrakcijas mehānisms",
+        "MLCK",
+        "hormoni"
+      ],
+      "question": "Kuri apgalvojumi par **gludās muskulatūras kontrakcijas ierosināšanu un regulāciju** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Kontrakciju var izraisīt mehāniska iestiepšanās (miogēnais reflekss), neirālā depolarizācija (ACh, norepinefrīns) vai hormoni (angiotenzīns II, vazopresīns, tromboksāns A2)",
+        "Ca2+ saistās ar kalmodulīnu, veidojot kompleksu, kas aktivē miozīna vieglo ķēžu kināzi (MLCK)",
+        "MLCK fosforilē miozīna regulējošās vieglās ķēdes, aktivējot aktīna saistīšanās vietu miozīna galvā",
+        "Fosforilācijas dēļ gludās muskulatūras maksimālā kontrakcija notiek lēni (līdz pat sekundei)",
+        "Relaksācija notiek, kad fosfatāze defosforilē miozīna vieglo ķēdi"
+      ],
+      "answer": [
+        "Kontrakciju var izraisīt mehāniska iestiepšanās (miogēnais reflekss), neirālā depolarizācija (ACh, norepinefrīns) vai hormoni (angiotenzīns II, vazopresīns, tromboksāns A2)",
+        "Ca2+ saistās ar kalmodulīnu, veidojot kompleksu, kas aktivē miozīna vieglo ķēžu kināzi (MLCK)",
+        "MLCK fosforilē miozīna regulējošās vieglās ķēdes, aktivējot aktīna saistīšanās vietu miozīna galvā",
+        "Fosforilācijas dēļ gludās muskulatūras maksimālā kontrakcija notiek lēni (līdz pat sekundei)",
+        "Relaksācija notiek, kad fosfatāze defosforilē miozīna vieglo ķēdi"
+      ],
+      "explanation": "Visi pieci apgalvojumi precīzi atspoguļo gludās muskulatūras daudzveidīgo stimulāciju un fermentatīvo $\\text{Ca}^{2+}$–kalmodulīna–MLCK / fosfatāzes ciklu.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "sb14_060",
+      "type": "checkbox",
+      "tags": [
+        "gludā muskulatūra",
+        "sekretorā funkcija",
+        "kolagēns"
+      ],
+      "question": "Kuri fakti par **gludās muskulatūras šūnu sekretoro funkciju** (46. slaids) ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Perinukleārajā zonā tām ir labi attīstīts graudainais ET (rET) un Goldži aparāts",
+        "Tās sintezē IV tipa (bazālās laminas) un III tipa (retikulāro) kolagēnu, elastīnu, proteoglikānus un multiadhezīvos glikoproteīnus",
+        "Asinsvadu sienās un dzemdē tās izdala arī lielu daudzumu I tipa kolagēna un elastīna",
+        "Izņemot spraugveida savienojumu vietas, gludo muskuļu šūnas ir apņemtas ar ārējo laminu",
+        "Gludās muskulatūras šūnas pilnībā nespēj sintezēt nevienu ekstracelulārā matriksa proteīnu"
+      ],
+      "answer": [
+        "Perinukleārajā zonā tām ir labi attīstīts graudainais ET (rET) un Goldži aparāts",
+        "Tās sintezē IV tipa (bazālās laminas) un III tipa (retikulāro) kolagēnu, elastīnu, proteoglikānus un multiadhezīvos glikoproteīnus",
+        "Asinsvadu sienās un dzemdē tās izdala arī lielu daudzumu I tipa kolagēna un elastīna",
+        "Izņemot spraugveida savienojumu vietas, gludo muskuļu šūnas ir apņemtas ar ārējo laminu"
+      ],
+      "explanation": "Gludie miocīti ir divfunkcionālas šūnas: papildus kontrakcijai tie aktīvi veido un uztur apkārtējo saistaudu matriksu, kas ir īpaši būtiski elastīgajās artērijās un dzemdes sienā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_061",
+      "type": "checkbox",
+      "tags": [
+        "skeleta muskuļu šķiedru tipi",
+        "NADH-TR",
+        "metabolisms"
+      ],
+      "question": "Kuri apgalvojumi par **trīs skeleta muskuļu šķiedru tipiem** (I, IIa, IIb) un **NADH-TR krāsošanu** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "I tipa (lēnās oksidatīvās) šķiedras ir mazas, sarkanas, bagātas ar mitohondrijiem, mioglobīnu un citohromiem (garo distanču skriešana)",
+        "IIa tipa (ātrās oksidatīvās glikolītiskās) šķiedras ir vidējas, satur daudz mitohondriju, mioglobīna un glikogēna, spēj veikt arī anaerobo glikolīzi",
+        "IIb tipa (ātrās glikolītiskās) šķiedras ir lielas, gaiši rozā, ar augstu anaerobo enzīmu aktivitāti un lielām glikogēna rezervēm (sprints)",
+        "NADH-TR reakcija notiek mitohondrijos un kalpo kā oksidatīvās fosforilācijas indikators, tumšāk iekrāsojot I tipa šķiedras",
+        "IIb tipa šķiedrām ir visaugstākais mitohondriju un mioglobīna saturs starp visiem trim tipiem"
+      ],
+      "answer": [
+        "I tipa (lēnās oksidatīvās) šķiedras ir mazas, sarkanas, bagātas ar mitohondrijiem, mioglobīnu un citohromiem (garo distanču skriešana)",
+        "IIa tipa (ātrās oksidatīvās glikolītiskās) šķiedras ir vidējas, satur daudz mitohondriju, mioglobīna un glikogēna, spēj veikt arī anaerobo glikolīzi",
+        "IIb tipa (ātrās glikolītiskās) šķiedras ir lielas, gaiši rozā, ar augstu anaerobo enzīmu aktivitāti un lielām glikogēna rezervēm (sprints)",
+        "NADH-TR reakcija notiek mitohondrijos un kalpo kā oksidatīvās fosforilācijas indikators, tumšāk iekrāsojot I tipa šķiedras"
+      ],
+      "explanation": "**IIb tipa** šķiedrām ir **viszemākais** mitohondriju un mioglobīna saturs (tāpēc tās ir baltas/gaiši rozā un NADH-TR krāsojumā paliek visgaišākās), savukārt visbagātākās ar mitohondrijiem un mioglobīnu ir **I tipa** šķiedras.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "sb14_062",
+      "type": "checkbox",
+      "tags": [
+        "salīdzinājums",
+        "skeleta muskuļi",
+        "sirds muskuļaudi",
+        "gludā muskulatūra"
+      ],
+      "question": "Kuri **salīdzinošie pāri** starp trim muskuļaudu veidiem ir norādīti pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Šķērssvītrotie muskuļi: skeleta un sirds muskulatūra",
+        "Gribai nepakļautie muskuļi: sirds un gludā muskulatūra",
+        "Spraugveida savienojumi starp šūnām: sirds un gludā muskulatūra",
+        "Troponīna klātbūtne tievajos filamentos: skeleta un sirds muskulatūra",
+        "Bipolāri resnie miozīna II filamenti: gludā muskulatūra (bet sānpolāri — skeleta muskulī)"
+      ],
+      "answer": [
+        "Šķērssvītrotie muskuļi: skeleta un sirds muskulatūra",
+        "Gribai nepakļautie muskuļi: sirds un gludā muskulatūra",
+        "Spraugveida savienojumi starp šūnām: sirds un gludā muskulatūra",
+        "Troponīna klātbūtne tievajos filamentos: skeleta un sirds muskulatūra"
+      ],
+      "explanation": "Pēdējais pāris ir apgriezts otrādi: **bipolāri** resnie miozīna II filamenti ir **šķērssvītrotajā** (skeleta un sirds) muskulatūrā, savukārt **sānpolāri (*side-polar*)** — **gludajā** muskulatūrā!",
+      "image": null,
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,10 +1,12 @@
 /**
  * BioRecall Renderer Entry Point.
- * Orchestrates application state, IPC sync, modal validation, and keyboard-first routing.
+ * Orchestrates application state, IPC sync, image paste/drop, modal validation,
+ * and keyboard-first routing.
  */
 
 import { t, toggleLocale, applyStaticTranslations } from './i18n.js';
 import { sanitizeAndParseDeckInput } from './jsonSanitizer.js';
+import { extractImageFromTransfer, processImageBlob } from './imageProcessor.js';
 import {
   buildFilteredPool,
   createQuizSession,
@@ -22,6 +24,8 @@ import {
   updateStartButton,
   renderQuizCard,
   updateCheckboxOptionVisuals,
+  updateCardImageSlot,
+  updatePasteHint,
   revealQuizCard,
   renderSummaryScreen,
   populateImportDeckSelect,
@@ -39,9 +43,9 @@ const state = {
   progress: {},
   selectedDeckIds: new Set(),
   config: {
-    mode: 'all',      // 'all' | 'weak' | 'new'
-    limit: '25',      // '10' | '25' | '50' | 'all'
-    type: 'both',     // 'both' | 'mcq' | 'checkbox' | 'open'
+    mode: 'all',
+    limit: '25',
+    type: 'both',
     requeueMissed: true,
   },
   session: null,
@@ -55,48 +59,52 @@ const state = {
   },
   importModal: {
     open: false,
-    targetMode: 'existing', // 'existing' | 'new'
+    targetMode: 'existing',
     parsedResult: null,
   },
 };
 
 let lightbox = null;
+let dragCounter = 0;
 
 // ---------------------------------------------------------------------------
 // Data Loading & Home Rendering
 // ---------------------------------------------------------------------------
 
 async function loadAllData({ silent = false } = {}) {
-  const [{ decks, errors }, progress] = await Promise.all([
-    window.api.getDecks(),
-    window.api.getProgress(),
-  ]);
+  try {
+    const [{ decks, errors }, progress] = await Promise.all([
+      window.api.getDecks(),
+      window.api.getProgress(),
+    ]);
 
-  const isFirstLoad = state.decks.length === 0 && state.selectedDeckIds.size === 0;
-  const previousIds = new Set(state.decks.map((d) => d.deck_id));
+    const isFirstLoad = state.decks.length === 0 && state.selectedDeckIds.size === 0;
+    const previousIds = new Set(state.decks.map((d) => d.deck_id));
 
-  state.decks = decks;
-  state.parseErrors = errors;
-  state.progress = progress || {};
+    state.decks = decks;
+    state.parseErrors = errors;
+    state.progress = progress || {};
 
-  // Auto-select all decks on first boot, or auto-select newly dropped deck files
-  for (const deck of decks) {
-    if (isFirstLoad || !previousIds.has(deck.deck_id)) {
-      state.selectedDeckIds.add(deck.deck_id);
+    for (const deck of decks) {
+      if (isFirstLoad || !previousIds.has(deck.deck_id)) {
+        state.selectedDeckIds.add(deck.deck_id);
+      }
     }
-  }
 
-  // Prune deleted decks from selection
-  const currentIds = new Set(decks.map((d) => d.deck_id));
-  for (const id of Array.from(state.selectedDeckIds)) {
-    if (!currentIds.has(id)) state.selectedDeckIds.delete(id);
-  }
+    const currentIds = new Set(decks.map((d) => d.deck_id));
+    for (const id of Array.from(state.selectedDeckIds)) {
+      if (!currentIds.has(id)) state.selectedDeckIds.delete(id);
+    }
 
-  renderHome();
-  populateImportDeckSelect(state.decks);
+    renderHome();
+    populateImportDeckSelect(state.decks);
 
-  if (!silent) {
-    showToast(t('toastRefreshed', { count: decks.length }), 'success');
+    if (!silent) {
+      showToast(t('toastRefreshed', { count: decks.length }), 'success');
+    }
+  } catch (err) {
+    console.error('[BioRecall] Failed to load decks:', err);
+    showToast(err instanceof Error ? err.message : String(err), 'error');
   }
 }
 
@@ -232,7 +240,6 @@ async function handleGrade(outcome, { explicitMaster = false } = {}) {
   const res = recordCardOutcome(state.session, state.progress, outcome, { explicitMaster });
   if (!res) return;
 
-  // Fire atomic save in background without blocking the next card transition (0 ms UX)
   window.api.saveProgress(state.progress).catch((err) => {
     console.error('[BioRecall] Failed to save progress:', err);
   });
@@ -259,6 +266,101 @@ function exitQuizToHome() {
 }
 
 // ---------------------------------------------------------------------------
+// Quick Image Paste / Drop & Removal
+// ---------------------------------------------------------------------------
+
+function syncQuestionImageInMemory(deckId, questionId, target, relativePath) {
+  // Update all copies in current session queue (including re-queued items)
+  if (state.session) {
+    for (const qItem of state.session.queue) {
+      if (qItem.deckId === deckId && qItem.question.id === questionId) {
+        qItem.question[target] = relativePath;
+      }
+    }
+  }
+
+  // Update master decks cache in memory
+  const deck = state.decks.find((d) => d.deck_id === deckId);
+  if (deck) {
+    const q = deck.questions.find((entry) => entry.id === questionId);
+    if (q) q[target] = relativePath;
+  }
+}
+
+async function attachImageBlobToCurrentCard(blob) {
+  if (state.screen !== 'quiz' || !state.session) return;
+  const item = state.session.queue[state.session.index];
+  if (!item) return;
+
+  // Smart target: before reveal -> question_image; after reveal -> explanation image
+  const target = state.cardState.revealed ? 'image' : 'question_image';
+
+  try {
+    const { bytes, ext, sizeKb } = await processImageBlob(blob);
+    const res = await window.api.attachImage({
+      deckId: item.deckId,
+      questionId: item.question.id,
+      target,
+      bytes,
+      ext,
+    });
+
+    syncQuestionImageInMemory(item.deckId, item.question.id, target, res.relativePath);
+    updateCardImageSlot(target, res.relativePath);
+
+    const toastKey = target === 'question_image' ? 'toastImageAttachedQ' : 'toastImageAttachedExp';
+    showToast(t(toastKey, { size: sizeKb }), 'success');
+  } catch (err) {
+    console.error('[BioRecall] Failed to attach image:', err);
+    showToast(err instanceof Error ? err.message : String(err), 'error');
+  }
+}
+
+async function handleRemoveCardImage(target) {
+  if (state.screen !== 'quiz' || !state.session) return;
+  const item = state.session.queue[state.session.index];
+  if (!item) return;
+
+  try {
+    await window.api.removeImage({
+      deckId: item.deckId,
+      questionId: item.question.id,
+      target,
+    });
+
+    syncQuestionImageInMemory(item.deckId, item.question.id, target, null);
+    updateCardImageSlot(target, null);
+    showToast(t('toastImageRemoved'), 'info');
+  } catch (err) {
+    showToast(err instanceof Error ? err.message : String(err), 'error');
+  }
+}
+
+function handleGlobalPaste(e) {
+  if (state.screen !== 'quiz' || !state.session) return;
+  if (state.importModal.open || (lightbox && lightbox.isOpen())) return;
+
+  const imageBlob = extractImageFromTransfer(e.clipboardData);
+  if (!imageBlob) return; // Allow normal text pasting into scratchpad
+
+  e.preventDefault();
+  attachImageBlobToCurrentCard(imageBlob);
+}
+
+function setDropOverlayVisible(visible) {
+  const overlay = document.getElementById('quizDropOverlay');
+  const overlayText = document.getElementById('quizDropOverlayText');
+  if (!overlay) return;
+
+  if (visible && overlayText) {
+    overlayText.textContent = state.cardState.revealed
+      ? t('dropHintExplanation')
+      : t('dropHintQuestion');
+  }
+  overlay.classList.toggle('hidden', !visible);
+}
+
+// ---------------------------------------------------------------------------
 // Quick Paste & Append JSON Modal
 // ---------------------------------------------------------------------------
 
@@ -266,7 +368,6 @@ function openImportModal() {
   state.importModal.open = true;
   populateImportDeckSelect(state.decks);
 
-  // If no decks exist yet, automatically switch to "Create New Deck"
   const defaultMode = state.decks.length === 0 ? 'new' : 'existing';
   setImportTargetMode(defaultMode);
 
@@ -294,10 +395,10 @@ function setImportTargetMode(mode) {
 
   document.getElementById('importExistingDeckWrap').classList.toggle('hidden', mode !== 'existing');
   document.getElementById('importNewDeckFields').classList.toggle('hidden', mode !== 'new');
-  updateImportPreview();
+  updateImportPreview({ autofillMeta: true });
 }
 
-function updateImportPreview() {
+function updateImportPreview({ autofillMeta = false } = {}) {
   const raw = document.getElementById('importJsonInput').value;
   const previewBox = document.getElementById('importPreviewBox');
   const confirmBtn = document.getElementById('importConfirmBtn');
@@ -305,8 +406,7 @@ function updateImportPreview() {
   const result = sanitizeAndParseDeckInput(raw);
   state.importModal.parsedResult = result;
 
-  // Auto-populate new deck metadata if user pasted a full deck JSON
-  if (result.ok && result.deckMeta && state.importModal.targetMode === 'new') {
+  if (autofillMeta && result.ok && result.deckMeta && state.importModal.targetMode === 'new') {
     const idInput = document.getElementById('importNewDeckId');
     const subjInput = document.getElementById('importNewDeckSubject');
     const titleInput = document.getElementById('importNewDeckTitle');
@@ -334,7 +434,6 @@ function updateImportPreview() {
   const checkboxCount = result.questions.filter((q) => q.type === 'checkbox').length;
   const openCount = result.questions.length - mcqCount - checkboxCount;
 
-  // Check target readiness
   let targetError = null;
   if (state.importModal.targetMode === 'existing') {
     const selectedId = document.getElementById('importDeckSelect').value;
@@ -421,17 +520,38 @@ function isTextInputFocused() {
   return tag === 'TEXTAREA' || tag === 'INPUT' || tag === 'SELECT' || active.isContentEditable;
 }
 
+function openActiveCardImageInLightbox() {
+  if (!state.session) return false;
+  const item = state.session.queue[state.session.index];
+  if (!item) return false;
+
+  // Prefer explanation image once revealed; otherwise open question image
+  const expThumb = document.getElementById('quizImageThumb');
+  const qThumb = document.getElementById('quizQuestionImageThumb');
+
+  if (state.cardState.revealed && item.question.image && expThumb?.src) {
+    lightbox.open(expThumb.src);
+    return true;
+  }
+  if (item.question.question_image && qThumb?.src) {
+    lightbox.open(qThumb.src);
+    return true;
+  }
+  return false;
+}
+
 function handleGlobalKeydown(e) {
-  // 1. Lightbox has highest keyboard priority
+  // Ignore shortcuts when Ctrl/Alt/Meta is held (so Ctrl+V, Ctrl+C, etc. work natively)
+  const hasModifier = e.ctrlKey || e.metaKey || e.altKey;
+
   if (lightbox && lightbox.isOpen()) {
-    if (e.key === 'Escape' || e.key.toLowerCase() === 'i') {
+    if (e.key === 'Escape' || (!hasModifier && e.key.toLowerCase() === 'i')) {
       e.preventDefault();
       lightbox.close();
     }
     return;
   }
 
-  // 2. Import Modal
   if (state.importModal.open) {
     if (e.key === 'Escape') {
       e.preventDefault();
@@ -440,9 +560,8 @@ function handleGlobalKeydown(e) {
     return;
   }
 
-  // 3. Home Screen
   if (state.screen === 'home') {
-    if (e.key === 'Enter' && !isTextInputFocused()) {
+    if (e.key === 'Enter' && !hasModifier && !isTextInputFocused()) {
       const btn = document.getElementById('startQuizBtn');
       if (btn && !btn.disabled) {
         e.preventDefault();
@@ -452,7 +571,6 @@ function handleGlobalKeydown(e) {
     return;
   }
 
-  // 4. Summary Screen
   if (state.screen === 'summary') {
     if (e.key === 'Escape') {
       e.preventDefault();
@@ -461,26 +579,35 @@ function handleGlobalKeydown(e) {
     return;
   }
 
-  // 5. Active Quiz Runner
   if (state.screen === 'quiz' && state.session) {
     const item = state.session.queue[state.session.index];
     if (!item) return;
 
     const typing = isTextInputFocused();
 
-    // Esc exits quiz even if scratchpad is focused
     if (e.key === 'Escape') {
       e.preventDefault();
       exitQuizToHome();
       return;
     }
 
-    // Ctrl+Enter from scratchpad immediately reveals Open answer
     if (typing) {
       if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && !state.cardState.revealed) {
         e.preventDefault();
         document.activeElement.blur();
         handleOpenReveal();
+      }
+      return;
+    }
+
+    if (hasModifier) return;
+
+    const keyLower = e.key.toLowerCase();
+
+    // [I] opens lightbox both pre-reveal (question_image) and post-reveal (explanation image)
+    if (keyLower === 'i') {
+      if (openActiveCardImageInLightbox()) {
+        e.preventDefault();
       }
       return;
     }
@@ -516,17 +643,6 @@ function handleGlobalKeydown(e) {
     }
 
     // Post-Answer (Revealed) State
-    const keyLower = e.key.toLowerCase();
-
-    if (keyLower === 'i' && item.question.image) {
-      const src = window.api.resolveAssetUrl(item.question.image);
-      if (src) {
-        e.preventDefault();
-        lightbox.open(src);
-      }
-      return;
-    }
-
     if (keyLower === 'a' || e.key === '1') {
       e.preventDefault();
       handleGrade('again');
@@ -580,6 +696,41 @@ function bindSegmentedGroup(groupId, onChange) {
   });
 }
 
+function bindDragAndDrop() {
+  const card = document.getElementById('quizCard');
+  if (!card) return;
+
+  // Prevent Electron from navigating to a dropped file anywhere in the window
+  window.addEventListener('dragover', (e) => e.preventDefault());
+  window.addEventListener('drop', (e) => e.preventDefault());
+
+  card.addEventListener('dragenter', (e) => {
+    if (state.screen !== 'quiz') return;
+    e.preventDefault();
+    dragCounter += 1;
+    setDropOverlayVisible(true);
+  });
+
+  card.addEventListener('dragleave', (e) => {
+    if (state.screen !== 'quiz') return;
+    e.preventDefault();
+    dragCounter = Math.max(0, dragCounter - 1);
+    if (dragCounter === 0) setDropOverlayVisible(false);
+  });
+
+  card.addEventListener('drop', (e) => {
+    if (state.screen !== 'quiz') return;
+    e.preventDefault();
+    dragCounter = 0;
+    setDropOverlayVisible(false);
+
+    const imageBlob = extractImageFromTransfer(e.dataTransfer);
+    if (imageBlob) {
+      attachImageBlobToCurrentCard(imageBlob);
+    }
+  });
+}
+
 function bindEvents() {
   // Topbar
   document.getElementById('refreshDecksBtn').addEventListener('click', () => loadAllData());
@@ -593,12 +744,7 @@ function bindEvents() {
   document.getElementById('langToggleBtn').addEventListener('click', () => {
     toggleLocale();
     if (state.screen === 'home') renderHome();
-    if (state.screen === 'quiz' && state.session) {
-      const item = state.session.queue[state.session.index];
-      if (item && !state.cardState.revealed) {
-        loadCurrentCard();
-      }
-    }
+    if (state.screen === 'quiz') updatePasteHint(state.cardState.revealed);
   });
 
   // Home selection controls
@@ -642,9 +788,20 @@ function bindEvents() {
     .getElementById('quizGradeMasterBtn')
     .addEventListener('click', () => handleGrade('got_it', { explicitMaster: true }));
 
+  // Image Lightbox & Remove Controls
+  document.getElementById('quizQuestionImageBtn').addEventListener('click', () => {
+    const thumb = document.getElementById('quizQuestionImageThumb');
+    if (thumb?.src) lightbox.open(thumb.src);
+  });
   document.getElementById('quizImageBtn').addEventListener('click', () => {
     const thumb = document.getElementById('quizImageThumb');
-    if (thumb && thumb.src) lightbox.open(thumb.src);
+    if (thumb?.src) lightbox.open(thumb.src);
+  });
+  document.getElementById('quizQuestionImageRemoveBtn').addEventListener('click', () => {
+    handleRemoveCardImage('question_image');
+  });
+  document.getElementById('quizImageRemoveBtn').addEventListener('click', () => {
+    handleRemoveCardImage('image');
   });
 
   // Summary
@@ -664,13 +821,18 @@ function bindEvents() {
   });
 
   bindSegmentedGroup('importTargetMode', setImportTargetMode);
-  document.getElementById('importJsonInput').addEventListener('input', updateImportPreview);
-  document.getElementById('importDeckSelect').addEventListener('change', updateImportPreview);
-  document.getElementById('importNewDeckId').addEventListener('input', updateImportPreview);
-  document.getElementById('importNewDeckTitle').addEventListener('input', updateImportPreview);
+  document
+    .getElementById('importJsonInput')
+    .addEventListener('input', () => updateImportPreview({ autofillMeta: true }));
+  document.getElementById('importDeckSelect').addEventListener('change', () => updateImportPreview());
+  document.getElementById('importNewDeckId').addEventListener('input', () => updateImportPreview());
+  document.getElementById('importNewDeckTitle').addEventListener('input', () => updateImportPreview());
 
-  // Keyboard & Live Filesystem Watcher
+  // Global Keyboard, Paste, Drag-and-Drop & Filesystem Watcher
   window.addEventListener('keydown', handleGlobalKeydown);
+  window.addEventListener('paste', handleGlobalPaste);
+  bindDragAndDrop();
+
   window.api.onDecksChanged(() => {
     if (state.screen === 'home') {
       loadAllData({ silent: true });

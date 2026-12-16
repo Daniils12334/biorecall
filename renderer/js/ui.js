@@ -147,6 +147,47 @@ export function updateStartButton(matchedCount) {
   if (btn) btn.disabled = matchedCount === 0;
 }
 
+// ---------------------------------------------------------------------------
+// Image slot helpers + paste hint (patch: "7. Papildinājumi renderer/js/ui.js")
+// ---------------------------------------------------------------------------
+
+function bindImageSlot(wrapId, imgId, relativePath) {
+  const wrap = document.getElementById(wrapId);
+  const img = document.getElementById(imgId);
+  if (!wrap || !img) return;
+
+  const baseUrl = relativePath ? window.api.resolveAssetUrl(relativePath) : null;
+  if (!baseUrl) {
+    wrap.classList.add('hidden');
+    img.removeAttribute('src');
+    return;
+  }
+
+  // Cache-busting query string guarantees replaced images refresh immediately
+  const bustedUrl = `${baseUrl}?v=${Date.now()}`;
+  img.onerror = () => wrap.classList.add('hidden');
+  img.onload = () => wrap.classList.remove('hidden');
+  img.src = bustedUrl;
+}
+
+export function updateCardImageSlot(target, relativePath) {
+  if (target === 'question_image') {
+    bindImageSlot('quizQuestionImageWrap', 'quizQuestionImageThumb', relativePath);
+  } else {
+    bindImageSlot('quizImageWrap', 'quizImageThumb', relativePath);
+  }
+}
+
+export function updatePasteHint(revealed) {
+  const hint = document.getElementById('quizPasteHint');
+  if (!hint) return;
+  hint.textContent = revealed ? t('pasteHintExplanation') : t('pasteHintQuestion');
+}
+
+// ---------------------------------------------------------------------------
+// Quiz card rendering (replaced by patch)
+// ---------------------------------------------------------------------------
+
 export function renderQuizCard(session, progress, { onSelectMcq, onToggleCheckbox }) {
   const item = session.queue[session.index];
   if (!item) return;
@@ -181,10 +222,10 @@ export function renderQuizCard(session, progress, { onSelectMcq, onToggleCheckbo
 
   document.getElementById('quizQuestionBody').innerHTML = renderMarkdown(question.question);
 
-  const imageWrap = document.getElementById('quizImageWrap');
-  const imageThumb = document.getElementById('quizImageThumb');
-  imageWrap.classList.add('hidden');
-  imageThumb.removeAttribute('src');
+  // Show question_image immediately (before answer reveal); keep explanation image hidden
+  bindImageSlot('quizQuestionImageWrap', 'quizQuestionImageThumb', question.question_image);
+  bindImageSlot('quizImageWrap', 'quizImageThumb', null);
+  updatePasteHint(false);
 
   document.getElementById('quizRevealedSection').classList.add('hidden');
   document.getElementById('quizGradeAgainBtn').classList.remove('is-primary-enter');
@@ -248,6 +289,7 @@ export function renderQuizCard(session, progress, { onSelectMcq, onToggleCheckbo
   }
 }
 
+// NOTE: preserved from the original file — not part of the patch.
 export function updateCheckboxOptionVisuals(selectedIndices) {
   const buttons = document.querySelectorAll('#quizCheckboxOptions .checkbox-option');
   buttons.forEach((btn, idx) => {
@@ -342,17 +384,8 @@ export function revealQuizCard(
     expBody.innerHTML = '';
   }
 
-  const imageWrap = document.getElementById('quizImageWrap');
-  const imageThumb = document.getElementById('quizImageThumb');
-  const assetUrl = question.image ? window.api.resolveAssetUrl(question.image) : null;
-
-  if (assetUrl) {
-    imageThumb.onerror = () => imageWrap.classList.add('hidden');
-    imageThumb.onload = () => imageWrap.classList.remove('hidden');
-    imageThumb.src = assetUrl;
-  } else {
-    imageWrap.classList.add('hidden');
-  }
+  bindImageSlot('quizImageWrap', 'quizImageThumb', question.image);
+  updatePasteHint(true);
 
   let shouldDefaultAgain = false;
   if (question.type === 'mcq') {
@@ -369,6 +402,10 @@ export function revealQuizCard(
 
   document.getElementById('quizRevealedSection').classList.remove('hidden');
 }
+
+// ---------------------------------------------------------------------------
+// Summary screen / import select / lightbox (unchanged)
+// ---------------------------------------------------------------------------
 
 export function renderSummaryScreen(summary) {
   document.getElementById('summaryAccuracy').textContent = `${summary.accuracy}%`;

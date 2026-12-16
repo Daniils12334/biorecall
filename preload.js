@@ -91,6 +91,49 @@ const api = Object.freeze({
     ipcRenderer.invoke('decks:create', { deck_id, subject, title, questions }),
 
   /**
+   * Writes an image file into the deck's assets/ directory and updates the
+   * question's `image` field with the deck-relative path.
+   *
+   * @param {{
+   *   deckId: string,
+   *   questionId: string,
+   *   target: 'question' | 'answer' | 'explanation',
+   *   bytes: Uint8Array | ArrayBuffer | number[],
+   *   ext: string
+   * }} params
+   * @returns {Promise<{
+   *   success: boolean,
+   *   deckId: string,
+   *   questionId: string,
+   *   target: string,
+   *   relativePath: string,
+   *   assetUrl: string
+   * }>}
+   */
+  attachImage: ({ deckId, questionId, target, bytes, ext }) =>
+    ipcRenderer.invoke('decks:attachImage', { deckId, questionId, target, bytes, ext }),
+
+  /**
+   * Removes an attached image from a question and deletes the file on disk
+   * (if no other question references it). Sets the question's `image` to null.
+   *
+   * @param {{
+   *   deckId: string,
+   *   questionId: string,
+   *   target: 'question' | 'answer' | 'explanation'
+   * }} params
+   * @returns {Promise<{
+   *   success: boolean,
+   *   deckId: string,
+   *   questionId: string,
+   *   target: string,
+   *   fileDeleted: boolean
+   * }>}
+   */
+  removeImage: ({ deckId, questionId, target }) =>
+    ipcRenderer.invoke('decks:removeImage', { deckId, questionId, target }),
+
+  /**
    * Opens the local /decks/ directory in the OS file explorer.
    * @returns {Promise<{ success: boolean, error: string | null, path: string }>}
    */
