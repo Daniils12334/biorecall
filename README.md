@@ -71,7 +71,7 @@ Place `.json` files inside `decks/` and images inside `decks/assets/<deck_id>/`:
     }
   ]
 }
-
+```
 #SHOWCASE
 
 <p align="center">
@@ -80,3 +80,4 @@ Place `.json` files inside `decks/` and images inside `decks/assets/<deck_id>/`:
   <img src="showcase/main.png" alt="Main" width="600"><br><br>
   <img src="showcase/mq.png" alt="MQ" width="600">
 </p>
+
