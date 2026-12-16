@@ -71,3 +71,12 @@ Place `.json` files inside `decks/` and images inside `decks/assets/<deck_id>/`:
     }
   ]
 }
+
+#SHOWCASE
+
+<p align="center">
+  <img src="showcase/answer.png" alt="Answer" width="600"><br><br>
+  <img src="showcase/checbox.png" alt="Checkbox" width="600"><br><br>
+  <img src="showcase/main.png" alt="Main" width="600"><br><br>
+  <img src="showcase/mq.png" alt="MQ" width="600">
+</p>
