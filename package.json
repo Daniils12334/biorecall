@@ -1,0 +1,26 @@
+{
+  "name": "biorecall",
+  "version": "1.0.0",
+  "description": "Fast, local-first, offline active-recall desktop study app with Markdown & KaTeX support.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "electron",
+    "flashcards",
+    "active-recall",
+    "quiz",
+    "katex",
+    "offline"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "katex": "^0.16.11",
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0"
+  }
+}

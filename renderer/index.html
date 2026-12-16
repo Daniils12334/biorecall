@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' biorecall-asset: data:;"
+  />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioRecall</title>
+
+  <link rel="stylesheet" href="../node_modules/katex/dist/katex.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">BioRecall</span>
+      <span class="brand-tag">OFFLINE</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button id="refreshDecksBtn" class="btn btn-ghost btn-sm" type="button" data-i18n="refreshDecks">
+        Atsvaidzināt
+      </button>
+      <button id="openFolderBtn" class="btn btn-ghost btn-sm" type="button" data-i18n="openFolder">
+        Atvērt mapi
+      </button>
+      <button id="openImportModalBtn" class="btn btn-secondary btn-sm" type="button" data-i18n="quickImport">
+        + Ielīmēt JSON
+      </button>
+      <button id="langToggleBtn" class="btn btn-ghost btn-sm btn-mono" type="button" title="Toggle language">
+        LV
+      </button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- SCREEN 1: QUIZ GENERATOR (HOME) -->
+    <section id="screen-home" class="screen screen-active" aria-label="Quiz Generator">
+      <div id="parseErrorsBanner" class="error-banner hidden" role="alert"></div>
+
+      <div class="home-grid">
+        <div class="panel panel-decks">
+          <div class="panel-header">
+            <h2 class="panel-title" data-i18n="decksHeading">Kāršu komplekti</h2>
+            <div class="panel-header-actions">
+              <button id="selectAllDecksBtn" class="btn-link" type="button" data-i18n="selectAll">Visi</button>
+              <span class="sep">·</span>
+              <button id="selectNoneDecksBtn" class="btn-link" type="button" data-i18n="selectNone">Neviens</button>
+            </div>
+          </div>
+
+          <div id="deckTree" class="deck-tree"></div>
+        </div>
+
+        <aside class="panel panel-config">
+          <div class="panel-header">
+            <h2 class="panel-title" data-i18n="sessionConfig">Sesijas iestatījumi</h2>
+          </div>
+
+          <div class="config-body">
+            <div class="config-group">
+              <label class="config-label" data-i18n="modeLabel">Režīms</label>
+              <div id="modeGroup" class="segmented-control vertical" role="radiogroup">
+                <button class="seg-btn active" type="button" data-value="all" data-i18n="modeAll">
+                  Visi (sajaukti)
+                </button>
+                <button class="seg-btn" type="button" data-value="weak" data-i18n="modeWeak">
+                  Vājākie un kļūdas (līmenis &lt; 2)
+                </button>
+                <button class="seg-btn" type="button" data-value="new" data-i18n="modeNew">
+                  Tikai jaunie (līmenis = 0)
+                </button>
+              </div>
+            </div>
+
+            <div class="config-group">
+              <label class="config-label" data-i18n="limitLabel">Jautājumu skaits</label>
+              <div id="limitGroup" class="segmented-control" role="radiogroup">
+                <button class="seg-btn" type="button" data-value="10">10</button>
+                <button class="seg-btn active" type="button" data-value="25">25</button>
+                <button class="seg-btn" type="button" data-value="50">50</button>
+                <button class="seg-btn" type="button" data-value="all" data-i18n="limitAll">Visi</button>
+              </div>
+            </div>
+
+            <div class="config-group">
+              <label class="config-label" data-i18n="typeLabel">Jautājumu tips</label>
+              <div id="typeGroup" class="segmented-control" role="radiogroup">
+                <button class="seg-btn active" type="button" data-value="both" data-i18n="typeBoth">Visi</button>
+                <button class="seg-btn" type="button" data-value="mcq" data-i18n="typeMcq">MCQ</button>
+                <button class="seg-btn" type="button" data-value="checkbox" data-i18n="typeCheckbox">Checkbox</button>
+                <button class="seg-btn" type="button" data-value="open" data-i18n="typeOpen">Atvērtie</button>
+              </div>
+            </div>
+
+            <div class="config-group">
+              <label class="checkbox-inline">
+                <input id="requeueToggle" type="checkbox" checked />
+                <span data-i18n="requeueLabel">Atkārtot kļūdainos jautājumus sesijas beigās</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="config-footer">
+            <button id="startQuizBtn" class="btn btn-primary btn-lg btn-block" type="button" disabled>
+              <span data-i18n="startQuiz">Sākt testu</span>
+              <span id="matchedCountBadge" class="count-pill">0</span>
+            </button>
+            <p class="shortcut-hint" data-i18n="homeShortcutHint">
+              Padoms: Spied Enter, lai sāktu sesiju
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: ACTIVE QUIZ RUNNER -->
+    <section id="screen-quiz" class="screen" aria-label="Active Quiz">
+      <div class="quiz-shell">
+        <div class="quiz-header">
+          <div class="quiz-header-top">
+            <button id="quizExitBtn" class="btn btn-ghost btn-sm" type="button">
+              <kbd>Esc</kbd> <span data-i18n="exitQuiz">Iziet</span>
+            </button>
+            <div class="quiz-meta">
+              <span id="quizDeckBadge" class="badge badge-deck"></span>
+              <span id="quizMasteryBadge" class="badge"></span>
+            </div>
+            <div id="quizProgressText" class="quiz-progress-text">1 / 10</div>
+          </div>
+
+          <div class="progress-track">
+            <div id="quizProgressFill" class="progress-fill" style="width: 0%"></div>
+          </div>
+
+          <div id="quizTags" class="tag-row"></div>
+        </div>
+
+        <article class="quiz-card">
+          <div id="quizQuestionBody" class="markdown-body question-text"></div>
+
+          <div id="quizImageWrap" class="quiz-image-wrap hidden">
+            <button id="quizImageBtn" class="image-thumb-btn" type="button" title="Zoom (I)">
+              <img id="quizImageThumb" alt="Question illustration" />
+              <span class="image-zoom-hint"><kbd>I</kbd> <span data-i18n="zoomImage">Palielināt</span></span>
+            </button>
+          </div>
+
+          <div id="quizMcqOptions" class="mcq-grid hidden"></div>
+
+          <div id="quizCheckboxArea" class="checkbox-area hidden">
+            <div class="checkbox-hint" data-i18n="checkboxHint">
+              Izvēlies visas pareizās atbildes (taustiņi 1–9), tad nospied Enter
+            </div>
+            <div id="quizCheckboxOptions" class="mcq-grid"></div>
+            <div id="quizCheckboxActions" class="open-actions">
+              <button id="quizCheckboxSubmitBtn" class="btn btn-primary btn-lg" type="button">
+                <span data-i18n="submitCheckbox">Pārbaudīt atbildi</span>
+                <kbd>Enter</kbd>
+              </button>
+            </div>
+          </div>
+
+          <div id="quizOpenArea" class="open-area hidden">
+            <textarea
+              id="quizScratchpad"
+              class="scratchpad"
+              rows="3"
+              data-i18n-placeholder="scratchpadPlaceholder"
+              placeholder="Neobligāts melnraksts atbildes pārdomāšanai (Ctrl+Enter, lai atklātu)..."
+            ></textarea>
+            <div class="open-actions">
+              <button id="quizRevealBtn" class="btn btn-primary btn-lg" type="button">
+                <span data-i18n="showAnswer">Parādīt atbildi</span>
+                <kbd>Space</kbd>
+              </button>
+            </div>
+          </div>
+
+          <div id="quizRevealedSection" class="revealed-section hidden">
+            <div id="quizAnswerBox" class="answer-box">
+              <div class="answer-label" data-i18n="correctAnswerLabel">Pareizā atbilde</div>
+              <div id="quizAnswerBody" class="markdown-body"></div>
+            </div>
+
+            <div id="quizExplanationWrap" class="explanation-box hidden">
+              <div class="explanation-label" data-i18n="explanationLabel">Skaidrojums</div>
+              <div id="quizExplanationBody" class="markdown-body"></div>
+            </div>
+
+            <div class="grading-bar">
+              <button id="quizGradeAgainBtn" class="btn btn-danger btn-grade" type="button">
+                <span class="grade-keys"><kbd>A</kbd> / <kbd>1</kbd></span>
+                <span class="grade-label" data-i18n="gradeAgain">Vēlreiz</span>
+              </button>
+
+              <button id="quizGradeGotItBtn" class="btn btn-success btn-grade" type="button">
+                <span class="grade-keys"><kbd>D</kbd> / <kbd>2</kbd></span>
+                <span class="grade-label" data-i18n="gradeGotIt">Zinu</span>
+              </button>
+
+              <button id="quizGradeMasterBtn" class="btn btn-accent btn-grade-sm" type="button" title="Master immediately (M)">
+                <kbd>M</kbd>
+                <span data-i18n="gradeMaster">Apgūts</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: SESSION SUMMARY -->
+    <section id="screen-summary" class="screen" aria-label="Session Summary">
+      <div class="summary-shell">
+        <div class="summary-card">
+          <h1 class="summary-title" data-i18n="summaryHeading">Sesija pabeigta</h1>
+
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <div id="summaryAccuracy" class="stat-value">0%</div>
+              <div class="stat-label" data-i18n="statAccuracy">Precizitāte</div>
+            </div>
+            <div class="stat-tile">
+              <div id="summaryTime" class="stat-value">00:00</div>
+              <div class="stat-label" data-i18n="statTime">Laiks</div>
+            </div>
+            <div class="stat-tile stat-tile-success">
+              <div id="summaryCorrect" class="stat-value">0</div>
+              <div class="stat-label" data-i18n="statCorrect">Pareizi</div>
+            </div>
+            <div class="stat-tile stat-tile-danger">
+              <div id="summaryMissed" class="stat-value">0</div>
+              <div class="stat-label" data-i18n="statMissed">Kļūdaini</div>
+            </div>
+          </div>
+
+          <div id="summaryMissedSection" class="missed-review hidden">
+            <h3 class="missed-heading" data-i18n="missedListHeading">Jautājumi atkārtošanai</h3>
+            <ul id="summaryMissedList" class="missed-list"></ul>
+          </div>
+
+          <div class="summary-actions">
+            <button id="retryMissedBtn" class="btn btn-primary btn-lg hidden" type="button" data-i18n="retryMissed">
+              Atkārtot kļūdainos jautājumus
+            </button>
+            <button id="backToHomeBtn" class="btn btn-secondary btn-lg" type="button" data-i18n="backToGenerator">
+              Atpakaļ uz sākumu
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: QUICK PASTE & APPEND JSON -->
+  <div id="importModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="importModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="importModalTitle" class="modal-title" data-i18n="importTitle">Ielīmēt un pievienot JSON</h2>
+        <button id="importModalCloseBtn" class="btn-icon" type="button" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="import-mode-row">
+          <div id="importTargetMode" class="segmented-control" role="radiogroup">
+            <button class="seg-btn active" type="button" data-value="existing" data-i18n="importToExisting">
+              Esošam komplektam
+            </button>
+            <button class="seg-btn" type="button" data-value="new" data-i18n="importCreateNew">
+              Izveidot jaunu komplektu
+            </button>
+          </div>
+        </div>
+
+        <div id="importExistingDeckWrap" class="form-row">
+          <label class="form-label" for="importDeckSelect" data-i18n="targetDeckLabel">Mērķa komplekts</label>
+          <select id="importDeckSelect" class="form-input"></select>
+        </div>
+
+        <div id="importNewDeckFields" class="new-deck-grid hidden">
+          <div class="form-row">
+            <label class="form-label" for="importNewDeckId" data-i18n="deckIdLabel">Deck ID (faila nosaukums)</label>
+            <input id="importNewDeckId" class="form-input form-mono" type="text" placeholder="mikrobiol_lekcija7" />
+          </div>
+          <div class="form-row">
+            <label class="form-label" for="importNewDeckSubject" data-i18n="subjectLabel">Priekšmets</label>
+            <input id="importNewDeckSubject" class="form-input" type="text" placeholder="Mikrobioloģija" />
+          </div>
+          <div class="form-row full-span">
+            <label class="form-label" for="importNewDeckTitle" data-i18n="titleLabel">Nosaukums</label>
+            <input id="importNewDeckTitle" class="form-input" type="text" placeholder="7. lekcija: ..." />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label class="form-label" for="importJsonInput" data-i18n="jsonInputLabel">
+            Ielīmē JSON masīvu [...] vai pilnu komplekta objektu {...}
+          </label>
+          <textarea
+            id="importJsonInput"
+            class="form-textarea form-mono"
+            rows="10"
+            spellcheck="false"
+            placeholder='[ { "type": "open", "question": "...", "answer": "..." } ]'
+          ></textarea>
+        </div>
+
+        <div id="importPreviewBox" class="import-preview"></div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="importCancelBtn" class="btn btn-ghost" type="button" data-i18n="cancel">Atcelt</button>
+        <button id="importConfirmBtn" class="btn btn-primary" type="button" disabled data-i18n="importSave">
+          Saglabāt jautājumus
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ZOOMABLE IMAGE LIGHTBOX -->
+  <div id="imageLightbox" class="lightbox-backdrop hidden" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <div class="lightbox-toolbar">
+      <button id="lightboxZoomOutBtn" class="btn btn-ghost btn-sm" type="button">−</button>
+      <span id="lightboxZoomLabel" class="lightbox-zoom-label">100%</span>
+      <button id="lightboxZoomInBtn" class="btn btn-ghost btn-sm" type="button">+</button>
+      <button id="lightboxZoomResetBtn" class="btn btn-ghost btn-sm" type="button">1:1</button>
+      <button id="lightboxCloseBtn" class="btn btn-ghost btn-sm" type="button"><kbd>Esc</kbd> &times;</button>
+    </div>
+    <div id="lightboxStage" class="lightbox-stage">
+      <img id="lightboxImg" alt="Zoomed study visual" draggable="false" />
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="../node_modules/katex/dist/katex.min.js"></script>
+  <script src="../node_modules/katex/dist/contrib/mhchem.min.js"></script>
+  <script src="../node_modules/marked/marked.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1504 @@
+{
+  "deck_id": "mikrobiol_lekcija6",
+  "subject": "Mikrobioloģija",
+  "title": "6. lekcija: Baktēriju sistemātika un arheji",
+  "questions": [
+    {
+      "id": "mb6_001",
+      "type": "mcq",
+      "tags": [
+        "sistemātika",
+        "sugas definīcija",
+        "DDH"
+      ],
+      "question": "Kāds ir klasiskais **DNS/DNS hibridizācijas (DDH)** slieksnis ar tipa kultūras DNS, lai pētāmo baktēriju pieskaitītu tai pašai sugai (Wayne et al., 1987)?",
+      "options": [
+        "≥ 50%",
+        "≥ 70%",
+        "≥ 85%",
+        "≥ 97%"
+      ],
+      "answer": "≥ 70%",
+      "explanation": "Saskaņā ar klasisko molekulāri-ģenētisko kritēriju (L. G. Wayne et al., 1987; J. T. Stanley, 2006), ja pētāmās baktērijas DNS ar kolekcijā uzglabātās **tipa kultūras** (*type strain*) DNS dod **$\\ge 70\\%$ hibridizācijas līmeni** (un hibrīdās DNS kušanas temperatūras starpība $\\Delta T_m \\le 5\\,^\\circ\\text{C}$), abas pieder pie vienas sugas.\n\n* **Svarīgs papildnosacījums:** Papildus DDH obligāti jāpārbauda arī **bioķīmisko īpašību** sakritība ar tipa kultūru.\n* **Robežgadījums:** *Escherichia coli* un *Shigella* ģints pārstāvji ģenētiski dod $\\text{DDH} > 70\\%$ (tātad bioloģiski ir viena suga), taču klīniskās un medicīniskās nozīmes dēļ joprojām tiek izdalīti atsevišķi.",
+      "image": "assets/halobacterium.png",
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_002",
+      "type": "open",
+      "tags": [
+        "sistemātika",
+        "DDH",
+        "metodes"
+      ],
+      "question": "Ar ko klasiskā **DNS/DNS hibridizācija (DDH)** principiāli atšķiras no **PĶR (PCR)**, un kāds ir tās fizikāli-ķīmiskais mehānisms?",
+      "options": [],
+      "answer": "DDH **nepavairo DNS** (nav ne praimeru, ne polimerāzes) — tā fiziski sajauc un komplementāri sapāro abu baktēriju fragmentētos pilnos genomus, mērot dubultspirāļu veidošanās procentu vai kušanas temperatūras nobīdi ($\\Delta T_m$).",
+      "explanation": "**Klasiskās DDH soļi:**\n1. No abām baktērijām izdala pilno genomisko DNS un fragmentē to (~500–1000 b.p.).\n2. Pētāmās baktērijas DNS iezīmē (ar radioaktīvu izotopu vai fluorescējošu birku), bet tipa kultūras DNS pievieno milzīgā pārākumā (~1 : 1000).\n3. Maisījumu karsē (~$95\\,^\\circ\\text{C}$), lai denaturētu dubultspirāles, un atdzesē (~$60\\text{–}65\\,^\\circ\\text{C}$), lai komplementārie pavedieni savienotos (hibridizētos).\n4. Izmēra, cik procentu iezīmētās DNS ir izveidojuši hibrīdās dubultspirāles (vai mēra $\\Delta T_m$).\n\n* **Mūsdienu aizstājējs:** Tā kā klasiskā DDH ir ļoti darbietilpīga un kaprīza, mūsdienās veic pilna genoma sekvencēšanu un ar datoru aprēķina **dDDH** (*digital DDH*, slieksnis $\\ge 70\\%$) un **ANI** (*Average Nucleotide Identity*, slieksnis $\\ge 95\\text{–}96\\%$).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_003",
+      "type": "open",
+      "tags": [
+        "sistemātika",
+        "sugas definīcija",
+        "HGT",
+        "ekoloģija"
+      ],
+      "question": "Kā baktēriju sugu definē **populāciju ģenētikas** (Dykhuizen, 2005) un **ekoloģiskā** (Gogarten et al., 2002) koncepcija?",
+      "options": [],
+      "answer": "**Dykhuizen (2005):** Šūnu kopa, kuras iekšienē **horizontālā gēnu pārnese (HGT)** notiek daudz biežāk nekā ar citām grupām. **Gogarten et al. (2002):** Šūnu kopa, kas no kopējā baktēriju gēnu pula savākusi gēnu kombināciju konkrētai **ekoloģiskajai nišai**.",
+      "explanation": "Tā kā baktērijas vairojas bezdzimumiski, eikariotu bioloģiskās sugas kritērijs (krustošanās) nedarbojas:\n* **HGT kritērijs:** Biežāka transformācija, transdukcija un konjugācija populācijas iekšienē uztur vienotu gēnu fondu un ļauj genomu salīdzinājumā redzēt skaidras robežas starp sugām.\n* **Ekoloģiskais kritērijs:** Baktēriju filoģenēze bieži atspoguļo **ekoloģiju** (dzīvesvietu un vielmaiņas nišu), nevis tikai stingru vertikālu radniecību.\n* **Interesants fakts — pangenoms:** Vienai baktēriju sugai (piem., *E. coli*) dažādu celmu genomi var sakrist tikai par ~40–50% (**kodolgenoms** — pamatfunkcijas), bet pārējie 50–60% (**papildgenoms** jeb *accessory genome*) ir caur HGT iegūti gēni (toksīni, antibiotiku rezistence, kapsulas).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_004",
+      "type": "open",
+      "tags": [
+        "identifikācija",
+        "G+C",
+        "MALDI-TOF"
+      ],
+      "question": "Kādi ir galvenie posmi baktēriju kultūras identificēšanas shēmā (no tīrkultūras līdz molekulārajai analīzei), un ko parāda **G+C procents**?",
+      "options": [],
+      "answer": "Sāk ar **tīrkultūras** iegūšanu $\\rightarrow$ koloniju/šūnu morfoloģija, augšanas īpatnības, bioķīmiskās un antigēnās īpašības $\\rightarrow$ molekulāri-ģenētiskais raksturojums (**G+C %**, DDH, DNS/RNS sekvencēšana) un **proteīnu masspektrometrija**. Ja G+C atšķiras par **$>5\\%$**, celmi nevar piederēt vienai sugai.",
+      "explanation": "* **G+C saturs** ir guanīna un citozīna bāzu īpatsvars kopējā DNS (baktērijām svārstās no ~25% līdz >75%). Vienāds G+C % automātiski nenozīmē vienu sugu (nukleotīdu secība var būt citāda), bet atšķirība $>5\\%$ vienu sugu izslēdz.\n* **Antigēnās īpašības (serotipēšana):** Antivielu reakcija pret virsmas struktūrām (O-antigēns = LPS, H-antigēns = viciņas, K-antigēns = kapsula).\n* **Interesants fakts — MALDI-TOF MS revolūcija:** Mūsdienu klīniskajās laboratorijās proteīnu masspektrometrija (MALDI-TOF) ar lāzeru iztvaicē vienu koloniju un analizē ribosomālo proteīnu masas spektru — sugas nosaukums ir gatavs **2 minūtēs** (agrāk bioķīmiskie testi prasīja 24–48 stundas).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_005",
+      "type": "open",
+      "tags": [
+        "identifikācija",
+        "Grama krāsošana",
+        "šūnapvalks"
+      ],
+      "question": "Izskaidro **krāsošanas pēc Grama** molekulāro mehānismu — kāpēc Grampozitīvās baktērijas kļūst violetas, bet Gramnegatīvās — rozā/sarkanas?",
+      "options": [],
+      "answer": "**Gr(+)** ir biezs peptidoglikāna slānis, kas spirta iedarbībā dehidratējas un aiztur lielo kristālvioletā–joda kompleksu (violetas); **Gr(−)** ir ārējā lipīdu membrāna (spirts to izšķīdina) un plāns peptidoglikāns, tāpēc krāsa izskalojas un šūnas nokrāsojas ar pretkrāsu safranīnu (rozā/sarkanas).",
+      "explanation": "**4 soļu mehānisms:**\n1. **Kristālvioletais** (primārā krāsa) iekļūst visās šūnās.\n2. **Lugola šķīdums (jods)** darbojas kā kodinātājs (*mordant*), veidojot lielu, ūdenī nešķīstošu kristālvioletā–joda kompleksu.\n3. **Atkrāsošana ar spirtu/acetonu (kritiskais solis):** Gr(+) šūnām spirts dehidratē biezo peptidoglikāna tīklu, sašaurinot poras un iesprostojot krāsu. Gr(−) šūnām spirts izšķīdina ārējo lipopolisaharīdu membrānu un viegli izskalo kompleksu cauri plānajam peptidoglikāna slānim.\n4. **Safranīns** (vai fuksīns) iekrāso atkrāsotās Gr(−) šūnas rozā/sarkanā tonī.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_006",
+      "type": "open",
+      "tags": [
+        "identifikācija",
+        "komensālisms",
+        "morfoloģija"
+      ],
+      "question": "Kāds ir molekulārais mehānisms **satelītisma (komensālisma)** fenomenam starp *Haemophilus parainfluenzae* un *Staphylococcus aureus* uz asins agara?",
+      "options": [],
+      "answer": "*H. parainfluenzae* nespēj pati sintezēt koenzīmu **NAD (V faktoru)**; *S. aureus* hemolizē eritrocītus un izdala NAD barotnē, tāpēc *H. parainfluenzae* veido sīkas kolonijas tieši ap *S. aureus* svītru.",
+      "explanation": "* **Komensālisms** ir ekoloģiska mijiedarbība, kurā viens organisms gūst labumu, otram nekaitējot un nepalīdzot.\n* *Haemophilus* ģints baktērijas ir kaprīzas (*fastidious*) — tām augšanai vajadzīgs **V faktors (NAD)** (un *H. influenzae* arī X faktors jeb hemīns). Uz parasta asins agara NAD ir ieslēgts neskartos eritrocītos, bet *S. aureus* ar saviem hemolizīniem tos pārplēš un papildus izdala lieko NAD vidē.\n* **Koloniju morfoloģija tajā pašā slaidā:** **Mikobaktērijas** veido krokotas, vaskainas kolonijas (bagātas ar mikolskābēm), savukārt **aktinobaktērijas** veido blīvas, pūkainas vai ķērpjveida kolonijas ar gaisa micēliju.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_007",
+      "type": "mcq",
+      "tags": [
+        "barotnes",
+        "McConkey agars",
+        "identifikācija"
+      ],
+      "question": "Kuras vielas **Makkonkija (MacConkey) agarā** nodrošina tā *selektīvo* darbību (nomāc Grampozitīvo baktēriju augšanu)?",
+      "options": [
+        "Laktoze un neitrālais sarkanais",
+        "Kristālvioletais un žultsskābes",
+        "Safranīns un nātrija hlorīds",
+        "Penicilīns un asins serums"
+      ],
+      "answer": "Kristālvioletais un žultsskābes",
+      "explanation": "**Selektīvā darbība:** **Kristālvioletais** un **žultsskābes** (*bile salts*) darbojas kā detergenti un bojā Gr(+) baktēriju citoplazmatisko membrānu (tām nav aizsargājošās ārējās membrānas). Tāpēc uz Makkonkija agara aug praktiski tikai Gramnegatīvās zarnu baktērijas (*Enterobacterales*).",
+      "image": "assets/halobacterium.png",
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_008",
+      "type": "mcq",
+      "tags": [
+        "barotnes",
+        "McConkey agars",
+        "identifikācija"
+      ],
+      "question": "Kāpēc *Escherichia coli* kolonijas uz **Makkonkija agara** kļūst koši rozā/sarkanas, bet *Salmonella* vai *Shigella* paliek bezkrāsainas/dzeltenīgas?",
+      "options": [
+        "E. coli sintezē sarkanu pigmentu prodigiozīnu",
+        "E. coli fermentē laktozi, pazeminot barotnes pH un iekrāsojot indikatoru neitrālo sarkano; Salmonella un Shigella laktozi nefermentē",
+        "E. coli ir Grampozitīva un aiztur kristālvioleto",
+        "Salmonella izdala katalāzi, kas atkrāso barotni"
+      ],
+      "answer": "E. coli fermentē laktozi, pazeminot barotnes pH un iekrāsojot indikatoru neitrālo sarkano; Salmonella un Shigella laktozi nefermentē",
+      "explanation": "**Diferenciālā darbība:** Barotne satur **laktozi** un pH indikatoru **neitrālo sarkano** (*neutral red*). Laktozi fermentējošās baktērijas ($\\text{Lac}^+$) izdala organiskās skābes $\\rightarrow$ $\\text{pH} < 6,8$ $\\rightarrow$ kolonijas kļūst **rozā/sarkanas**. Laktozi nefermentējošās ($\\text{Lac}^-$) šķeļ peptonus, izdala amonjaku (paaugstina pH) un veido **bezkrāsainas/dzeltenīgas** kolonijas.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_009",
+      "type": "mcq",
+      "tags": [
+        "identifikācija",
+        "bioķīmiskie testi"
+      ],
+      "question": "Kāda ir **BD BBL™ Crystal™** miniaturizētās identifikācijas sistēmas praktiskā priekšrocība laboratorijā?",
+      "options": [
+        "Tā veic pilna genoma sekvencēšanu bez DNS izdalīšanas",
+        "Tā ir slēgta viena soļa inokulācijas sistēma bez papildus reaģentu pievienošanas un eļļas uzliešanas, identificējot gandrīz 500 organismus",
+        "Tā identificē tikai vīrusus un arhejus",
+        "Tā nosaka sugu 2 minūtēs ar lāzera masspektrometriju"
+      ],
+      "answer": "Tā ir slēgta viena soļa inokulācijas sistēma bez papildus reaģentu pievienošanas un eļļas uzliešanas, identificējot gandrīz 500 organismus",
+      "explanation": "Klasiskajām bioķīmisko testu rindām un vecākām API strēmelēm pēc inkubācijas bija jāpiepilina atsevišķi ķīmiskie reaģenti un anaerobajiem testiem jāuzlej minerāleļļa. **BD BBL™ Crystal™** paneļa dizains to pilnībā novērš — paneli aizver vienā solī, un pēc krāsu/fluorescences profila iegūst bioķīmisko kodu, kas ļauj precīzi identificēt **gandrīz 500 organismus**.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_010",
+      "type": "open",
+      "tags": [
+        "sistemātika",
+        "sugu skaits",
+        "Berdži"
+      ],
+      "question": "Kāds ir zināmo baktēriju sugu skaita mērogs dažādos avotos (Berdži noteicējs, tīrkultūras, apstiprinātie nosaukumi 2026. g., 16S rRNS sekvences, potenciālais skaits), un kāpēc pastāv tik milzīga atšķirība?",
+      "options": [],
+      "answer": "Berdži noteicējs: **4 705 sugas** (805 ģintis); tīrkultūras: **10 800**; apstiprinātie nosaukumi (2026): **22 049**; 16S rRNS daudzveidība: **~40 000**; potenciāli dabā: **miljoni līdz desmiti miljonu**. Atšķirību rada *\"great plate count anomaly\"* — ~99% vides baktēriju vēl neprotam izaudzēt laboratorijā.",
+      "explanation": "* **Kāpēc lielākā daļa neaug uz barotnēm?** Dabā baktērijas bieži ir atkarīgas no citu sugu izdalītajiem metabolītiem (sintrofija), specifiska osmotiskā spiediena, ārkārtīgi zemas barības vielu koncentrācijas (oligotrofijas) vai ļoti lēna dalīšanās ātruma.\n* **Kandidātsugas (*Candidatus*):** Nekultivējamām sugām, kas atklātas tikai ar DNS sekvencēšanu, piešķir provizorisko statusu *Candidatus*.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_011",
+      "type": "mcq",
+      "tags": [
+        "sistemātika",
+        "Berdži"
+      ],
+      "question": "Kuras baktēriju grupas ir apkopotas **Berdži sistemātiskās bakterioloģijas rokasgrāmatas** (*Bergey's Manual*, 2. izd.) 2., 3. un 5. sējumā?",
+      "options": [
+        "V2: Archaea; V3: Actinobacteria; V5: Proteobacteria",
+        "V2: Proteobacteria; V3: Firmicutes; V5: Actinobacteria",
+        "V2: Firmicutes; V3: Spirochaetes; V5: Archaea",
+        "V2: Cyanobacteria; V3: Mollicutes; V5: Proteobacteria"
+      ],
+      "answer": "V2: Proteobacteria; V3: Firmicutes; V5: Actinobacteria",
+      "explanation": "**Berdži 2. izdevuma 5 sējumi (balstīti 16S rRNS filoģenēzē):**\n* **V1 (2001):** *Archaea* un fototrofās baktērijas\n* **V2 (2005):** *Proteobacteria* (2A ievads, 2B *Gammaproteobacteria*, 2C pārējās *Proteobacteria*)\n* **V3 (2009):** *Firmicutes* (Gr+ ar zemu G+C)\n* **V4 (2011):** *Bacteroidetes*, *Spirochaetes*, *Tenericutes* (*Mollicutes*) u.c.\n* **V5 (2012, divās daļās):** *Actinobacteria* (Gr+ ar augstu G+C)",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_012",
+      "type": "mcq",
+      "tags": [
+        "sistemātika",
+        "nomenklatūra"
+      ],
+      "question": "Kā mūsdienu standartizētajā prokariotu tipu nomenklatūrā (galotne **-ota**, ICSP 2021) sauc tradicionālos tipus *Proteobacteria*, *Firmicutes* un *Actinobacteria*?",
+      "options": [
+        "Pseudomonadota, Bacillota, Actinomycetota",
+        "Enterobacterota, Staphylococcota, Mycobacterota",
+        "Proteota, Firmota, Actinota",
+        "Gammaproteota, Clostridiota, Streptomycetota"
+      ],
+      "answer": "Pseudomonadota, Bacillota, Actinomycetota",
+      "explanation": "2021. gadā Starptautiskā Prokariotu sistemātikas komiteja (ICSP) vienādoja visu baktēriju tipu (*phyla*) nosaukumus, veidojot tos no tipiskās ģints nosaukuma + galotnes **-ota**:\n* *Proteobacteria* $\\rightarrow$ ***Pseudomonadota***\n* *Firmicutes* $\\rightarrow$ ***Bacillota***\n* *Actinobacteria* $\\rightarrow$ ***Actinomycetota***\n* *Spirochaetes* $\\rightarrow$ ***Spirochaetota***\n* *Cyanobacteria* $\\rightarrow$ ***Cyanobacteriota***\n* *Chlamydiae* $\\rightarrow$ ***Chlamydiota***",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_013",
+      "type": "open",
+      "tags": [
+        "molekulārā sistemātika",
+        "16S rRNS"
+      ],
+      "question": "Kāpēc tieši **16S rRNS gēns** kļuva par prokariotu molekulārās sistemātikas \"zelta standartu\", un kādi ir tā ierobežojumi?",
+      "options": [],
+      "answer": "Tam ir **mozaīkas uzbūve**: **konservatīvie reģioni** (vienādi visām baktērijām — ļauj izmantot universālus PĶR praimerus) mijas ar **9 hipervariablajiem reģioniem (V1–V9)**, kas darbojas kā \"molekulārais pulkstenis\". Ierobežojums: lēni evolucionējošām sugām 16S rRNS sakrīt par >99%, un šūnā var būt vairākas atšķirīgas šī gēna kopijas.",
+      "explanation": "* **Funkcija:** 16S rRNS (~1500 nukleotīdi) veido prokariotu ribosomas mazās subvienības (30S) strukturālo un katalītisko kodolu, tāpēc tas sastopams visos prokariotos un ļoti reti tiek pārnests ar HGT.\n* **Izņēmums:** Piemēram, *E. coli* genomā ir 7 kopijas ar 16S rRNS gēnu, bet *Bacillus* vai *Streptomyces* ģintīs divām atšķirīgām sugām 16S rRNS var sakrist pat par **99,5%**. Tāpēc mūsdienās izšķirošs ir pilnais genoms (**ANI**).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_014",
+      "type": "mcq",
+      "tags": [
+        "molekulārā sistemātika",
+        "16S rRNS",
+        "ANI"
+      ],
+      "question": "Kā laika gaitā mainījās **16S rRNS sekvences sakritības slieksnis** baktēriju sugas noteikšanai (1998 $\\rightarrow$ 2014 $\\rightarrow$ 2019)?",
+      "options": [
+        "90% → 95% → 97%",
+        "95% → 97% → 98%",
+        "97% → 98,65% → 98,7%",
+        "98% → 99% → 99,9%"
+      ],
+      "answer": "97% → 98,65% → 98,7%",
+      "explanation": "* **1998. gads:** Noteica 97% robežu (ja $<97\\%$, tad DDH noteikti būs $<60\\text{–}70\\%$).\n* **2014. gads:** Plašākas datubāzes pierādīja, ka 97% ir pārāk zems slieksnis — to pacēla uz **98,65%**.\n* **2019. gads:** Standarts ir **98,7%**, kombinējot to ar pilnā genoma parametriem.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_015",
+      "type": "mcq",
+      "tags": [
+        "molekulārā sistemātika",
+        "ANI",
+        "dDDH"
+      ],
+      "question": "Kuri **4 minimālie nosacījumi** (2019. gada standarts; Helene et al., 2022) jāizpilda, lai oficiāli aprakstītu un atzītu jaunu baktēriju sugu?",
+      "options": [
+        "ANI ~95–96%, 16S rRNS ≥ 98,7%, dDDH ~70% un dzīvas kultūras depozitēšana kultūru kolekcijā",
+        "Tikai Grama krāsošana, koloniju krāsa, G+C % un antibiotiku tests",
+        "ANI ~70%, 16S rRNS ≥ 90%, PĶR amplifikācija un elektronskopija",
+        "ANI ≥ 99,9%, 16S rRNS = 100%, dDDH = 95% un patents WIPO"
+      ],
+      "answer": "ANI ~95–96%, 16S rRNS ≥ 98,7%, dDDH ~70% un dzīvas kultūras depozitēšana kultūru kolekcijā",
+      "explanation": "Mūsdienu taksonomija apvieno **pilnā genoma metriku** (**ANI** $\\ge 95\\text{–}96\\%$, **dDDH** $\\ge 70\\%$), **16S rRNS** ($\\ge 98,7\\%$) un praktisku reproducējamību — dzīvās **tipa kultūras** noglabāšanu starptautiski atzītās mikroorganismu kolekcijās (parasti vismaz divās dažādās valstīs).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_016",
+      "type": "open",
+      "tags": [
+        "molekulārā sistemātika",
+        "LMKK",
+        "WIPO"
+      ],
+      "question": "Kāda ir **Latvijas Mikroorganismu kultūru kolekcijas (LMKK / MSCL)** starptautiskā nozīme un galvenie rādītāji?",
+      "options": [],
+      "answer": "Atrodas Latvijas Universitātē, kopš **1997. gada** ir starptautiski atzīts **WIPO** (Pasaules Intelektuālā īpašuma organizācijas) depozitārijs patentējamiem celmiem, glabā **1620 baktēriju, mikromicētu un raugu sugas** un piedalās Eiropas infrastruktūrā **MIRRI** (ESFRI ERIC).",
+      "explanation": "* **Kāpēc svarīgs WIPO statuss?** Ja kāda biotehnoloģiju kompānija vai zinātnieks pasaulē vēlas patentēt jaunu mikroorganisma celmu (piem., fermentu vai antibiotiku ražošanai), Budapeštas līgums prasa šo dzīvo celmu noglabāt starptautiski atzītā depozitārijā. LMKK saņem kultūras no Vācijas, Holandes, Itālijas, Indijas, Portugāles u.c. valstīm.\n* LMKK dalība tīklos: ECCO (*European Culture Collections Organisation*), WDCM, WFCC un **MIRRI** (*Microbial Resources Research Infrastructure*).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_017",
+      "type": "mcq",
+      "tags": [
+        "metagenomika",
+        "mikrobioms"
+      ],
+      "question": "Par cik procentiem **Pasaules Mikrobioma projekts** (Nayfach et al., *Nature Biotechnology*, 2021) palielināja zināmo baktēriju un arheju daudzveidību, rekonstruējot 52 515 genomus no vides metagenomiem?",
+      "options": [
+        "Par 12%",
+        "Par 25%",
+        "Par 44%",
+        "Par 80%"
+      ],
+      "answer": "Par 44%",
+      "explanation": "**Metagenomika** ir visas ekosistēmas (augsnes, okeāna, zarnu trakta) kopējās DNS sekvencēšana **bez** mikrobu audzēšanas uz barotnēm, datoram saliekot kopā atsevišķus genomus (**MAGs** — *Metagenome-Assembled Genomes*).\n\nNayfach et al. (2021) pētījumā:\n* Izveidoti **52 515 genomi** no metagenomu sekvencēm;\n* Atklātas **12 556 jaunas kandidātsugas** no 135 taksoniem;\n* Kopējā zināmā baktēriju un arheju daudzveidība vienā pētījumā pieauga par **44%**.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_018",
+      "type": "open",
+      "tags": [
+        "sistemātika",
+        "šūnapvalks",
+        "Berdži"
+      ],
+      "question": "Kādās **4 galvenajās grupās** klasiskais Berdži noteicējs sadalīja prokariotus pēc šūnapvalka uzbūves, un kāda terminoloģiska kļūdiņa mēdz parādīties iekavās pie Gr(−) grupas?",
+      "options": [],
+      "answer": "1) **Gr(−)** eubaktērijas ar šūnapvalku (*Gracilicutes*); 2) **Gr(+)** eubaktērijas ar šūnapvalku (*Firmicutes*); 3) Eubaktērijas **bez šūnapvalka** (*Mollicutes* / *Tenericutes*); 4) **Arhebaktērijas** (*Archaebacteria* / *Mendosicutes*). Slaidā pie Gr(−) iekavās kļūdaini minēts *Tenericutes*, kas patiesībā apzīmē bezapvalka baktērijas.",
+      "explanation": "* Latīņu vārdu saknes palīdz nekad nesajaukt:\n  * *gracilis* = plāns (**Gracilicutes** — plāns peptidoglikāns, Gr−);\n  * *firmus* = stiprs (**Firmicutes** — biezs peptidoglikāns, Gr+);\n  * *tener* = maigs/bez čaulas (**Tenericutes** — bez šūnapvalka);\n  * *mendosus* = ar defektiem/neparasts (**Mendosicutes** — arheji bez mureīna).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_019",
+      "type": "mcq",
+      "tags": [
+        "ekstremofīli",
+        "Xenobacteria",
+        "PĶR"
+      ],
+      "question": "No kuras senās termofilās baktērijas (*Xenobacteria* / karstie avoti) tika izdalīta termoizturīgā DNS polimerāze, kas padarīja iespējamu automatizētu **PĶR (PCR)**?",
+      "options": [
+        "Deinococcus radiodurans",
+        "Thermus aquaticus",
+        "Pelagibacter ubique",
+        "Sulfolobus acidocaldarius"
+      ],
+      "answer": "Thermus aquaticus",
+      "explanation": "***Thermus aquaticus*** tika izolēta Jeloustonas nacionālā parka karstajos avotos (~$70\\,^\\circ\\text{C}$). No tās iegūtā **Taq DNS polimerāze** nedegradējas DNS denaturācijas fāzē ($95\\,^\\circ\\text{C}$), tāpēc PĶR ciklos nav jāpievieno jauns ferments pēc katras karsēšanas.\n\n* **Salīdzinājums:** Ja nepieciešama augstāka precizitāte (ar $3' \\rightarrow 5'$ korekcijas aktivitāti), izmanto **Pfu polimerāzi** no hipertermofilā arheja *Pyrococcus furiosus*, kas kļūdās ~10 reizes retāk nekā *Taq*.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_020",
+      "type": "open",
+      "tags": [
+        "ekstremofīli",
+        "radiācija",
+        "DNS reparācija"
+      ],
+      "question": "Kādu jonizējošās radiācijas devu iztur ***Deinococcus radiodurans***, un kādi **molekulārie mehānismi** nodrošina šo izturību?",
+      "options": [],
+      "answer": "Iztur līdz **10 000 Gy** (cilvēkam letāla deva ir ~5 Gy). To nodrošina **4–10 genoma kopijas** vienā šūnā, ārkārtīgi efektīvi DNS reparācijas enzīmi (*RecA* u.c.) un augsta **$\\text{Mn}^{2+}$ jonu** koncentrācija, kas pasargā pašus reparācijas proteīnus no oksidācijas.",
+      "explanation": "* **Ginesa rekords:** *Deinococcus radiodurans* tiek dēvēts par *\"Conan the Bacterium\"*. Pat ja radiācija sadala tās hromosomu simtos dubultpavedienu lūzumu, 12–24 stundu laikā šūna, izmantojot pārklājošās genoma kopijas kā šablonus, saliek visu genomu atpakaļ bez mutācijām.\n* **Kāpēc tas radās evolūcijā?** Uz Zemes nekad nav bijis dabiskas 10 000 Gy radiācijas — šī spēja ir blakusprodukts adaptācijai pret **ekstrēmu izžūšanu** (dehidratācija arī sarauj DNS daudzos fragmentos).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_021",
+      "type": "mcq",
+      "tags": [
+        "sistemātika",
+        "bioloģiskā daudzveidība"
+      ],
+      "question": "Kāpēc mikrobioloģijas lekcijā par baktēriju evolūcijas koku ir iekļauts zīdītājs **Saola (*Pseudoryx nghetinhensis*, 1993)**?",
+      "options": [
+        "Tā ir vienīgā suga, kuras zarnās nav baktēriju",
+        "Tā ir *Deinococcus radiodurans* dabiskais saimniekorganisms",
+        "Lai ilustrētu, ka pat lielu sauszemes zīdītāju zinātne atklāja tikai 1993. gadā — tātad neatklāto mikroorganismu skaits dabā ir nesalīdzināmi milzīgāks",
+        "No tās asinīm iegūst serumu mikoplazmu barotnēm"
+      ],
+      "answer": "Lai ilustrētu, ka pat lielu sauszemes zīdītāju zinātne atklāja tikai 1993. gadā — tātad neatklāto mikroorganismu skaits dabā ir nesalīdzināmi milzīgāks",
+      "explanation": "Saola (dēvēta arī par \"Āzijas vienradzi\") ir liels pārnadzis Vjetnamas un Laosas džungļos, ko zinātnieki oficiāli aprakstīja tikai **1993. gadā**. Šis piemērs uzskatāmi parāda mūsu zināšanu nepilnību par biosfēras sugu kopskaitu — mikrobu pasaule ir vēl par vairākām kārtām mazāk izpētīta.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_022",
+      "type": "open",
+      "tags": [
+        "Spirochaetota",
+        "kustība",
+        "patogēni"
+      ],
+      "question": "Kā darbojas **spirohetu (*Spirochaetota*)** unikālais kustības aparāts, un kāpēc tas dod priekšrocību audos un gļotādās?",
+      "options": [],
+      "answer": "To viciņas (**periplazmatiskās viciņas** jeb aksiālie filamenti) neatrodas šūnas ārpusē, bet telpā starp iekšējo un ārējo membrānu; tām rotējot, visa spirālveida šūna griežas kā **korķviļķis**, ļaujot brīvi urbties cauri viskozām vidēm (gļotām, saistaudiem, asinīm).",
+      "explanation": "Parastās baktērijas ar ārējām viciņām biezās gļotās vai saistaudos iestrēgst, savukārt spirohetas augstā viskozitātē kustas pat vēl efektīvāk, jo apkārtējā vide dod atbalsta punktu korķviļķa rotācijai.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_023",
+      "type": "mcq",
+      "tags": [
+        "Spirochaetota",
+        "patogēni",
+        "sifiliss",
+        "Laima slimība"
+      ],
+      "question": "Kura atbilde pareizi salīdzina divas medicīniski nozīmīgākās spirohetas — ***Treponema pallidum*** un ***Borrelia burgdorferi***?",
+      "options": [
+        "T. pallidum izraisa Laima slimību (pārnēsā ērces); B. burgdorferi izraisa sifilisu (STS)",
+        "T. pallidum izraisa sifilisu (STS, diametrs 0,1–0,2 µm, skata tumšā laukā); B. burgdorferi izraisa Laima slimību (pārnēsā ērces, diametrs ~0,3 µm)",
+        "Abas ir Grampozitīvas sporu veidojošas nūjiņas",
+        "Abas brīvi aug uz Makkonkija agara"
+      ],
+      "answer": "T. pallidum izraisa sifilisu (STS, diametrs 0,1–0,2 µm, skata tumšā laukā); B. burgdorferi izraisa Laima slimību (pārnēsā ērces, diametrs ~0,3 µm)",
+      "explanation": "* ***Treponema pallidum*** ($10\\text{–}15\\,\\mu\\text{m} \\times 0,1\\text{–}0,2\\,\\mu\\text{m}$): tik tieva, ka ir zem parastā gaismas mikroskopa izšķirtspējas robežas (skata tumšā lauka mikroskopijā); nespēj augt uz mākslīgām barotnēm.\n* ***Borrelia burgdorferi*** ($5\\text{–}20\\,\\mu\\text{m} \\times 0,3\\,\\mu\\text{m}$): pārnēsā ganību ērces (*Ixodes*).\n* **Interesants fakts par *Borrelia*:** Tai ir neparasta **lineāra** (nevis gredzenveida!) hromosoma un līdz 20 plazmīdām. Nonākot no ērces ($\\sim 25\\,^\\circ\\text{C}$) cilvēka asinīs ($37\\,^\\circ\\text{C}$), tā nomaina virsmas proteīnus (no OspA uz OspC), lai izvairītos no imūnsistēmas.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_024",
+      "type": "mcq",
+      "tags": [
+        "tezaurs",
+        "terminoloģija",
+        "Proteobacteria"
+      ],
+      "question": "Kas ir **bakterioīds** (*bacteroid*) mikrobioloģijas tezaurā?",
+      "options": [
+        "Baktērija bez šūnapvalka",
+        "Rizobiju pārveidota, palielināta šūnas forma auga sakņu gumiņos, kas fiksē atmosfēras slāpekli",
+        "Vīruss, kas inficē baktērijas",
+        "Brīvi peldoša okeāna baktērija"
+      ],
+      "answer": "Rizobiju pārveidota, palielināta šūnas forma auga sakņu gumiņos, kas fiksē atmosfēras slāpekli",
+      "explanation": "Kad *Rhizobium* (*Alphaproteobacteria*) iekļūst tauriņziežu sakņu šūnās, tās zaudē spēju dalīties, palielinās, kļūst neregulāras formas (**bakterioīdi**) un pārvēršas par slāpekļa fiksācijas \"fabrikām\" ($\\text{N}_2 \\rightarrow \\text{NH}_3$). Augs pretī piegādā cukurus un leghemoglobīnu (kas saista lieko $\\text{O}_2$, pasargājot nitrogenāzi).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_025",
+      "type": "open",
+      "tags": [
+        "tezaurs",
+        "terminoloģija"
+      ],
+      "question": "Definē šos 6 mikrobioloģijas tezaura terminus: **fakultatīvs**, **oportūnistisks**, **pelāģisks**, **pleomorfs**, **vektors**, **zoonoze**.",
+      "options": [],
+      "answer": "**Fakultatīvs** — spējīgs pielāgoties/izmantot alternatīvus apstākļus; **oportūnistisks** — izraisa slimību tikai noteiktos (novājinātos) apstākļos; **pelāģisks** — peldošs ūdens slānī; **pleomorfs** — mainīgas formas; **vektors** — infekcijas (kukainis) vai gēnu (plazmīda) pārnesējs; **zoonoze** — no dzīvnieka vai dzīvnieku produkta pārnesta infekcija.",
+      "explanation": "Papildus tezaurā iekļauti arī:\n* **Intracelulārs / ekstracellulārs:** iekššūnas (piem., riketsijas, hlamīdijas) / ārpusšūnas.\n* **STS:** seksuāli transmisīvā slimība (piem., sifiliss, gonoreja, hlamidioze).\n* **Pleomorfisma piemēri lekcijā:** mikoplazmas (nav šūnapvalka) un *Clostridium* (sporas deformē šūnu).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_026",
+      "type": "open",
+      "tags": [
+        "Proteobacteria",
+        "Alphaproteobacteria",
+        "genoma optimizācija"
+      ],
+      "question": "Ar ko unikāla ir ***Pelagibacter ubique*** (*Alphaproteobacteria*), un kāds evolūcijas mehānisms nosaka tās genoma uzbūvi?",
+      "options": [],
+      "answer": "Tā pieder *Pelagibacteriales* (SAR11) grupai, kas veido **~25% no visām mikrobu šūnām okeānos**, un tai ir **vismazākais genoms starp brīvi dzīvojošiem organismiem (1 354 gēni)**, pateicoties **genoma optimizācijai (*genome streamlining*)**.",
+      "explanation": "* **Mehānisms (*Genome Streamlining*, Giovannoni et al., *Science*, 2005):** Atklātais okeāns ir ārkārtīgi nabadzīgs ar fosforu un slāpekli (oligotrofa vide). Dabiskā izlase ir izmetusi visus liekos nekodējošos DNS posmus — *P. ubique* nav pseidogēnu, intronu vai transpozonu, un starpgēnu rajoni ir samazināti līdz vidēji tikai ~3 bāzu pāriem, maksimāli taupot resursus DNS replikācijai.\n* *P. ubique* bija pirmā šīs grupas pārstāve, kuru izdevās izaudzēt laboratorijas kultūrā (īpašās oligotrofās jūras ūdens barotnēs).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_027",
+      "type": "mcq",
+      "tags": [
+        "Proteobacteria",
+        "Alphaproteobacteria",
+        "endosimbioze"
+      ],
+      "question": "Kura *Alphaproteobacteria* pārstāvju grupa ir obligāti iekššūnas parazīti (piem., ērču limfocītos, tīfa izraisītāji) un evolucionāri tuvākie radinieki eikariotu **mitohondrijiem**?",
+      "options": [
+        "Nitrosomonas",
+        "Rickettsia (riketsijas)",
+        "Pseudomonas",
+        "Bdellovibrio"
+      ],
+      "answer": "Rickettsia (riketsijas)",
+      "explanation": "***Rickettsia*** ir sīkas, obligāti intracelulāras *Alphaproteobacteria*, kuras pārnēsā posmkāju vektori (ērces, utis, blusas). To genoms un elpošanas ķēdes gēni rāda vislielāko līdzību ar eikariotu mitohondriju genomu.\n\n* **Citas *Alphaproteobacteria* lekcijā:** ***Rhizobium*** (slāpekļa fiksācija gumiņos), ***Rhodospirillum*** (purpura nesēra fototrofās baktērijas ar sēra granulām, veic anoksigēno fotosintēzi) un ***Pelagibacter ubique***.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_028",
+      "type": "open",
+      "tags": [
+        "Proteobacteria",
+        "Betaproteobacteria",
+        "metabolisms"
+      ],
+      "question": "Kāpēc ***Nitrosomonas*** (*Betaproteobacteria*) šūnās ir attīstīti blīvi iekšējo membrānu slāņi, un kādas vēl divas svarīgas *Betaproteobacteria* grupas apskatītas lekcijā?",
+      "options": [],
+      "answer": "*Nitrosomonas* oksidē amonjaku par nitrītiem ($\\text{NH}_3 \\rightarrow \\text{NO}_2^-$), kas dod maz enerģijas, tāpēc tai vajag milzīgu **membrānas virsmas laukumu** oksidējošo enzīmu un elpošanas ķēdes izvietošanai. Pārējās divas: ***Neisseria gonorrhoeae*** (Gr− diplokoks, gonoreja) un **raktuvju sēru oksidējošās baktērijas** ($\\text{H}_2\\text{SO}_4$ veidošana).",
+      "explanation": "* **Bioenerģētiskais pamatojums:** Hemolitoautotrofi (kā *Nitrosomonas*) izmanto elektronu donorus ar salīdzinoši augstu redokspotenciālu, tāpēc vienas molekulas oksidācija dod ļoti maz ATP — šūnai jāpārstrādā milzīgs substrāta apjoms, kāpēc iekšējā membrāna ielokās kā blīvas paralēlas plātnes (līdzīgi mitohondriju kristām vai tilakoīdiem).\n* **Skābie raktuvju notekūdeņi:** Sēru oksidējošās baktērijas (piem., *Thiobacillus* / *Acidithiobacillus*) oksidē sulfīdu rūdas līdz sērskābei ($\\text{H}_2\\text{SO}_4$), pazeminot ūdens pH līdz 1–2.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_029",
+      "type": "mcq",
+      "tags": [
+        "Proteobacteria",
+        "Gammaproteobacteria",
+        "bioremediācija"
+      ],
+      "question": "Kurš *Gammaproteobacteria* pārstāvis izdala **pektināzes**, izraisot dārzeņu (piem., kartupeļu) \"mīksto puvi\", un kurš tiek izmantots toksisko organisko vielu noārdīšanā (bioremediācijā)?",
+      "options": [
+        "Puvi: Pseudomonas putida; Bioremediācijā: Salmonella typhimurium",
+        "Puvi: Erwinia carotovora; Bioremediācijā: Pseudomonas putida",
+        "Puvi: Salmonella typhimurium; Bioremediācijā: Erwinia carotovora",
+        "Puvi: Carsonella ruddii; Bioremediācijā: Helicobacter pylori"
+      ],
+      "answer": "Puvi: Erwinia carotovora; Bioremediācijā: Pseudomonas putida",
+      "explanation": "* ***Erwinia carotovora*** (mūsdienās *Pectobacterium carotovorum*) šķeļ augu šūnapvalku savienojošo **pektīnu**, pārvēršot dārzeņu audus mīkstā masā.\n* ***Pseudomonas putida*** ir augsnes baktērija ar ārkārtīgi daudzveidīgiem kataboliskajiem plazmīdu enzīmiem — spēj noārdīt toluolu, naftas ogļūdeņražus un citus piesārņotājus.\n* ***Salmonella enterica* sv. *Typhimurium*** ir zarnu patogēns, kas izraisa salmonelozi (bieži zoonoze caur olām/gaļu).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_030",
+      "type": "open",
+      "tags": [
+        "Proteobacteria",
+        "Gammaproteobacteria",
+        "endosimbioze",
+        "rekords"
+      ],
+      "question": "Kas ir ***Candidatus* Carsonella ruddii**, kādi ir tās genoma rekorda rādītāji, kur tā dzīvo un kāpēc tā atrodas uz robežas starp baktēriju un šūnas organellu?",
+      "options": [],
+      "answer": "Lapu blusiņas (*Pachypsylla venusta*) obligāts endosimbionts ar **vismazāko zināmo baktēriju genomu — 159 662 b.p. un 182 gēniem** (2006). Dzīvo specializētās kukaiņa šūnās — **bakteriocītos**, ražo saimniekam **aminoskābes** un pretī saņem **cukurus**.",
+      "explanation": "* **Robeža ar organellu:** 182 gēni ir pārāk maz pat paša DNS replikācijas, transkripcijas un šūnapvalka sintēzes nodrošināšanai. Tas nozīmē, ka daļu būtisko gēnu ir pārņēmis kukaiņa kodols vai arī tie ir pārvietoti endosimbiozes gaitā — precīzi atkārtojot evolūcijas mehānismu, kādā savulaik no baktērijām izveidojās mitohondriji un hloroplasti.\n* **Svarīgi nesajaukt eksāmenā:**\n  * Mazākais **brīvi dzīvojošais** genoms $\\rightarrow$ ***Pelagibacter ubique*** (1 354 gēni).\n  * Mazākais **vispār zināmais (endosimbionta)** baktēriju genoms $\\rightarrow$ ***Carsonella ruddii*** (182 gēni, 159 662 b.p.).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_031",
+      "type": "open",
+      "tags": [
+        "Proteobacteria",
+        "Bdellovibrionota",
+        "plēsība"
+      ],
+      "question": "Kāds ir plēsīgās baktērijas ***Bdellovibrio bacteriovorus*** (*Deltaproteobacteria* $\\rightarrow$ *Bdellovibrionota*) medību un vairošanās mehānisms?",
+      "options": [],
+      "answer": "Tā lielā ātrumā (līdz 160 šūnas garumiem/s) ietriecas citas **Gramnegatīvas baktērijas** šūnā, izurbj caurumu ārējā membrānā, iekļūst **periplazmā**, izveido sfērisku **bdelloplastu**, no iekšpuses sagremo saimniekšūnas saturu, sadalās un izlaužas ārā.",
+      "explanation": "* **Aizsardzība pret citām plēsējām:** Iekļūstot periplazmā, *Bdellovibrio* ķīmiski modificē upura peptidoglikānu un aiztaisa ieejas atveri, tāpēc cita *Bdellovibrio* šūna tajā pašā upurī vairs netiek iekšā.\n* **Interesants fakts — \"dzīvā antibiotika\":** Tā kā *Bdellovibrio* uzbrūk tikai Gramnegatīvām baktērijām (arī multirezistentām *E. coli*, *Pseudomonas*, *Klebsiella*) un pilnībā ignorē eikariotu (cilvēka) šūnas, tā tiek intensīvi pētīta kā bioloģiska alternatīva antibiotikām.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_032",
+      "type": "open",
+      "tags": [
+        "Proteobacteria",
+        "Epsilonproteobacteria",
+        "patogēni",
+        "Nobela prēmija"
+      ],
+      "question": "Kā ***Helicobacter pylori*** izdzīvo ārkārtīgi skābajā kuņģa vidē ($\\text{pH} \\approx 1\\text{–}2$), un kāds zinātnes vēstures fakts saistīts ar tās atklāšanu?",
+      "options": [],
+      "answer": "Tā sintezē lielu daudzumu enzīma **ureāzes**, kas sašķeļ urīnvielu par **amonjaku ($\\text{NH}_3$)** un $\\text{CO}_2$, izveidojot lokālu sārmainu aizsargmākonīti ap šūnu, un ar viciņām ierokas gļotu slānī. **2005. gada Nobela prēmiju** par to saņēma **Barijs Maršals un Robins Vorens**.",
+      "explanation": "* **Reakcija:** $$(\\text{NH}_2)_2\\text{CO} + \\text{H}_2\\text{O} \\xrightarrow{\\text{ureāze}} 2\\,\\text{NH}_3 + \\text{CO}_2$$ Amonjaks neitralizē $\\text{HCl}$ tieši baktērijas mikrovidē. Tas ir arī pamatā klīniskajam **elptesta** diagnostikas principam (pacients iedzer ar $^{13}\\text{C}$ iezīmētu urīnvielu un izelpā mēra $^{13}\\text{CO}_2$).\n* **Vēsturisks fakts:** Medicīnas sabiedrība sākotnēji neticēja, ka kuņģa čūlu izraisa baktērija (uzskatīja, ka vainīgs stress). Lai pierādītu Koha postulātus, **Barijs Maršals 1984. gadā pats izdzēra *H. pylori* kultūru**, 5 dienu laikā saslima ar smagu gastrītu un pēc tam izārstēja to ar antibiotikām.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_033",
+      "type": "open",
+      "tags": [
+        "Chlamydiota",
+        "parazītisms",
+        "dzīves cikls"
+      ],
+      "question": "Raksturo **hlamīdiju (*Chlamydiota*)** unikālo divfāžu attīstības ciklu un to enerģētiskā metabolisma īpatnību.",
+      "options": [],
+      "answer": "Hlamīdijas ir obligāti eikariotu iekššūnas **enerģijas parazīti** (pašas nesintezē ATP, sūknē to no saimniekšūnas). Cikls (48–72 h) sastāv no **elementārā ķermenīša (EB)** — sīkas, metaboliski neaktīvas, izturīgas infekciozās formas (sporas analoga) — un **retikulārā ķermenīša (RB)** — metaboliski aktīvas formas, kas dalās šūnas vakuolā.",
+      "explanation": "**Attīstības cikla soļi:**\n1. **EB** ($\\sim 0,3\\,\\mu\\text{m}$, ar disulfīda saitēm nostiprinātu apvalku) piesaistās saimniekšūnai un ar endocitozi nonāk iekļāvuma vakuolā.\n2. Vakuolā EB pārveidojas par lielāku **RB** ($\\sim 1\\,\\mu\\text{m}$), kas ar ATP/ADP translokāzes palīdzību sūknē ATP no saimnieka citoplazmas un dalās.\n3. Pēc vairošanās RB kondensējas atpakaļ par EB, šūna plīst (vai notiek eksocitoze), un infekcija izplatās.\n\n* **Klīniskā nozīme:** *Chlamydia trachomatis* ir izplatītākā bakteriālā STS Latvijā (**~1500 saslimšanu gadā**, nereti asimptomātiska $\\rightarrow$ neauglības risks). *Chlamydophila pneumoniae* tiek saistīta arī ar **asinsvadu aizsprostojumu (aterosklerozes)** veidošanos.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_034",
+      "type": "mcq",
+      "tags": [
+        "Chlamydiota",
+        "dzīves cikls",
+        "patogēni"
+      ],
+      "question": "Kura hlamīdiju attīstības stadija ir **infekciozā**, ārpus šūnas izturīgā forma (sporas funkcionālais analogs)?",
+      "options": [
+        "Retikulārais ķermenītis (RB)",
+        "Elementārais ķermenītis (EB)",
+        "Bdelloplasts",
+        "Bakterioīds"
+      ],
+      "answer": "Elementārais ķermenītis (EB)",
+      "explanation": "**Elementārais ķermenītis (EB)** ir sīka, metaboliski neaktīva, bet mehāniski un osmotiski izturīga forma, kas pārnes infekciju no šūnas uz šūnu. Savukārt **retikulārais ķermenītis (RB)** spēj eksistēt tikai saimniekšūnas iekšienē (vakuolā), kur tas intensīvi dalās, bet pats par sevi nav infekciozs.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_035",
+      "type": "open",
+      "tags": [
+        "Cyanobacteriota",
+        "fotosintēze",
+        "heterocistas"
+      ],
+      "question": "Kā **cianobaktērijas (*Cyanobacteriota*)** atrisina pretrunu starp **oksigēno fotosintēzi** (kas ražo $\\text{O}_2$) un **slāpekļa fiksāciju** (kuru veic pret skābekli ārkārtīgi jutīgā nitrogenāze)?",
+      "options": [],
+      "answer": "Pavedienveida cianobaktērijas (piem., ***Anabaena***) diferencē specializētas, bieza apvalka šūnas — **heterocistas**, kurās ir izslēgta $\\text{O}_2$ izdalošā II fotosistēma, radot stingri anaerobu mikrovidi nitrogenāzei, kamēr kaimiņu veģetatīvās šūnas piegādā cukurus.",
+      "explanation": "* **Cianobaktēriju globālā loma:** Vienīgās baktērijas ar **oksigēno fotosintēzi** (izmanto hlorofilu *a* un fikobiliproteīnus, šķeļ $\\text{H}_2\\text{O}$ un izdala $\\text{O}_2$). Pirms ~2,4 miljardiem gadu tās izraisīja **Lielo skābekļa katastrofu**, un endosimbiozes ceļā no tām radās augu **hloroplasti**.\n* **Morfoloģiskā daudzveidība:** Iedala **5 apakšgrupās** — no vienšūnas/koloniālām formām ar gļotu kapsulu (***Gloeocapsa***) līdz sarežģītām pavedienveida formām (***Anabaena***).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_036",
+      "type": "mcq",
+      "tags": [
+        "Firmicutes",
+        "Staphylococcus",
+        "Streptococcus"
+      ],
+      "question": "Kā pēc morfoloģijas un katalāzes testa laboratorijā ātri atšķir ***Staphylococcus*** no ***Streptococcus***?",
+      "options": [
+        "Staphylococcus veido ķēdītes un ir katalāzes negatīvi; Streptococcus veido ķekarus un ir katalāzes pozitīvi",
+        "Staphylococcus veido vīnogu ķekarus un ir katalāzes pozitīvi; Streptococcus veido ķēdītes un ir katalāzes negatīvi",
+        "Staphylococcus ir Gramnegatīvas nūjiņas; Streptococcus ir Grampozitīvi koki",
+        "Staphylococcus veido endosporas; Streptococcus neveido endosporas"
+      ],
+      "answer": "Staphylococcus veido vīnogu ķekarus un ir katalāzes pozitīvi; Streptococcus veido ķēdītes un ir katalāzes negatīvi",
+      "explanation": "Abas ģintis pieder *Firmicutes* (*Bacillota*) tipam — nesporulējoši, nekustīgi Gr(+) koki:\n* ***Staphylococcus*** dalās vairākās nejaušās plaknēs (**vīnogu ķekari**), ir fakultatīvi anaerobi, izturīgi pret augstu sāls koncentrāciju (dzīvo uz ādas) un **katalāzes pozitīvi** ($2\\,\\text{H}_2\\text{O}_2 \\rightarrow 2\\,\\text{H}_2\\text{O} + \\text{O}_2\\uparrow$). ***S. aureus*** ir nozīmīgs oportūnistisks patogēns (strutojošas infekcijas, sepse, toksiskā šoka sindroms).\n* ***Streptococcus*** dalās vienā plaknē (**ķēdītes**), ir aerotoleranti anaerobi un **katalāzes negatīvi**.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_037",
+      "type": "open",
+      "tags": [
+        "Firmicutes",
+        "Streptococcus",
+        "hemolīze"
+      ],
+      "question": "Izskaidro ***Streptococcus*** klasifikāciju pēc **hemolīzes** veida uz asins agara ($\\alpha$, $\\beta$, $\\gamma$) un nosauc gan patogēno, gan nepatogēno piemēru.",
+      "options": [],
+      "answer": "**$\\beta$-hemolīze:** pilnīga eritrocītu sagraušana $\\rightarrow$ caurspīdīga zona (piem., *S. pyogenes* — angīna, **skarlatīna/šarlaks**); **$\\alpha$-hemolīze:** nepilna hemolīze, hemoglobīna oksidēšana par methemoglobīnu $\\rightarrow$ zaļgana zona (piem., *S. pneumoniae*); **$\\gamma$-hemolīze:** hemolīzes nav (piem., nepatogēnais ***S. thermophilus*** jogurta ražošanā).",
+      "explanation": "* **Molekulārais mehānisms:** $\\beta$-hemolītiskie streptokoki izdala **streptolizīnu O** (jutīgs pret skābekli) un **streptolizīnu S**, kas veido poras eritrocītu membrānā un pilnībā tos lizē.\n* **Skarlatīna (šarlaks):** Izraisa *S. pyogenes* celmi, kuri satur profāga kodētu eritrogēno (pirogēno) eksotoksīnu — tas izraisa raksturīgos sārtos izsitumus un \"aveņu mēli\".",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_038",
+      "type": "open",
+      "tags": [
+        "Firmicutes",
+        "pienskābes baktērijas",
+        "nizīns"
+      ],
+      "question": "Kas ir **nizīns** (*nisin*), kuras baktērijas to sintezē, kāds ir tā molekulārais darbības mehānisms un kur to izmanto praksē?",
+      "options": [],
+      "answer": "**Nizīns** ir **proteīnu (peptīdu) dabas antibiotika (bakteriocīns)**, ko ražo pienskābes baktērijas (*Lactococcus lactis*). Tas saistās pie peptidoglikāna priekšteča (**lipīda II**) citu Gr(+) baktēriju membrānā un izveido tajā poras; izmanto pārtikas rūpniecībā (**E234**) kā dabisku konservantu.",
+      "explanation": "* **Divkārša darbība:** Nizīns vienlaikus bloķē šūnapvalka sintēzi (aizņemot lipīdu II) un izdur caurumus membrānā, izraisot ATP un jonu noplūdi.\n* **Piena un pārtikas mikrobioloģija:** Kopā ar ***Lactobacillus*** un ***Leuconostoc mesenteroides*** (skābēti kāposti, dekstrāna ražošana) pienskābes baktērijas fermentē ogļhidrātus par **pienskābi**, strauji pazeminot vides pH un nomācot pūšanas un patogēno baktēriju augšanu.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_039",
+      "type": "mcq",
+      "tags": [
+        "Firmicutes",
+        "Actinobacteria",
+        "probiotiķi",
+        "pārtika"
+      ],
+      "question": "Kura zarojošo nesporulējošo nūjiņu ģints ir sastopama gan cilvēka **ādas tauku dziedzeros**, gan tiek izmantota **cieto sieru (piem., Emmentāles)** nogatavināšanā, veidojot tajos raksturīgos caurumus?",
+      "options": [
+        "Bifidobacterium",
+        "Propionibacterium (Cutibacterium)",
+        "Brevibacterium",
+        "Eubacterium"
+      ],
+      "answer": "Propionibacterium (Cutibacterium)",
+      "explanation": "* ***Propionibacterium*** fermentē pienskābi par propionskābi (dod riekstainu garšu), etiķskābi un **$\\text{CO}_2$ gāzi**, kuras burbuļi veido caurumus sierā. Ādas suga (*Cutibacterium acnes*) piedalās aknes patoģenēzē.\n* ***Bifidobacterium*** (Y/V formas šūnas) un ***Eubacterium*** ir cilvēka resnās zarnas normālā mikroflora un probiotiķi.\n* ***Brevibacterium*** izmanto tehniskajā un pārtikas mikrobioloģijā (*B. linens* piešķir oranžo garoziņu un aromātu mīkstajiem sieriem).\n* *(Taksonomiska piezīme: mūsdienu ģenētikā Bifidobacterium, Propionibacterium un Corynebacterium augstā G+C dēļ pieder Actinomycetota, lai gan morfoloģiski bieži māca blakus Firmicutes.)*",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_040",
+      "type": "open",
+      "tags": [
+        "Corynebacterium",
+        "difterija",
+        "biotehnoloģija"
+      ],
+      "question": "Salīdzini divas ***Corynebacterium*** sugas: kā darbojas ***C. diphtheriae*** eksotoksīns, un kā biotehnoloģijā ***C. glutamicum*** piespiež saražot >3 miljonus tonnu glutamīnskābes (MSG) gadā?",
+      "options": [],
+      "answer": "***C. diphtheriae*** eksotoksīns (kodēts bakteriofāgā!) inaktivē elongācijas faktoru **eEF-2**, pilnībā apturot eikariotu olbaltumvielu sintēzi (rīkles nekroze, plēves). ***C. glutamicum*** audzē vidē ar ierobežotu **biotīna ($B_7$)** daudzumu, padarot membrānu caurlaidīgu — glutamāts nepārtraukti izplūst ārā un nenotiek atgriezeniskās saites inhibīcija.",
+      "explanation": "* **Morfoloģija:** *Corynebacterium* ir vālesveida (pie viena gala paplašinātas) Gr(+) nūjiņas, kas pēc dalīšanās paliek savienotas leņķī, atgādinot **ķīniešu hieroglifus**.\n* **Difterijas toksīna paradokss:** Pašai *C. diphtheriae* hromosomā toksīna gēna (*tox*) nemaz nav — baktērija kļūst nāvējoša tikai tad, ja to inficē lizogēnais **$\\beta$-bakteriofāgs**.\n* **MSG ražošana:** *C. glutamicum* ir viena no ekonomiski svarīgākajām rūpnieciskajām baktērijām pasaulē (**>3 milj. tonnu L-glutamīnskābes gadā**).",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "mb6_041",
+      "type": "open",
+      "tags": [
+        "Firmicutes",
+        "endosporas",
+        "izturība"
+      ],
+      "question": "Kādi trīs galvenie **molekulārie faktori** padara baktēriju **endosporas** (*Bacillus*, *Clostridium*) par visizturīgākajām bioloģiskajām struktūrām uz Zemes (iztur $100\\,^\\circ\\text{C}$ vārīšanu, UV, dezinfekciju)?",
+      "options": [],
+      "answer": "1) **Ekstrēma kodola dehidratācija** (tikai ~10–25% ūdens $\\rightarrow$ proteīni nedenaturējas karstumā); 2) liels daudzums **kalcija dipikolināta**, kas stabilizē DNS; 3) **SASP proteīni** (*Small Acid-Soluble Spore Proteins*), kas cieši aptin DNS un pasargā to no UV un ķīmiskiem bojājumiem.",
+      "explanation": "* **Sterilizācijas sekas:** Tā kā parasta vārīšana ($100\\,^\\circ\\text{C}$) endosporas nenogalina, medicīnā un laboratorijās izmanto **autoklavēšanu** ($121\\,^\\circ\\text{C}$ pie ~1 atm virsspiediena 15–20 minūtes).\n* **Būtiska atšķirība:** Endospora **NAV** vairošanās veids (no 1 veģetatīvās šūnas rodas 1 spora, no kuras uzdīgst 1 šūna), bet gan izdzīvošanas \"bunkurs\" nelabvēlīgos apstākļos.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_042",
+      "type": "mcq",
+      "tags": [
+        "Firmicutes",
+        "Bacillus",
+        "Clostridium"
+      ],
+      "question": "Kādas ir galvenās atšķirības starp ***Bacillus*** un ***Clostridium*** ģintīm?",
+      "options": [
+        "Bacillus ir obligāti anaerobas un spora deformē šūnu; Clostridium ir aerobas un spora nedeformē šūnu",
+        "Bacillus ir aerobas vai fakultatīvi anaerobas un sporas diametrs ir mazāks par šūnas diametru; Clostridium ir obligāti anaerobas un sporas diametrs ir lielāks par šūnas diametru (šūna uzpūšas)",
+        "Bacillus neveido sporas; Clostridium veido konīdijas",
+        "Bacillus ir Gramnegatīvas; Clostridium ir Grampozitīvas"
+      ],
+      "answer": "Bacillus ir aerobas vai fakultatīvi anaerobas un sporas diametrs ir mazāks par šūnas diametru; Clostridium ir obligāti anaerobas un sporas diametrs ir lielāks par šūnas diametru (šūna uzpūšas)",
+      "explanation": "* ***Bacillus*** (pārsvarā nekaitīgas augsnes baktērijas, piem., *B. subtilis*): katalāze+.\n* ***Clostridium*** (~100 sugu): skābeklis tām ir toksisks (katalāze−). Lielā spora piešķir šūnai vārpstveida vai **bungvālītes** izskatu (pleomorfa forma). Patogēni: *C. botulinum*, *C. tetani*; nepatogēni: *C. butyricum*, *C. acetobutylicum*.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_043",
+      "type": "mcq",
+      "tags": [
+        "Firmicutes",
+        "Bacillus",
+        "patogēni"
+      ],
+      "question": "Kādu bīstamu slimību izraisa ***Bacillus anthracis***, un ar kādu neparastu virsmas struktūru tas pasargā sevi no fagocitozes?",
+      "options": [
+        "Difteriju; ar mikolskābju slāni",
+        "Liesas sērgu (Sibīrijas mēri); ar polipeptīda kapsulu no D-glutamīnskābes",
+        "Stingumkrampjus; ar periplazmatiskajām viciņām",
+        "Tuberkulozi; ar holesterīnu membrānā"
+      ],
+      "answer": "Liesas sērgu (Sibīrijas mēri); ar polipeptīda kapsulu no D-glutamīnskābes",
+      "explanation": "Atšķirībā no gandrīz visām citām baktērijām, kuru kapsulas sastāv no polisaharīdiem, ***Bacillus anthracis*** kapsula ir veidota no **poli-D-glutamīnskābes** (polipeptīda), ko imūnsistēmas fermenti nespēj sašķelt. Kopā ar tūskas faktoru un letālo faktoru tas padara *B. anthracis* par bīstamu zoonozes un bioloģisko ieroču patogēnu, kamēr gandrīz visas pārējās *Bacillus* sugas ir nekaitīgas augsnes baktērijas.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_044",
+      "type": "open",
+      "tags": [
+        "Firmicutes",
+        "Clostridium",
+        "neirotoksīni",
+        "neirofizioloģija"
+      ],
+      "question": "Gan **botulisma toksīns** (*C. botulinum*), gan **tetānusa toksīns** (*C. tetani*) šķeļ **SNARE proteīnus** sinapsēs. Kāpēc viens izraisa **ļengano paralīzi**, bet otrs — **spastisko paralīzi (krampjus)**?",
+      "options": [],
+      "answer": "**Botulisma toksīns** darbojas perifērajās neiromuskulārajās sinapsēs un bloķē **acetilholīna** izdalīšanos $\\rightarrow$ muskulis nespēj sarauties (**ļenganā paralīze**). **Tetānusa toksīns** pa aksoniem nonāk muguras smadzenēs un bloķē kavējošos mediatorus (**glicīnu, GASS**) $\\rightarrow$ nepārtraukta motoneironu aktivācija (**spastiskā paralīze**).",
+      "explanation": "* **Molekulārais mehānisms:** Abi toksīni ir cinka atkarīgas metālproteāzes, kas sašķeļ vezikulu saplūšanai nepieciešamos SNARE proteīnus (piem., sinaptobrevīnu, SNAP-25).\n* **Kāpēc vakcīna vērsta pret toksīnu, nevis baktēriju?** Slimību rada eksotoksīns, tāpēc vakcinē ar **toksoīdu (anatoksinu)** — formalīnā inaktivētu toksīnu, kas saglabā antigēno struktūru.\n* **Epidemioloģija Latvijā:** Pateicoties vakcinācijai, stingumkrampju un botulisma gadījumi ir ārkārtīgi reti (piem., 2004. g. reģistrēts 1 gadījums, bet pēdējos gados tie praktiski nav konstatēti).",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "mb6_045",
+      "type": "open",
+      "tags": [
+        "Firmicutes",
+        "Clostridium",
+        "vēsture",
+        "biotehnoloģija"
+      ],
+      "question": "Kāpēc ***Clostridium acetobutylicum*** tiek dēvēta par **\"baktēriju, kas radīja Izraēlas valsti\"**, un kāda bija **Haima Veicmana** loma?",
+      "options": [],
+      "answer": "1. pasaules kara laikā ķīmiķis **Haims Veicmans** izmantoja *C. acetobutylicum* **ABE fermentācijai** (cietes pārvēršanai **acetonā**, butanolā un etanolā), novēršot Lielbritānijas acetona deficītu bezdūmu šaujampulvera (kordīta) ražošanā; pateicībā tika izdota **Balfūra deklarācija (1917)**.",
+      "explanation": "* **Vēsturiskā cēloņsakarība:** Pirms kara acetonu ieguva no koksnes sausās destilācijas vai importa (galvenokārt Vācijas/ASV). Kara bloķādes apstākļos britu flotei kritiski draudēja šaujampulvera izsīkums. Veicmans (1874–1952) optimizēja anaerobu rūpniecisko fermentāciju ar *C. acetobutylicum*, kā izejvielu izmantojot kukurūzu un pat skolas bērnu lasītus zirgkastaņus.\n* Par šo stratēģisko ieguldījumu Lielbritānijas valdība atbalstīja ebreju nacionālā pavarda ideju Palestīnā, un Haims Veicmans vēlāk kļuva par **pirmo Izraēlas prezidentu**.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_046",
+      "type": "open",
+      "tags": [
+        "Actinomycetota",
+        "Mycobacterium",
+        "šūnapvalks"
+      ],
+      "question": "Izskaidro **mikobaktēriju (*Mycobacterium*) šūnas sienas** molekulāro uzbūvi un nosauc **trīs praktiskas sekas**, ko tā izraisa (augšanas ātrums, krāsošana, izturība).",
+      "options": [],
+      "answer": "Virs peptidoglikāna kovalenti piesaistīts polisaharīds **arabinogalaktāns**, bet pie tā — milzīgas sazarotas **mikolskābes** (60–90 C atomi) un kordfaktors. Sekas: 1) **ļoti lēna augšana** (dalīšanās ~18–24 h, barības vielas difundē lēni); 2) nekrāsojas pēc Grama — vajag **skābesizturīgo Cīla–Nīlsena krāsošanu**; 3) augsta izturība pret skābēm, izžūšanu un makrofāgu fermentiem.",
+      "explanation": "* **Morfoloģija un fizioloģija:** Zarojošas, pseidomicēliju veidojošas, strikti aerobas nūjiņas. Kolonijas uz barotnes parādās tikai pēc 2–6 nedēļām.\n* **Patogēni un Latvijas statistika:** ***Mycobacterium tuberculosis*** (tuberkuloze) un ***M. leprae*** (lepra). Latvijā tuberkulozes gadījumu skaits samazinājās no ~**1150** (2006. g.) līdz **600–800** gadā, taču joprojām aktuāls ir multirezistentās (MDR-TB) tuberkulozes risks.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_047",
+      "type": "mcq",
+      "tags": [
+        "Actinomycetota",
+        "Mycobacterium",
+        "krāsošana"
+      ],
+      "question": "Kura specifiskā šūnas sienas komponente padara ***Mycobacterium tuberculosis*** necaurlaidīgu parastajām Grama krāsvielām un nosaka nepieciešamību pēc **Cīla–Nīlsena (skābesizturīgās) krāsošanas**?",
+      "options": [
+        "Holesterīns",
+        "Mikolskābes (60–90 C atomu sazarotas taukskābes)",
+        "Kalcija dipikolināts",
+        "Pseidomureīns"
+      ],
+      "answer": "Mikolskābes (60–90 C atomu sazarotas taukskābes)",
+      "explanation": "Biezā, hidrofobā **mikolskābju** \"vaska bruņa\" neļauj ūdens šķīdumos esošajām Grama krāsvielām iekļūt šūnā. **Cīla–Nīlsena metodē** preparātu karsē ar karbolfuksīnu (siltums izkausē vasku un ļauj krāsai iekļūt), un pēc tam pat sālsskābes–spirta maisījums nespēj to izskalot (**skābesizturīgās / *acid-fast* baktērijas** paliek koši sarkanas).",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_048",
+      "type": "open",
+      "tags": [
+        "Actinomycetota",
+        "aktinomicētes",
+        "antibiotikas"
+      ],
+      "question": "Kā vairojas **aktinobaktērijas (aktinomicētes)**, ar ko to **konīdijas** atšķiras no *Bacillus/Clostridium* endosporām, un kāda ir šīs grupas milzīgā nozīme medicīnā?",
+      "options": [],
+      "answer": "Tās veido pavedienveida šūnu (**hifu**) kopas — **substrāta micēliju** un **gaisa micēliju**, kura galos ārpus šūnas atdalās veģetatīvās sporas (**konīdijas**). Atšķirībā no endosporām, konīdijas kalpo **vairošanai/izplatīšanai** un nav termorezistentas. Medicīnā *Streptomyces* ražo lielāko daļu dabisko **antibiotiku**.",
+      "explanation": "* **Konverģentā evolūcija:** Morfoloģiski aktinomicētes ļoti atgādina pelējuma sēnes (jo abas adaptējušās augsnes organisko vielu noārdīšanai), taču tās ir **prokarioti** (~$1\\,\\mu\\text{m}$ hifas, nav kodola, 70S ribosomas, Gr+ augsta G+C peptidoglikāns), tāpēc pretsēņu zāles uz tām nedarbojas.\n* **Interesants fakts — lietus smarža:** *Streptomyces* ģints aktinomicētes izdala gaistošu terpēnu **geosminu**, kas piešķir svaigi uzartai augsnei un zemei pēc lietus tās raksturīgo smaržu (cilvēka deguns to sajūt pat 5 daļu uz triljonu koncentrācijā!).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_049",
+      "type": "open",
+      "tags": [
+        "Mollicutes",
+        "mikoplazmas",
+        "šūnapvalks",
+        "antibiotikas"
+      ],
+      "question": "Kāpēc **mikoplazmas (*Mollicutes*)** ir dabiski rezistentas pret penicilīnu, kāpēc to barotnei obligāti jāpievieno **dzīvnieku asins serums**, un kā izskatās to kolonijas?",
+      "options": [],
+      "answer": "Tām **pilnībā trūkst šūnapvalka (peptidoglikāna)** $\\rightarrow$ $\\beta$-laktāmi (penicilīni) nedarbojas. Lai membrāna neplīstu, tās tajā iebūvē **sterolus (holesterīnu)**, ko uzņem no seruma. Kolonijām ir **\"ceptas olas\"** izskats (tumšs centrs ieaug agarā, caurspīdīgas malas).",
+      "explanation": "* **Rekordi un īpašības:** Mazākie brīvi vairoties spējīgie organismi ($\\sim 0,2\\text{–}0,3\\,\\mu\\text{m}$), stipri **pleomorfas** (nav formas balsta), nekrāsojas pēc Grama, hemoorganotrofi parazīti/patogēni.\n* **Ģenētika:** Ļoti zems **G+C saturs (23–40%)** un stipri reducēts genoms.\n* **Klīniskais piemērs:** ***Mycoplasma pneumoniae*** izraisa t.s. \"atipisko\" jeb \"staigājošo\" pneimoniju (ārstē ar makrolīdiem vai tetraciklīniem, nekad ar penicilīniem!).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_050",
+      "type": "mcq",
+      "tags": [
+        "arheji",
+        "membrāna"
+      ],
+      "question": "Kāda ķīmiskā saite savieno glicerīnu ar zarotajām izoprenoīdu (fitanila) ķēdēm **arheju** membrānas lipīdos?",
+      "options": [
+        "Estera saite",
+        "Ētera saite",
+        "Peptīdu saite",
+        "Disulfīda saite"
+      ],
+      "answer": "Ētera saite",
+      "explanation": "Atšķirībā no baktērijām un eikariotiem (kuriem membrānas lipīdos ir **estera saites** un taisnas taukskābes), arhejiem ir ķīmiski daudz stabilākās **ētera saites** ar zarotām izoprenoīdu ķēdēm.\n\n* **Hipertermofīlu adaptācija:** Daudziem termofilajiem arhejiem abas pretējās lipīdu ķēdes kovalenti saplūst kopā (tetraēteri), izveidojot vienu nepārtrauktu **lipīdu monoslāni**, kas nepārplīst un \"neizkūst\" pat $>100\\,^\\circ\\text{C}$ temperatūrā.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_051",
+      "type": "mcq",
+      "tags": [
+        "arheji",
+        "šūnapvalks",
+        "rezistence"
+      ],
+      "question": "Kura viela **NAV** sastopama neviena arheja šūnapvalkā?",
+      "options": [
+        "Pseidomureīns",
+        "S-slāņa glikoproteīni",
+        "Klasiskais peptidoglikāns ar N-acetilmurāmskābi (NAM)",
+        "Metanohondroitīns"
+      ],
+      "answer": "Klasiskais peptidoglikāns ar N-acetilmurāmskābi (NAM)",
+      "explanation": "Arhejiem nekad nav baktērijām raksturīgā mureīna ar *N*-acetilmurāmskābi (NAM) un D-aminoskābēm — tā vietā var būt **pseidomureīns** (ar *N*-acetiltalosaminuronskābi un L-aminoskābēm) vai kristālisks proteīnu **S-slānis**. Tāpēc arheji ir dabiski rezistenti pret **penicilīnu** un **lizocīmu**.\n\n* **Molekulārā radniecība:** Lai gan morfoloģiski arheji ir prokarioti, to DNS replikācijas, transkripcijas (RNS polimerāzes) un translācijas aparāts ir tuvāks **eikariotiem** nekā baktērijām.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_052",
+      "type": "open",
+      "tags": [
+        "arheji",
+        "Euryarchaeota",
+        "metanogēni"
+      ],
+      "question": "Raksturo **metanogēnos arhejus** (*Euryarchaeota*) — kāds ir to metabolisms, biotopi, galvenās ģintis un vai starp arhejiem ir zināmi cilvēka patogēni?",
+      "options": [],
+      "answer": "Stingri **anaerobi** hemoautotrofi vai hemoheterotrofi, praktiski **vienīgā organismu grupa uz Zemes**, kas lielos daudzumos ražo **metānu ($\\text{CH}_4$)** no $\\text{CO}_2$ vai etiķskābes. Ģintis: *Methanobacterium*, *Methanococcus*, *Methanosarcina*. **Neviens arhejs nav cilvēka patogēns.**",
+      "explanation": "* **Pamatraksturīgās reakcijas:** $$\\text{CO}_2 + 4\\,\\text{H}_2 \\longrightarrow \\text{CH}_4 + 2\\,\\text{H}_2\\text{O}$$ vai etiķskābes (acetāta) degradācija par $\\text{CH}_4 + \\text{CO}_2$.\n* **Biotopi:** Atgremotāju (govju) spureklis, purvi, notekūdeņu attīrīšanas iekārtas (biogāzes reaktori), kā arī cilvēka resnā zarna (*Methanobrevibacter smithii* — patērē $\\text{H}_2$ un paātrina fermentāciju, bet audus nebojā).\n* **Evolucionārais konteksts:** Saistīti ar **LACA** (*Last Archaeal Common Ancestor*); piemēri: *Methanococcus jannaschii*, *Methanobacterium thermoautotrophicum*.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_053",
+      "type": "mcq",
+      "tags": [
+        "arheji",
+        "Euryarchaeota",
+        "halobaktērijas"
+      ],
+      "question": "Kāda NaCl koncentrācija ir nepieciešama ekstremālajām **halobaktērijām** (*Halobacterium salinarum*, *Natronobacterium*), lai tās augtu un neplīstu?",
+      "options": [
+        "Vismaz 0,15 M (fizioloģiskais šķīdums)",
+        "Vismaz 0,5 M, optimums 0,8–1,0 M",
+        "Vismaz 1,5 M, optimums 2–4 M NaCl",
+        "Tās aug tikai destilētā ūdenī"
+      ],
+      "answer": "Vismaz 1,5 M, optimums 2–4 M NaCl",
+      "explanation": "Ekstremālie halofīli ir aerobas *Euryarchaeota* arhebaktērijas sālsezeros un sāļās/sārmainās augsnēs (daži ir arī **alkalifīli** — aug tikai pie $\\text{pH} > 8,5$).\n\n* **Osmotiskais mehānisms (*salt-in* stratēģija):** Lai nezaudētu ūdeni piesātinātā sāls šķīdumā, halobaktērijas citoplazmā uzkrāj tikpat augstu **$\\text{K}^+$ jonu** koncentrāciju. To proteīni ir speciāli pārklāti ar negatīvi lādētām (skābām) aminoskābēm — ja šūnu ieliek saldūdenī, proteīni zaudē formu un šūna uzreiz lizējas!",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_054",
+      "type": "open",
+      "tags": [
+        "arheji",
+        "halobaktērijas",
+        "bioenerģētika"
+      ],
+      "question": "Kāds proteīns ļauj ***Halobacterium salinarum*** iegūt enerģiju no gaismas bez hlorofila, un kāds ir tā molekulārais darbības mehānisms?",
+      "options": [],
+      "answer": "**Bakteriorodopsīns** — gaismas atkarīgs protonu sūknis plazmatiskajā membrānā (ķīmiski radniecīgs cilvēka tīklenes rodopsīnam).",
+      "explanation": "**Halobaktēriju \"saules baterija\" (bakteriorodopsīns):** Kad skābekļa sālsezerā kļūst par maz, *H. salinarum* membrānā iestrādā purpursarkanu proteīnu **bakteriorodopsīnu**.\n\n* **Mehānisms:** Absorbējot zaļās gaismas fotonu (~568 nm), retināla hromofors izomerizējas (*all-trans* $\\rightarrow$ *13-cis*), izmaina proteīna konformāciju un tieši pārsūknē protonus ($\\text{H}^+$) no citoplazmas ārpus šūnas. Radītais protonu gradients ($\\Delta \\tilde{\\mu}_{\\text{H}^+}$) darbina ATP sintāzi:\n\n$$\\text{ADP} + \\text{P}_i + n\\,\\text{H}^+_{\\text{ārpus}} \\longrightarrow \\text{ATP} + \\text{H}_2\\text{O} + n\\,\\text{H}^+_{\\text{iekšpus}}$$\n\nTā ir visvienkāršākā gaismas enerģijas pārvēršanas sistēma uz Zemes (bez elektronu transportķēdes un hlorofila).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_055",
+      "type": "open",
+      "tags": [
+        "arheji",
+        "Crenarchaeota",
+        "hipertermofīli",
+        "sērs"
+      ],
+      "question": "Kā atšķiras **termofilo un hipertermofilo sēra arhebaktēriju** (*Crenarchaeota*) sēra metabolisms anaerobos pret aerobos apstākļos, un kādi ir ***Sulfolobus*** pret ***Pyrococcus furiosus*** augšanas parametri?",
+      "options": [],
+      "answer": "**Anaerobos** apstākļos reducē elementāro sēru par sērūdeņradi ($\\text{S}^0 \\rightarrow \\text{H}_2\\text{S}$); **aerobos** oksidē sēru par sērskābi ($\\text{S}^0 \\rightarrow \\text{H}_2\\text{SO}_4$). ***Sulfolobus***: aerobs, $\\text{pH } 1\\text{–}6$, $55\\text{–}87\\,^\\circ\\text{C}$. ***Pyrodictium / Pyrococcus***: anaerobi, optimums **$105\\text{–}110\\,^\\circ\\text{C}$**.",
+      "explanation": "* **Biotopi:** Zemūdens hidrotermālie geizeri un **sulfatāras** (karstie vulkāniskie avoti, kas tek caur sēra iegulām). Kopējais grupas optimālais diapazons ir **$70\\text{–}105\\,^\\circ\\text{C}$**.\n* **Biotehnoloģijas pielietojums:** No ***Pyrococcus furiosus*** izdala **Pfu DNS polimerāzi** augstas precizitātes PĶR (tai ir $3' \\rightarrow 5'$ eksonukleāzes korekcijas funkcija).\n* **Temperatūras rekords dzīvībai:** Radniecīgais hipertermofīlais arhejs *Methanopyrus kandleri* zem augsta okeāna dzelmes spiediena (kur ūdens nevārās) spēj vairoties pat **$122\\,^\\circ\\text{C}$** temperatūrā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_056",
+      "type": "mcq",
+      "tags": [
+        "arheji",
+        "Nanoarchaeota",
+        "rekords"
+      ],
+      "question": "Ar ko izceļas ***Nanoarchaeum equitans*** (*Nanoarchaeota*, Huber et al., *Nature*, 2002)?",
+      "options": [
+        "Tā ir lielākā zināmā baktērija, redzama ar neapbruņotu aci",
+        "Tā ir miniatūra (~150 nm diametra) hipertermofila arhebaktērija, kas parazitē/simbiozē uz citas arhebaktērijas (Ignicoccus) virsmas",
+        "Tā ir vienīgā arhebaktērija, kas veic oksigēno fotosintēzi",
+        "Tā izraisa Laima slimību"
+      ],
+      "answer": "Tā ir miniatūra (~150 nm diametra) hipertermofila arhebaktērija, kas parazitē/simbiozē uz citas arhebaktērijas (Ignicoccus) virsmas",
+      "explanation": "***Nanoarchaeum equitans*** ir viens no mazākajiem zināmajiem šūnu organismiem (~**150 nm** diametrā; genoms tikai ~490 000 b.p.). Tam trūkst gēnu lipīdu, aminoskābju, nukleotīdu un koenzīmu sintēzei, tāpēc tas spēj eksistēt tikai tiešā fiziskā kontaktā uz lielākā hipertermofīlā arheja *Ignicoccus hospitalis* ārējās membrānas (vārds *equitans* latīniski nozīmē \"jātnieks\").",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_057",
+      "type": "open",
+      "tags": [
+        "evolūcija",
+        "eikarioti",
+        "Asgard arheji",
+        "LUCA"
+      ],
+      "question": "Kā mūsdienu **\"divu domēnu\" (*Asgard* arheju)** eikariotu izcelsmes modelis atšķiras no klasiskā **Karla Vēzes trīs domēnu koka (1990)**?",
+      "options": [],
+      "answer": "**Trīs domēnu koks:** no LUCA atdalās *Bacteria*, bet kopējais zars sadalās divos māsu domēnos (*Archaea* un *Eukarya*). **Divu domēnu (*Asgard*) modelis:** eikarioti nav māsu grupa arhejiem, bet ir cēlušies **tieši NO arheju vidus** (*Asgard* arheja saimniekšūna + *Alphaproteobacteria* endosimbionts $\\rightarrow$ mitohondriji).",
+      "explanation": "* **Molekulārie pierādījumi:** Metagenomikā atklātajiem **Asgard arhejiem** (*Lokiarchaeota*, *Thorarchaeota*, *Odinarchaeota*, *Heimdallarchaeota*) jau ir eikariotiem raksturīgie citoskeleta (aktīna) un membrānu remodelēšanas proteīni (ESCRT sistēma), kas ļāva izveidot izaugumus un simbioģenēzē apņemt citas šūnas.\n* **Divi secīgie endosimbiozes notikumi:**\n  1. *Asgard* arhejs + ***Alphaproteobacteria*** $\\longrightarrow$ kopējais eikariotu sencis ar **mitohondrijiem**.\n  2. Vēlāk augu/aļģu līnijā + ***Cyanobacteria*** $\\longrightarrow$ fotosintezējošie eikarioti ar **hloroplastiem**.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "mb6_058",
+      "type": "checkbox",
+      "tags": [
+        "sistemātika",
+        "sugas definīcija",
+        "ANI",
+        "16S rRNS"
+      ],
+      "question": "Kuri nosacījumi ietilpst **2019. gada minimālajos kritērijos** jaunas baktēriju sugas atzīšanai (Helene et al., 2022)? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Kopējā genoma DNS sekvences sakritība (ANI) ~95–96%",
+        "16S rRNS sekvences sakritība ≥ 98,7%",
+        "Digitāli prognozējamā DNS/DNS hibridizācija (dDDH) ~70%",
+        "Dzīvas tipa kultūras saglabāšana atzītā mikroorganismu kultūru kolekcijā",
+        "Obligāta patogenitātes pierādīšana dzīvnieku modelī"
+      ],
+      "answer": [
+        "Kopējā genoma DNS sekvences sakritība (ANI) ~95–96%",
+        "16S rRNS sekvences sakritība ≥ 98,7%",
+        "Digitāli prognozējamā DNS/DNS hibridizācija (dDDH) ~70%",
+        "Dzīvas tipa kultūras saglabāšana atzītā mikroorganismu kultūru kolekcijā"
+      ],
+      "explanation": "Lielākā daļa baktēriju sugu dabā ir pilnīgi nepatogēnas, tāpēc patogenitāte nav sistemātikas kritērijs. Mūsdienu standarts prasa vienlaicīgi izpildīt **četrus nosacījumus**: pilnā genoma **ANI** ($\\sim 95\\text{–}96\\%$), **16S rRNS** ($\\ge 98,7\\%$), **dDDH** ($\\sim 70\\%$) un tipa kultūras depozitēšanu starptautiski atzītās kolekcijās.",
+      "image": "assets/halobacterium.png",
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_059",
+      "type": "checkbox",
+      "tags": [
+        "sistemātika",
+        "sugas definīcija",
+        "HGT"
+      ],
+      "question": "Kuri apgalvojumi precīzi atspoguļo **baktēriju sugas** jēdzienu (Wayne et al., Dykhuizen, Gogarten et al.)? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Horizontālā gēnu pārnese (HGT) sugas iekšienē notiek daudz biežāk nekā starp dažādām grupām",
+        "Baktēriju sugu nosaka tikai pēc spējas krustoties un dot auglīgus pēcnācējus",
+        "Suga ir savākusi gēnu kopu no kopējā gēnu pula, kas piemērota konkrētiem vides apstākļiem",
+        "Sugu nosakot pēc DDH (≥ 70%), cik iespējams jāpārbauda arī bioķīmisko īpašību līdzība ar tipa kultūru"
+      ],
+      "answer": [
+        "Horizontālā gēnu pārnese (HGT) sugas iekšienē notiek daudz biežāk nekā starp dažādām grupām",
+        "Suga ir savākusi gēnu kopu no kopējā gēnu pula, kas piemērota konkrētiem vides apstākļiem",
+        "Sugu nosakot pēc DDH (≥ 70%), cik iespējams jāpārbauda arī bioķīmisko īpašību līdzība ar tipa kultūru"
+      ],
+      "explanation": "Eikariotu bioloģiskās sugas koncepcija (dzimumvairošanās/krustošanās) prokariotiem nedarbojas, jo baktērijas dalās bezdzimumiski. Tāpēc lieto trīs pieejas: **tipa kultūras DDH + bioķīmiju** (Wayne/Stanley), **HGT biežuma robežas** (Dykhuizen) un **ekoloģiskās nišas gēnu kopu** (Gogarten — baktēriju filoģenēze bieži atspoguļo ekoloģiju).",
+      "image": "assets/halobacterium.png",
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_060",
+      "type": "checkbox",
+      "tags": [
+        "identifikācija",
+        "barotnes",
+        "McConkey agars"
+      ],
+      "question": "Kuri apgalvojumi par **Makkonkija (*MacConkey*) agaru** un tā darbības mehānismu ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Kristālvioletais un žultsskābes inhibē Grampozitīvo baktēriju augšanu",
+        "Neitrālais sarkanais ir pH indikators, kas iekrāso laktozi šķeļošo baktēriju kolonijas rozā/sarkanas",
+        "Barotne ir paredzēta specifiski mikoplazmu un mikobaktēriju audzēšanai",
+        "Laktozi nešķeļošās Gramnegatīvās baktērijas (piem., Salmonella) uz tā veido bezkrāsainas/dzeltenīgas kolonijas"
+      ],
+      "answer": [
+        "Kristālvioletais un žultsskābes inhibē Grampozitīvo baktēriju augšanu",
+        "Neitrālais sarkanais ir pH indikators, kas iekrāso laktozi šķeļošo baktēriju kolonijas rozā/sarkanas",
+        "Laktozi nešķeļošās Gramnegatīvās baktērijas (piem., Salmonella) uz tā veido bezkrāsainas/dzeltenīgas kolonijas"
+      ],
+      "explanation": "Makkonkija agars ir **selektīvi diferenciālā barotne** Gramnegatīvajām zarnu baktērijām. Žultsskābes un kristālvioletais iznīcina Gr(+) baktērijas (kuras neaizsargā ārējā membrāna), bet laktozes fermentācija pazemina pH, pārvēršot indikatoru **neitrālo sarkano** koši sarkanā tonī. Mikoplazmām vajag asins serumu (sterolus), bet mikobaktērijām — specializētas barotnes (piem., Lēvenšteina–Jensena).",
+      "image": "assets/halobacterium.png",
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_061",
+      "type": "checkbox",
+      "tags": [
+        "identifikācija",
+        "G+C",
+        "MALDI-TOF",
+        "komensālisms"
+      ],
+      "question": "Kuras no minētajām metodēm un parādībām ir tieši saistītas ar baktēriju kultūras **identificēšanu** un **raksturošanu**? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Proteīnu masspektrometrija (MALDI-TOF MS), kas analizē ribosomālo proteīnu masas spektru",
+        "G+C procenta noteikšana (atšķirība >5% izslēdz piederību vienai sugai)",
+        "BD BBL™ Crystal™ slēgtā viena soļa bioķīmiskā identifikācijas sistēma (~500 organismiem)",
+        "H. parainfluenzae satelītisms ap S. aureus kolonijām, kur S. aureus nodrošina NAD (V faktoru)"
+      ],
+      "answer": [
+        "Proteīnu masspektrometrija (MALDI-TOF MS), kas analizē ribosomālo proteīnu masas spektru",
+        "G+C procenta noteikšana (atšķirība >5% izslēdz piederību vienai sugai)",
+        "BD BBL™ Crystal™ slēgtā viena soļa bioķīmiskā identifikācijas sistēma (~500 organismiem)",
+        "H. parainfluenzae satelītisms ap S. aureus kolonijām, kur S. aureus nodrošina NAD (V faktoru)"
+      ],
+      "explanation": "Visas četras ir klasiskas un mūsdienīgas bakterioloģiskās identifikācijas pieejas — no augšanas īpatnībām (satelītisms) un miniaturizētās bioķīmijas (*BBL Crystal*) līdz genoma sastāvam (**G+C %**) un proteomikai (**MALDI-TOF MS**, kas sugu nosaka ~2 minūtēs).",
+      "image": "assets/mikrobiol_lekcija6/halobacterium.png",
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_062",
+      "type": "checkbox",
+      "tags": [
+        "LMKK",
+        "WIPO",
+        "metagenomika"
+      ],
+      "question": "Kuri fakti par **Latvijas Mikroorganismu kultūru kolekciju (LMKK / MSCL)** un **Pasaules Mikrobioma projektu (2021)** ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "LMKK kopš 1997. gada ir WIPO starptautiski atzīts mikroorganismu depozitārijs",
+        "LMKK glabā 1620 baktēriju, mikromicētu un raugu sugas un piedalās MIRRI infrastruktūrā",
+        "Pasaules Mikrobioma projektā (Nayfach et al., 2021) tika rekonstruēti 52 515 genomi no metagenomiem",
+        "Pasaules Mikrobioma projekts palielināja zināmo baktēriju un arheju daudzveidību par 44%",
+        "Metagenomikai katra vides baktērija vispirms jāizaudzē tīrkultūrā uz agara"
+      ],
+      "answer": [
+        "LMKK kopš 1997. gada ir WIPO starptautiski atzīts mikroorganismu depozitārijs",
+        "LMKK glabā 1620 baktēriju, mikromicētu un raugu sugas un piedalās MIRRI infrastruktūrā",
+        "Pasaules Mikrobioma projektā (Nayfach et al., 2021) tika rekonstruēti 52 515 genomi no metagenomiem",
+        "Pasaules Mikrobioma projekts palielināja zināmo baktēriju un arheju daudzveidību par 44%"
+      ],
+      "explanation": "**Metagenomikas** galvenā priekšrocība ir tieši tā, ka tā sekvencē visas ekosistēmas kopējo DNS **bez** baktēriju kultivēšanas uz barotnēm (tāpēc izdevās atklāt 12 556 jaunas kandidātsugas un palielināt zināmo daudzveidību par 44%). Savukārt **LMKK** pie Latvijas Universitātes ir starptautisks **WIPO** patentu depozitārijs kopš 1997. gada.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_063",
+      "type": "checkbox",
+      "tags": [
+        "ekstremofīli",
+        "Xenobacteria",
+        "DNS reparācija"
+      ],
+      "question": "Kuras īpašības raksturo seno ekstremofīlo baktēriju (*Xenobacteria*) pārstāvjus ***Thermus aquaticus*** un ***Deinococcus radiodurans***? *(Izvēlies visas pareizās)*",
+      "options": [
+        "T. aquaticus dzīvo karstajos avotos un ir Taq DNS polimerāzes avots PĶR metodei",
+        "D. radiodurans iztur jonizējošo radiāciju līdz pat 10 000 Gy",
+        "D. radiodurans izturību nodrošina 4–10 genoma kopijas šūnā un Mn2+ joni, kas pasargā reparācijas proteīnus",
+        "Abas sugas ir obligāti cilvēka iekššūnas parazīti"
+      ],
+      "answer": [
+        "T. aquaticus dzīvo karstajos avotos un ir Taq DNS polimerāzes avots PĶR metodei",
+        "D. radiodurans iztur jonizējošo radiāciju līdz pat 10 000 Gy",
+        "D. radiodurans izturību nodrošina 4–10 genoma kopijas šūnā un Mn2+ joni, kas pasargā reparācijas proteīnus"
+      ],
+      "explanation": "Abas ir brīvi dzīvojošas ekstremofīlas baktērijas no dziļākajiem baktēriju evolūcijas koka zariem. ***D. radiodurans*** (\"Conan the Bacterium\") 12–24 stundās spēj bez mutācijām salikt atpakaļ simtos fragmentu sarautu DNS, bet ***T. aquaticus*** termoizturīgā polimerāze iztur $95\\,^\\circ\\text{C}$ denaturācijas ciklus PĶR aparātā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_064",
+      "type": "checkbox",
+      "tags": [
+        "Spirochaetota",
+        "patogēni",
+        "kustība"
+      ],
+      "question": "Kuri apgalvojumi par **spirohetām** (*Spirochaetota*) ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "To viciņas (aksiālie filamenti) atrodas periplazmā starp iekšējo un ārējo membrānu",
+        "Rotējot viciņām, visa šūna griežas kā korķviļķis, efektīvi kustoties viskozās vidēs",
+        "Treponema pallidum izraisa sifilisu un ir tik tieva (0,1–0,2 µm), ka skatāma tumšā lauka mikroskopijā",
+        "Borrelia burgdorferi izraisa Laima slimību, un to pārnēsā ērces",
+        "Spirohetas veido ļoti izturīgas endosporas"
+      ],
+      "answer": [
+        "To viciņas (aksiālie filamenti) atrodas periplazmā starp iekšējo un ārējo membrānu",
+        "Rotējot viciņām, visa šūna griežas kā korķviļķis, efektīvi kustoties viskozās vidēs",
+        "Treponema pallidum izraisa sifilisu un ir tik tieva (0,1–0,2 µm), ka skatāma tumšā lauka mikroskopijā",
+        "Borrelia burgdorferi izraisa Laima slimību, un to pārnēsā ērces"
+      ],
+      "explanation": "Spirohetas **neveido endosporas** (endosporas ir raksturīgas *Bacillus* un *Clostridium*). To unikālā adaptācija ir **periplazmatiskās viciņas**, kas ļauj urbties cauri gļotām un saistaudiem. Papildu fakts: *B. burgdorferi* ir lineāra hromosoma un spēja mainīt virsmas proteīnus (OspA $\\rightarrow$ OspC), nonākot no ērces cilvēka asinīs.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_065",
+      "type": "checkbox",
+      "tags": [
+        "Proteobacteria",
+        "Alphaproteobacteria",
+        "genoma optimizācija"
+      ],
+      "question": "Kuri organismi un īpašības pieder ***Alphaproteobacteria*** apakšklasei? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Rickettsia — obligāti iekššūnas parazīti un tuvākie mitohondriju radinieki",
+        "Rhizobium — tauriņziežu sakņu gumiņos pārvēršas par bakteroīdiem un fiksē slāpekli",
+        "Pelagibacter ubique — veido ~25% okeāna mikrobu šūnu un tai ir mazākais brīvi dzīvojošais genoms (1 354 gēni)",
+        "Rhodospirillum — fototrofas baktērijas, kas veic anoksigēno fotosintēzi",
+        "Helicobacter pylori — kuņģa čūlas izraisītāja"
+      ],
+      "answer": [
+        "Rickettsia — obligāti iekššūnas parazīti un tuvākie mitohondriju radinieki",
+        "Rhizobium — tauriņziežu sakņu gumiņos pārvēršas par bakteroīdiem un fiksē slāpekli",
+        "Pelagibacter ubique — veido ~25% okeāna mikrobu šūnu un tai ir mazākais brīvi dzīvojošais genoms (1 354 gēni)",
+        "Rhodospirillum — fototrofas baktērijas, kas veic anoksigēno fotosintēzi"
+      ],
+      "explanation": "***Helicobacter pylori*** pieder ***Epsilonproteobacteria*** (*Campylobacterota*), nevis *Alphaproteobacteria*. Pārējās četras ir klasiski *Alphaproteobacteria* piemēri — no simbiozes/parazītisma (*Rhizobium*, *Rickettsia*) līdz globālajam okeāna oglekļa ciklam (*Pelagibacter ubique* ar genoma optimizāciju jeb *genome streamlining*).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_066",
+      "type": "checkbox",
+      "tags": [
+        "Proteobacteria",
+        "Betaproteobacteria",
+        "Gammaproteobacteria"
+      ],
+      "question": "Kuri pāri pareizi sasaista ***Beta-*** un ***Gammaproteobacteria*** sugu ar tās raksturīgo bioloģisko īpašību? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Nitrosomonas — blīvas iekšējās membrānas amonjaka oksidēšanai par nitrītiem",
+        "Neisseria gonorrhoeae — Gramnegatīvs diplokoks, gonorejas izraisītājs",
+        "Erwinia carotovora — izdala pektināzes, izraisot dārzeņu mīksto puvi",
+        "Pseudomonas putida — noārda toksiskus organiskus savienojumus (bioremediācija)",
+        "Carsonella ruddii — lielākais zināmais baktēriju genoms pasaulē"
+      ],
+      "answer": [
+        "Nitrosomonas — blīvas iekšējās membrānas amonjaka oksidēšanai par nitrītiem",
+        "Neisseria gonorrhoeae — Gramnegatīvs diplokoks, gonorejas izraisītājs",
+        "Erwinia carotovora — izdala pektināzes, izraisot dārzeņu mīksto puvi",
+        "Pseudomonas putida — noārda toksiskus organiskus savienojumus (bioremediācija)"
+      ],
+      "explanation": "***Carsonella ruddii*** ir tieši pretējais rekords — **vismazākais** zināmais baktēriju genoms (**159 662 b.p., 182 gēni**)! Tā dzīvo lapu blusiņas (*Pachypsylla venusta*) **bakteriocītos**, apgādā kukaini ar aminoskābēm un pretī saņem cukurus.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_067",
+      "type": "checkbox",
+      "tags": [
+        "Proteobacteria",
+        "Bdellovibrionota",
+        "Epsilonproteobacteria"
+      ],
+      "question": "Kuri apgalvojumi par ***Bdellovibrio bacteriovorus*** un ***Helicobacter pylori*** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Bdellovibrio bacteriovorus ir plēsīga baktērija, kas iekļūst citu Gramnegatīvu baktēriju periplazmā",
+        "Bdellovibrio bacteriovorus iznīcina cilvēka eritrocītus un izraisa smagu sepsi",
+        "Helicobacter pylori izdzīvo kuņģa skābē, ar ureāzi šķeļot urīnvielu par NH3 un CO2",
+        "Par H. pylori atklāšanu un lomu kuņģa čūlā 2005. gadā piešķīra Nobela prēmiju (B. Maršals, R. Vorens)"
+      ],
+      "answer": [
+        "Bdellovibrio bacteriovorus ir plēsīga baktērija, kas iekļūst citu Gramnegatīvu baktēriju periplazmā",
+        "Helicobacter pylori izdzīvo kuņģa skābē, ar ureāzi šķeļot urīnvielu par NH3 un CO2",
+        "Par H. pylori atklāšanu un lomu kuņģa čūlā 2005. gadā piešķīra Nobela prēmiju (B. Maršals, R. Vorens)"
+      ],
+      "explanation": "***Bdellovibrio bacteriovorus*** ir pilnīgi nekaitīga zīdītāju (cilvēka) šūnām — tā medī tikai citas Gramnegatīvas baktērijas (veidojot *bdelloplastu*), tāpēc tiek pētīta kā \"dzīvā antibiotika\" pret multirezistentām infekcijām.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_068",
+      "type": "checkbox",
+      "tags": [
+        "Chlamydiota",
+        "parazītisms",
+        "dzīves cikls"
+      ],
+      "question": "Kuras pazīmes raksturo **hlamīdijas** (*Chlamydiota*)? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Obligāti eikariotu iekššūnas parazīti, kas vairojas ieslēgti saimniekšūnas vakuolā",
+        "Tām trūkst pašu enerģētiskā metabolisma (tās sūknē ATP no saimniekšūnas)",
+        "Attīstības ciklā ir metaboliski neaktīvs, izturīgs elementārais ķermenītis (sporas analogs)",
+        "Latvijā tās izraisa vienas no izplatītākajām STS (~1500 saslimšanu gadā)",
+        "Tās viegli un ātri aug uz standarta barības agara 24 stundu laikā"
+      ],
+      "answer": [
+        "Obligāti eikariotu iekššūnas parazīti, kas vairojas ieslēgti saimniekšūnas vakuolā",
+        "Tām trūkst pašu enerģētiskā metabolisma (tās sūknē ATP no saimniekšūnas)",
+        "Attīstības ciklā ir metaboliski neaktīvs, izturīgs elementārais ķermenītis (sporas analogs)",
+        "Latvijā tās izraisa vienas no izplatītākajām STS (~1500 saslimšanu gadā)"
+      ],
+      "explanation": "Tā kā hlamīdijas ir **obligāti iekššūnas enerģijas parazīti**, tās **nevar** izaudzēt uz bezšūnu mākslīgām barotnēm (vajadzīgas eikariotu šūnu kultūras vai molekulārā PĶR diagnostika). Turklāt *Chlamydophila pneumoniae* tiek pētīta arī saistībā ar **aterosklerozes (asinsvadu aizsprostojumu)** veidošanos.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_069",
+      "type": "checkbox",
+      "tags": [
+        "Cyanobacteriota",
+        "fotosintēze",
+        "endosimbioze"
+      ],
+      "question": "Kuri apgalvojumi par **cianobaktērijām** (*Cyanobacteriota*) ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Tās ir skābekli veidojošas (oksigēnās) fototrofās baktērijas",
+        "Morfoloģiski tās iedala 5 apakšgrupās (piemēram, Gloeocapsa, Anabaena)",
+        "Anabaena veido specializētas šūnas — heterocistas — anaerobai slāpekļa fiksācijai",
+        "No cianobaktērijām endosimbiozes ceļā cēlās augu un aļģu hloroplasti",
+        "Tās enerģijas iegūšanai izmanto tikai bakteriorodopsīnu bez hlorofila"
+      ],
+      "answer": [
+        "Tās ir skābekli veidojošas (oksigēnās) fototrofās baktērijas",
+        "Morfoloģiski tās iedala 5 apakšgrupās (piemēram, Gloeocapsa, Anabaena)",
+        "Anabaena veido specializētas šūnas — heterocistas — anaerobai slāpekļa fiksācijai",
+        "No cianobaktērijām endosimbiozes ceļā cēlās augu un aļģu hloroplasti"
+      ],
+      "explanation": "**Bakteriorodopsīns** pieder halofilajiem arhejiem (*Halobacterium salinarum*), nevis cianobaktērijām. Cianobaktērijas izmanto **hlorofilu *a*** un fikobiliproteīnus, šķeļot $\\text{H}_2\\text{O}$ un izdalot $\\text{O}_2$, un pirms ~2,4 miljardiem gadu izmainīja Zemes atmosfēru.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_070",
+      "type": "checkbox",
+      "tags": [
+        "Firmicutes",
+        "Staphylococcus",
+        "Streptococcus",
+        "pienskābes baktērijas"
+      ],
+      "question": "Kuri apgalvojumi par **nesporulējošajiem *Firmicutes* (*Bacillota*)** pārstāvjiem ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Staphylococcus veido ķekarus, ir katalāzes pozitīvi, un S. aureus ir nozīmīgs oportūnistisks patogēns",
+        "Streptococcus iedala pēc hemolīzes uz asins agara (α, β, γ); S. thermophilus ir nepatogēna suga",
+        "Pienskābes baktērijas (Lactococcus/Lactobacillus) ražo pienskābi un peptīdu antibiotiku nizīnu",
+        "Staphylococcus un Streptococcus bieži veido termorezistentas endosporas"
+      ],
+      "answer": [
+        "Staphylococcus veido ķekarus, ir katalāzes pozitīvi, un S. aureus ir nozīmīgs oportūnistisks patogēns",
+        "Streptococcus iedala pēc hemolīzes uz asins agara (α, β, γ); S. thermophilus ir nepatogēna suga",
+        "Pienskābes baktērijas (Lactococcus/Lactobacillus) ražo pienskābi un peptīdu antibiotiku nizīnu"
+      ],
+      "explanation": "Šī grupa skaidri tiek nodalīta kā **sporas neveidojošas** Gr(+) nūjiņas un koki (reti kustīgas, no aerobām līdz anaerobām). **Nizīns** (E234) darbojas, saistoties pie lipīda II un veidojot poras citu Gr(+) baktēriju membrānās.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_071",
+      "type": "checkbox",
+      "tags": [
+        "Firmicutes",
+        "Corynebacterium",
+        "probiotiķi",
+        "biotehnoloģija"
+      ],
+      "question": "Kuri fakti par **zarojošajām nesporulējošajām nūjiņām** (*Bifidobacterium*, *Propionibacterium*, *Corynebacterium*) ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Bifidobacterium un Eubacterium ir nozīmīga cilvēka normālās zarnu mikrofloras daļa un probiotiķi",
+        "Propionibacterium sastopamas ādas mikroflorā un piedalās cieto sieru nogatavināšanā (CO2 caurumi)",
+        "Corynebacterium diphtheriae ražo fāga kodētu eksotoksīnu, kas bloķē olbaltumvielu sintēzi (eEF-2)",
+        "Corynebacterium glutamicum rūpnieciski saražo >3 miljonus tonnu glutamīnskābes (MSG) gadā"
+      ],
+      "answer": [
+        "Bifidobacterium un Eubacterium ir nozīmīga cilvēka normālās zarnu mikrofloras daļa un probiotiķi",
+        "Propionibacterium sastopamas ādas mikroflorā un piedalās cieto sieru nogatavināšanā (CO2 caurumi)",
+        "Corynebacterium diphtheriae ražo fāga kodētu eksotoksīnu, kas bloķē olbaltumvielu sintēzi (eEF-2)",
+        "Corynebacterium glutamicum rūpnieciski saražo >3 miljonus tonnu glutamīnskābes (MSG) gadā"
+      ],
+      "explanation": "Visi četri apgalvojumi ir patiesi! Šī grupa parāda milzīgo funkcionālo spektru vienā morfoloģiskā kategorijā — no zarnu probiotiķiem (*Bifidobacterium*) un siera/MSG industrijas milžiem (*Propionibacterium*, *C. glutamicum*) līdz nāvējošās difterijas izraisītājam (*C. diphtheriae*).",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_072",
+      "type": "checkbox",
+      "tags": [
+        "Firmicutes",
+        "Bacillus",
+        "Clostridium",
+        "endosporas"
+      ],
+      "question": "Kuras īpašības pareizi raksturo **endosporas veidojošās** ģintis ***Bacillus*** un ***Clostridium***? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Bacillus ir aerobas vai fakultatīvi anaerobas, un to sporas diametrs ir mazāks par šūnas diametru",
+        "Clostridium ir obligāti anaerobas, un to spora ir lielāka par šūnas diametru (deformē šūnu)",
+        "Bacillus anthracis izraisa liesas sērgu un veido polipeptīda (D-glutamīnskābes) kapsulu",
+        "Clostridium acetobutylicum (H. Veicmana ABE fermentācija) 1. pasaules karā nodrošināja Lielbritāniju ar acetonu",
+        "Endosporu izturību nodrošina augsts ūdens saturs (>90%) sporas kodolā"
+      ],
+      "answer": [
+        "Bacillus ir aerobas vai fakultatīvi anaerobas, un to sporas diametrs ir mazāks par šūnas diametru",
+        "Clostridium ir obligāti anaerobas, un to spora ir lielāka par šūnas diametru (deformē šūnu)",
+        "Bacillus anthracis izraisa liesas sērgu un veido polipeptīda (D-glutamīnskābes) kapsulu",
+        "Clostridium acetobutylicum (H. Veicmana ABE fermentācija) 1. pasaules karā nodrošināja Lielbritāniju ar acetonu"
+      ],
+      "explanation": "Endosporu kodols ir **ekstrēmi dehidratēts** (tikai ~10–25% ūdens, nevis >90%!). Tieši ūdens trūkums kopā ar **kalcija dipikolinātu** un **SASP proteīniem** neļauj proteīniem denaturēties $100\\,^\\circ\\text{C}$ temperatūrā.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_073",
+      "type": "checkbox",
+      "tags": [
+        "Clostridium",
+        "neirotoksīni",
+        "patogēni"
+      ],
+      "question": "Kuri apgalvojumi par ***Clostridium botulinum*** un ***Clostridium tetani*** eksotoksīniem ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Abi toksīni molekulāri šķeļ SNARE proteīnus nervu sinapsēs, bloķējot neirotransmiteru izdalīšanos",
+        "Botulisma toksīns perifērajās sinapsēs bloķē acetilholīnu, izraisot ļengano paralīzi",
+        "Tetānusa toksīns muguras smadzenēs bloķē kavējošos mediatorus (glicīnu, GASS), izraisot spastisko paralīzi",
+        "Pret stingumkrampjiem vakcinē ar anatoksinu (toksoīdu) — inaktivētu toksīnu",
+        "Botulisma toksīns stimulē nepārtrauktu muskuļu krampjainu saraušanos"
+      ],
+      "answer": [
+        "Abi toksīni molekulāri šķeļ SNARE proteīnus nervu sinapsēs, bloķējot neirotransmiteru izdalīšanos",
+        "Botulisma toksīns perifērajās sinapsēs bloķē acetilholīnu, izraisot ļengano paralīzi",
+        "Tetānusa toksīns muguras smadzenēs bloķē kavējošos mediatorus (glicīnu, GASS), izraisot spastisko paralīzi",
+        "Pret stingumkrampjiem vakcinē ar anatoksinu (toksoīdu) — inaktivētu toksīnu"
+      ],
+      "explanation": "Šis ir klasisks neirofizioloģijas pretstats: **vienāds molekulārais mehānisms** (SNARE šķelšana $\\rightarrow$ eksocitozes blokāde), bet **pretēja darbības vieta** dod pretēju klīnisko ainu — botulismam **ļengano paralīzi** (tāpēc botoksu izmanto kosmētikā/spazmu mazināšanai), bet stingumkrampjiem **spastiskos krampjus**.",
+      "image": null,
+      "difficulty": 3
+    },
+    {
+      "id": "mb6_074",
+      "type": "checkbox",
+      "tags": [
+        "Actinomycetota",
+        "Mycobacterium",
+        "aktinomicētes"
+      ],
+      "question": "Kuras pazīmes raksturo ***Actinobacteria*** (*Actinomycetota*) tipa pārstāvjus — **mikobaktērijas** un **aktinomicētes**? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Mikobaktēriju šūnas sienā virs peptidoglikāna ir arabinogalaktāns un garas mikolskābes (60–90 C atomi)",
+        "Mikobaktērijas ir strikti aerobas, ļoti lēni augošas un krāsojamas ar Cīla–Nīlsena metodi",
+        "Aktinomicētes veido substrāta un gaisa micēliju ar veģetatīvajām sporām — konīdijām",
+        "Aktinomicētes (īpaši Streptomyces) ir galvenās dabisko antibiotiku ražotājas",
+        "Aktinomicētes pieder pie eikariotu (sēņu) valsts, tāpēc tās ārstē ar pretsēņu preparātiem"
+      ],
+      "answer": [
+        "Mikobaktēriju šūnas sienā virs peptidoglikāna ir arabinogalaktāns un garas mikolskābes (60–90 C atomi)",
+        "Mikobaktērijas ir strikti aerobas, ļoti lēni augošas un krāsojamas ar Cīla–Nīlsena metodi",
+        "Aktinomicētes veido substrāta un gaisa micēliju ar veģetatīvajām sporām — konīdijām",
+        "Aktinomicētes (īpaši Streptomyces) ir galvenās dabisko antibiotiku ražotājas"
+      ],
+      "explanation": "Aktinomicētes ir **prokarioti (baktērijas)** ar 70S ribosomām un peptidoglikāna apvalku — to līdzība ar sēnēm (hifas, micēlijs, konīdijas) ir klasiska **konverģentā evolūcija** augsnes vidē, tāpēc pretsēņu līdzekļi uz tām nedarbojas.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_075",
+      "type": "checkbox",
+      "tags": [
+        "Mollicutes",
+        "mikoplazmas",
+        "šūnapvalks"
+      ],
+      "question": "Kuras pazīmes ir raksturīgas **mikoplazmām** (*Mollicutes*)? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Pilnībā trūkst šūnapvalka (peptidoglikāna), tāpēc tās ir dabiski rezistentas pret penicilīnu",
+        "Uz cietas barotnes ar asins serumu veido mikroskopiskas \"ceptas olas\" formas kolonijas",
+        "Membrānas stabilizēšanai nepieciešami steroli (holesterīns) no saimniekorganisma vai seruma",
+        "Raksturīgs zems G+C procents DNS (23–40%) un pleomorfisms",
+        "Tām ir īpaši biezs peptidoglikāna slānis, kas intensīvi krāsojas Gr(+)"
+      ],
+      "answer": [
+        "Pilnībā trūkst šūnapvalka (peptidoglikāna), tāpēc tās ir dabiski rezistentas pret penicilīnu",
+        "Uz cietas barotnes ar asins serumu veido mikroskopiskas \"ceptas olas\" formas kolonijas",
+        "Membrānas stabilizēšanai nepieciešami steroli (holesterīns) no saimniekorganisma vai seruma",
+        "Raksturīgs zems G+C procents DNS (23–40%) un pleomorfisms"
+      ],
+      "explanation": "Mikoplazmas ($\\sim 0,2\\text{–}0,3\\,\\mu\\text{m}$) ir mazākie patstāvīgi vairoties spējīgie šūnu organismi. Šūnapvalka trūkuma dēļ tās **nekrāsojas pēc Grama**, maina formu (**pleomorfas**) un *Mycoplasma pneumoniae* pneimoniju nekad nedrīkst ārstēt ar $\\beta$-laktāma antibiotikām.",
+      "image": null,
+      "difficulty": 1
+    },
+    {
+      "id": "mb6_076",
+      "type": "checkbox",
+      "tags": [
+        "arheji",
+        "Euryarchaeota",
+        "metanogēni",
+        "halobaktērijas"
+      ],
+      "question": "Kuri apgalvojumi par **arhejiem** (*Archaea*) un ***Euryarchaeota*** pārstāvjiem (metanogēniem, halobaktērijām) ir patiesi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Membrānas lipīdos glicerīnu ar zarotām izoprenoīdu ķēdēm savieno ētera saites",
+        "Metanogēni (Methanobacterium, Methanosarcina) ir praktiski vienīgā lielos daudzumos metānu (CH4) ražojošā grupa",
+        "Halobaktērijām (Halobacterium salinarum) augšanai vajag vismaz 1,5 M NaCl (optimums 2–4 M)",
+        "Halobacterium salinarum zema O2 apstākļos izmanto bakteriorodopsīnu kā gaismas darbinātu H+ sūkni",
+        "Vairākas metanogēno arheju sugas izraisa nāvējošu bakteriālo meningītu cilvēkiem"
+      ],
+      "answer": [
+        "Membrānas lipīdos glicerīnu ar zarotām izoprenoīdu ķēdēm savieno ētera saites",
+        "Metanogēni (Methanobacterium, Methanosarcina) ir praktiski vienīgā lielos daudzumos metānu (CH4) ražojošā grupa",
+        "Halobaktērijām (Halobacterium salinarum) augšanai vajag vismaz 1,5 M NaCl (optimums 2–4 M)",
+        "Halobacterium salinarum zema O2 apstākļos izmanto bakteriorodopsīnu kā gaismas darbinātu H+ sūkni"
+      ],
+      "explanation": "Līdz šim zinātnē nav atklāts **neviens** arheju pārstāvis, kas būtu cilvēka patogēns (cilvēka zarnās dzīvojošais *Methanobrevibacter smithii* ir komensāls, kas patērē $\\text{H}_2$). Halobaktēriju osmotisko līdzsvaru uztur augsta $\\text{K}^+$ koncentrācija šūnā (*salt-in* stratēģija), bet to membrānas **ētera saites** ir ķīmiski stabilākas par baktēriju estera saitēm.",
+      "image": null,
+      "difficulty": 2
+    },
+    {
+      "id": "mb6_077",
+      "type": "checkbox",
+      "tags": [
+        "arheji",
+        "Crenarchaeota",
+        "Nanoarchaeota",
+        "evolūcija"
+      ],
+      "question": "Kuri apgalvojumi par **hipertermofilajiem sēra arhejiem** (*Crenarchaeota*), ***Nanoarchaeota*** un **eikariotu evolūciju** ir pareizi? *(Izvēlies visas pareizās)*",
+      "options": [
+        "Sēra arheji anaerobos apstākļos reducē S0 par H2S, bet aerobos oksidē S0 par H2SO4",
+        "Sulfolobus ir aerobs acidotermofīls (pH 1–6; 55–87 °C), bet Pyrococcus furiosus optimums ir 105–110 °C",
+        "Nanoarchaeum equitans ir ~150 nm miniatūra arhebaktērija, kas parazitē uz cita arheja (Ignicoccus) virsmas",
+        "Mūsdienu divu domēnu modelis rāda, ka eikarioti cēlušies tieši no Asgard arheju vidus + Alphaproteobacteria endosimbiozes",
+        "Klasiskajā Karla Vēzes trīs domēnu kokā baktērijas cēlušās no eikariotu šūnu kodoliem"
+      ],
+      "answer": [
+        "Sēra arheji anaerobos apstākļos reducē S0 par H2S, bet aerobos oksidē S0 par H2SO4",
+        "Sulfolobus ir aerobs acidotermofīls (pH 1–6; 55–87 °C), bet Pyrococcus furiosus optimums ir 105–110 °C",
+        "Nanoarchaeum equitans ir ~150 nm miniatūra arhebaktērija, kas parazitē uz cita arheja (Ignicoccus) virsmas",
+        "Mūsdienu divu domēnu modelis rāda, ka eikarioti cēlušies tieši no Asgard arheju vidus + Alphaproteobacteria endosimbiozes"
+      ],
+      "explanation": "Trīs domēnu kokā no kopējā senča **LUCA** vispirms atdalās *Bacteria*, bet kopējais *Archaea + Eukarya* zars vēlāk sadalās divos māsu domēnos — baktērijas nekad nav cēlušās no eikariotiem. Mūsdienu metagenomika šo ainu precizēja par **divu domēnu (*Asgard* arheju)** modeli. Papildu fakts: no ***Pyrococcus furiosus*** iegūst augstas precizitātes **Pfu DNS polimerāzi**.",
+      "image": null,
+      "difficulty": 3
+    }
+  ]
+}

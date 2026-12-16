@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Personal study progress & backups
+user_data/
+*.bak
+*.tmp
+
+# Build / packaging outputs
+dist/
+out/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment below if you want to keep your personal study decks private
+# decks/*.json
+# decks/assets/
